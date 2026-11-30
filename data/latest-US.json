@@ -1,48 +1,44 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-30",
  "at": "21:29",
  "data": {
-  "brief": "지수선물이 1.6% 반등하고 VIX가 하락했으나, 과거 성적 부진과 신중한 실측 통계를 반영해 엄선된 모멘텀 종목만 최소한으로 구성합니다. 실적 및 자사주 매입 등 펀더멘털 기반 재료가 뚜렷한 종목을 우선합니다.",
-  "mkt": {
-   "dir": "상승",
-   "conf": 65,
-   "why": "지수선물 강세와 VIX 하락으로 기술적 반등 기대감 유효"
-  },
+  "brief": "전일 S&P500의 +1.6% 반등과 지수선물의 완만한 우상향에도 불구, VIX 24대의 고변동성과 과거 하락장 유사 국면의 부진한 성적을 고려하여 보수적인 스윙 접근을 취합니다. 단독 추천을 지양하는 통계적 근거를 바탕으로 뉴스재료와 낙폭과대 후보를 엄선했습니다.",
   "picks": [
    {
-    "name": "HP Inc.",
-    "ticker": "HPQ",
-    "score": 78,
-    "sector": "기술",
+    "name": "Vera Therapeutics, Inc.",
+    "ticker": "VERA",
+    "score": 72,
+    "sector": "바이오",
     "basis": [
-     "실적"
+     "뉴스재료"
     ],
-    "reason": "어닝 서프라이즈와 월가 목표가 상회에 힘입어 연고점 부근에서 강한 모멘텀을 유지하고 있습니다. 실적 호조에 따른 매수세 유입이 지속될 가능성이 높습니다.",
-    "catalyst": "실적 서프라이즈 및 월가 목표가 상향",
-    "risk": "단기 급등에 따른 차익실현 매물 출회",
+    "reason": "경쟁사의 FDA 지연 반사이익과 기존 약물 판매 호조로 강력한 모멘텀을 형성하고 있습니다. 트루탁나(TRUTAKNA) 점유율 확대 기대감이 주가 하방을 탄탄하게 지지합니다.",
+    "catalyst": "경쟁사 FDA 지연에 따른 반사이익 및 점유율 확대",
+    "risk": "바이오 섹터 변동성 및 규제 리스크",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 3.9,
-     "stopPct": 5.85,
-     "targetPct": 11.7,
+     "atrPct": 5.79,
+     "stopPct": 8.69,
+     "targetPct": 17.37,
      "rr": 2,
-     "maxHoldDays": 10,
+     "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 8.1,
-     "qty": 13,
-     "notional": 405,
+     "weightPct": 5.48,
+     "qty": 8,
+     "notional": 274,
      "decision": {
       "version": "S2.0",
       "action": "watch",
-      "strategy": "swing",
+      "strategy": "watch",
       "reasons": [
-       "하락 국면: 신규 진입 보류"
+       "하락 국면: 신규 진입 보류",
+       "지속 재료·추세 확인 전 관찰"
       ],
-      "plannedHoldDays": 10,
+      "plannedHoldDays": 5,
       "reviewAfterDays": 3,
-      "maxHoldDays": 10,
+      "maxHoldDays": 5,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -50,30 +46,29 @@
     }
    },
    {
-    "name": "KANZHUN LIMITED",
-    "ticker": "BZ",
-    "score": 72,
-    "sector": "서비스",
+    "name": "Gunnison Copper Corp.",
+    "ticker": "GUNN",
+    "score": 68,
+    "sector": "소재",
     "basis": [
-     "실적",
-     "뉴스재료"
+     "수주계약"
     ],
-    "reason": "소프트 아웃룩 우려에도 불구하고 5억 달러 규모의 대규모 자사주 매입 발표가 하방을 탄탄하게 지지하고 있습니다. 주주환원 정책이 투자심리를 자극하는 주요 동력입니다.",
-    "catalyst": "5억 달러 자사주 매입 프로그램",
-    "risk": "중국 매크로 불확실성 및 실적 둔화 우려",
+    "reason": "미국 국방부를 위한 구리-텅스텐 연구 진척과 가디언 메탈과의 협력 프레임워크 체결로 정책적 수혜가 기대됩니다. 방산 및 핵심 광물 공급망 이슈와 맞물려 재료의 지속성이 높습니다.",
+    "catalyst": "미 국방부 연계 구리-텅스텐 연구 협력",
+    "risk": "원자재 가격 변동 및 초기 개발 기업의 실적 불확실성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 6.48,
+     "atrPct": 11.46,
      "stopPct": 9,
      "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 5.45,
-     "qty": 19,
-     "notional": 272,
+     "weightPct": 5.49,
+     "qty": 43,
+     "notional": 274,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -91,39 +86,40 @@
     }
    },
    {
-    "name": "Li Auto Inc.",
-    "ticker": "LI",
-    "score": 70,
-    "sector": "자동차",
+    "name": "XP Inc.",
+    "ticker": "XP",
+    "score": 65,
+    "sector": "금융",
     "basis": [
-     "실적"
+     "낙폭과대"
     ],
-    "reason": "3분기 7.2%의 견조한 차량 인도량 성장을 기록하며 실적 개선세를 증명했습니다. 전기차 섹터 내에서 차별화된 실적 모멘텀이 작용하고 있습니다.",
-    "catalyst": "Q3 인도량 7.2% 성장",
-    "risk": "경쟁 심화 및 섹터 전반의 변동성",
+    "reason": "5년간의 장기 하락 이후 밸류에이션 매력이 부각되며 저가 매수세가 유입되고 있습니다. 브라질 시장의 우호적 정치·경제적 변화 기대감이 단기 반등 모멘텀을 더합니다.",
+    "catalyst": "저평가 매력 부각 및 브라질 금융시장 안정 기대",
+    "risk": "신흥국 환율 및 거시경제 변동성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 4.16,
-     "stopPct": 6.24,
-     "targetPct": 12.48,
+     "atrPct": 5.34,
+     "stopPct": 8.01,
+     "targetPct": 16.02,
      "rr": 2,
-     "maxHoldDays": 10,
+     "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 7.84,
-     "qty": 33,
-     "notional": 392,
+     "weightPct": 6.12,
+     "qty": 18,
+     "notional": 306,
      "decision": {
       "version": "S2.0",
       "action": "watch",
-      "strategy": "swing",
+      "strategy": "watch",
       "reasons": [
-       "하락 국면: 신규 진입 보류"
+       "하락 국면: 신규 진입 보류",
+       "지속 재료·추세 확인 전 관찰"
       ],
-      "plannedHoldDays": 10,
+      "plannedHoldDays": 5,
       "reviewAfterDays": 3,
-      "maxHoldDays": 10,
+      "maxHoldDays": 5,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -133,178 +129,180 @@
   ],
   "day_cands": [
    {
-    "name": "Cogent Biosciences, Inc.",
-    "ticker": "COGT",
-    "score": 82,
-    "target_pct": 7,
-    "sector": "바이오",
+    "name": "Sandisk Corporation",
+    "ticker": "SNDK",
+    "score": 70,
+    "target_pct": 5,
+    "sector": "반도체",
     "basis": [
-     "뉴스재료"
+     "실적"
     ],
-    "reason": "첫 신약 FDA 승인과 함께 월 4만9천 달러 규모의 고가 신약 런칭 계획이 발표되며 강력한 거래 동력을 확보했습니다. 단기 변동성을 활용한 모멘텀 매매에 적합합니다.",
-    "risk": "고가 신약 수용성 및 바이오 섹터 변동성"
+    "reason": "높은 플래시 마진을 바탕으로 시장의 주목을 받고 있으며, 프리벨 거래량과 월스트리트베츠 소셜 버즈가 결합되어 강한 단기 변동성을 보이고 있습니다.",
+    "risk": "반도체 섹터 전반의 약세 전환 가능성"
    },
    {
-    "name": "Charter Communications, Inc.",
-    "ticker": "CHTR",
-    "score": 75,
-    "sector": "통신",
+    "name": "Aya Gold & Silver Inc.",
+    "ticker": "AYA",
+    "score": 67,
+    "target_pct": 4,
+    "sector": "소재",
     "basis": [
-     "뉴스재료"
+     "실적"
     ],
-    "reason": "20억 달러 규모의 대규모 비용 절감 계획 발표로 수익성 개선 기대감이 집중되고 있습니다. 구조적 비용 효율화가 단기 주가 상승의 촉매로 작용합니다.",
-    "risk": "매크로 환경에 따른 가입자 추이 변동",
-    "target_pct": 3
+    "reason": "2026년 가이던스 상향 조정 발표 이후 추가 상승 탄력을 받고 있습니다. 귀금속 가격 강세와 맞물려 당일 단기 트레이딩 기회를 제공합니다.",
+    "risk": "단기 급등에 따른 차익실현 매물 압력"
    },
    {
-    "name": "Avis Budget Group, Inc.",
-    "ticker": "CAR",
-    "score": 73,
-    "sector": "유통",
+    "name": "Coherent Corp.",
+    "ticker": "COHR",
+    "score": 65,
+    "target_pct": 4,
+    "sector": "기술",
     "basis": [
-     "뉴스재료"
+     "낙폭과대"
     ],
-    "reason": "중고차 아울렛 확장 전략이 가시화되면서 밸류에이션 재평가 기대감이 유입되고 있습니다. 유통 섹터 우위 통계와 결합된 단기 반등 모멘텀이 기대됩니다.",
-    "risk": "중고차 시장 가격 변동성",
-    "target_pct": 3
+    "reason": "낙폭 과대 이후 극적인 반등(컴백) 흐름이 연출되고 있으며, 기술주 내에서 상대적 모멘텀이 강화되고 있습니다.",
+    "risk": "지수 연동성 확대에 따른 급격한 변동성"
    },
    {
-    "name": "AST SpaceMobile, Inc.",
-    "ticker": "ASTS",
-    "score": 68,
-    "sector": "통신",
+    "name": "Banco Bradesco Sa",
+    "ticker": "BBD",
+    "score": 63,
+    "target_pct": 3,
+    "sector": "금융",
     "basis": [
-     "뉴스재료"
+     "낙폭과대"
     ],
-    "reason": "목표가 하향 조정 리포트와 스페이스X 관련 노이즈가 혼재되어 있으나, 우주항공 테마 내 높은 대중적 관심으로 일시적 변동성 매매 기회가 발생합니다.",
-    "risk": "투자의견 하향 및 급격한 변동성",
-    "target_pct": 3
+    "reason": "브라질 재무장관 지명 관련 긍정적 분위기와 함께 중남미 금융주 전반의 투심이 개선되고 있습니다.",
+    "risk": "신흥국 정치 리스크 및 환율 변동"
    },
    {
-    "name": "QXO, Inc.",
-    "ticker": "QXO",
-    "score": 66,
-    "sector": "산업재",
+    "name": "Companhia Paranaense de Energia",
+    "ticker": "ELPC",
+    "score": 60,
+    "target_pct": 3,
+    "sector": "유틸리티",
     "basis": [
-     "뉴스재료"
+     "추세지속"
     ],
-    "reason": "월가의 긍정적인 평가와 함께 9% 급등세를 보이며 기관 매수 유입 흔적이 포착되었습니다. 추가 모멘텀 이어질지 관찰이 필요합니다.",
-    "risk": "단기 급등 후 변동성 확대 위험",
-    "target_pct": 3
+    "reason": "유틸리티 섹터 내에서 상대적 아웃퍼폼 흐름을 보이며 안정적인 우상향 모멘텀을 유지하고 있습니다.",
+    "risk": "상승폭 제한 및 저조한 거래량"
    }
   ],
   "cands": [
    {
-    "ticker": "BZ",
+    "ticker": "GUNN",
     "rank": 1,
     "verdict": "선택",
-    "why": "자사주 매입과 실적 재료 보유"
+    "why": "국방부 협력 및 광물 연구 재료 우수"
    },
    {
-    "ticker": "LBTYB",
+    "tidker": "XP",
     "rank": 2,
-    "verdict": "관찰",
-    "why": "회사 뉴스 없이 변동성 커 제외"
+    "verdict": "선택",
+    "why": "5년 하락 후 저평가 매력 부각"
    },
    {
-    "ticker": "HPQ",
+    "ticker": "VERA",
     "rank": 3,
     "verdict": "선택",
-    "why": "실적 호조 및 강한 추세 지속"
+    "why": "경쟁사 FDA 지연 반사이익"
    },
    {
-    "ticker": "LI",
+    "ticker": "SNDK",
     "rank": 4,
-    "verdict": "선택",
-    "why": "인도량 성장 실적 뒷받침"
+    "verdict": "관찰",
+    "why": "높은 마진과 소셜 버즈, 단타 후보"
    },
    {
-    "ticker": "ASTS",
+    "ticker": "AYA",
     "rank": 5,
     "verdict": "관찰",
-    "why": "목표가 하향 조정 및 변동성 주의"
+    "why": "가이던스 상향 및 귀금속 모멘텀"
    },
    {
-    "ticker": "CAR",
+    "ticker": "COHR",
     "rank": 6,
     "verdict": "관찰",
-    "why": "중고차 아울렛 확장 단기 모멘텀"
+    "why": "낙폭 과대 후 기술적 반등"
    },
    {
-    "ticker": "DKNG",
+    "ticker": "BBD",
     "rank": 7,
     "verdict": "관찰",
-    "why": "낙폭 과대이나 추가 관찰 필요"
+    "why": "브라질 재무장관 호재 연동"
    },
    {
-    "ticker": "COGT",
+    "ticker": "ELPC",
     "rank": 8,
-    "verdict": "선택",
-    "why": "FDA 승인 및 고가 신약 런칭 재료 강력"
+    "verdict": "관찰",
+    "why": "유틸리티 상대적 아웃퍼폼"
    },
    {
-    "ticker": "RH",
+    "ticker": "AXTI",
     "rank": 9,
     "verdict": "제외",
-    "why": "뚜렷한 재료 부재 및 변동성 과도"
+    "why": "특징주 부각 외 모멘텀 부족"
    },
    {
-    "ticker": "QXO",
+    "ticker": "SA",
     "rank": 10,
-    "verdict": "관찰",
-    "why": "월가 호평에 따른 단기 수급 유입"
+    "verdict": "제외",
+    "why": "변동성 심화 및 펀드 매매 교차"
    },
    {
-    "ticker": "CHTR",
+    "ticker": "SKE",
     "rank": 11,
-    "verdict": "관찰",
-    "why": "비용 절감 계획 발표 모멘텀"
+    "verdict": "제외",
+    "why": "높은 책자가격 대비 프리미엄 및 적자 확대"
    },
    {
-    "ticker": "ABVX",
+    "ticker": "EXK",
     "rank": 12,
-    "verdict": "관찰",
-    "why": "임상 진행 상황 주시 필요"
+    "verdict": "제외",
+    "why": "단기 급등 외 지속성 불투명"
    },
    {
-    "ticker": "INIO",
+    "ticker": "ITUB",
     "rank": 13,
     "verdict": "제외",
-    "why": "바닥권 반등이나 불확실성 큼"
+    "why": "브라질 금융 섹터 중 중복"
    },
    {
-    "ticker": "BSP",
+    "ticker": "SBS",
     "rank": 14,
     "verdict": "제외",
-    "why": "단순 거래량 스크린 종목"
-   },
-   {
-    "ticker": "NVDA",
-    "rank": 15,
-    "verdict": "제외",
-    "why": "반도체 섹터 회피 및 하락세"
+    "why": "실적 뉴스 혼재 및 유동성 부족"
    },
    {
     "ticker": "ANT",
-    "rank": 16,
+    "rank": 15,
     "verdict": "제외",
-    "why": "상승 모멘텀 미흡"
+    "why": "재료 부재 및 관망"
    },
    {
-    "ticker": "SPCX",
-    "rank": 17,
+    "ticker": "NVDA",
+    "rank": 16,
     "verdict": "제외",
-    "why": "월간 하락 폭 큼"
+    "why": "경쟁사 칩 이슈로 상승 제한"
    },
    {
     "ticker": "INTC",
+    "rank": 17,
+    "verdict": "제외",
+    "why": "파운드리 손실 악재 상존"
+   },
+   {
+    "ticker": "RIG",
     "rank": 18,
     "verdict": "제외",
-    "why": "반도체 섹터 회피 및 재료 없음"
+    "why": "상승 모멘텀 미약"
    }
   ],
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "제시된 5개 종목 모두 시가갭이 +5%를 넘지 않고 개장 후 급락세를 보이거나 모멘텀이 확인되지 않아, 단타 성공률 통계 및 원칙에 부합하지 않습니다."
+  "mkt": {
+   "dir": "횡보",
+   "conf": 55,
+   "why": "S&P500 전일 반등에도 VIX가 24대를 기록하며 고변동성 장세를 시사함"
+  }
  }
 }
