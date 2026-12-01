@@ -6892,14 +6892,14 @@
      "rank": 13,
      "verdict": "제외",
      "why": "브라질 금융 섹터 중 중복",
-     "r1": null
+     "r1": 0.9
     },
     {
      "ticker": "SBS",
      "rank": 14,
      "verdict": "제외",
      "why": "실적 뉴스 혼재 및 유동성 부족",
-     "r1": null
+     "r1": 0.6
     },
     {
      "ticker": "ANT",
@@ -6927,7 +6927,7 @@
      "rank": 18,
      "verdict": "제외",
      "why": "상승 모멘텀 미약",
-     "r1": null
+     "r1": -2.3
     },
     {
      "ticker": "XP",
@@ -6935,7 +6935,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 0.2
     }
    ],
    "bl": {
@@ -7238,7 +7238,371 @@
     "brief": "개장 후 시가 대비 급락 및 갭 상승 과열 등 실측 통계와 원칙에 부합하지 않아 모든 후보를 보류합니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": 0.6,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": 1.1,
+    "blr": {
+     "rand": -0.5,
+     "mom": -0.7
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "market": "US",
+   "regime": "하락",
+   "rules": [
+    "근거'추세지속' 성공33%(12) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "SMMT",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "임상 성공 모멘텀이 강력함",
+     "r1": null
+    },
+    {
+     "ticker": "NLST",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "나스닥 복귀와 리테일 수급 집중",
+     "r1": null
+    },
+    {
+     "ticker": "LIND",
+     "rank": 3,
+     "verdict": "관찰",
+     "why": "목표가 상향 후 안정적 흐름",
+     "r1": null
+    },
+    {
+     "ticker": "BE",
+     "rank": 4,
+     "verdict": "선택",
+     "why": "스페이스X 초대형 수주 계약 반영",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 5,
+     "verdict": "관찰",
+     "why": "아마존 AWS 보안 도구 공개 연동",
+     "r1": null
+    },
+    {
+     "ticker": "VSAT",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "바클레이즈 상향 조정 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "NET",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "AI 우려 해소 및 사이버보안 연동",
+     "r1": null
+    },
+    {
+     "ticker": "CIFR",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "긍정적 리포트와 상승 촉매",
+     "r1": null
+    },
+    {
+     "ticker": "KRSA",
+     "rank": 9,
+     "verdict": "관찰",
+     "why": "웰스파고 비중확대 개시",
+     "r1": null
+    },
+    {
+     "ticker": "WULF",
+     "rank": 10,
+     "verdict": "관찰",
+     "why": "데이터 센터 테마 지속성",
+     "r1": null
+    },
+    {
+     "ticker": "STX",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "메모리 매도세 영향",
+     "r1": null
+    },
+    {
+     "ticker": "LSCC",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피 원칙 적용",
+     "r1": null
+    },
+    {
+     "ticker": "SIMO",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피 원칙 적용",
+     "r1": null
+    },
+    {
+     "ticker": "PANW",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "사이버보안 섹터 회피 원칙 적용",
+     "r1": null
+    },
+    {
+     "ticker": "RIG",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "마이너스 수익률 기록 중",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 16,
+     "verdict": "관찰",
+     "why": "지수 연동 대형주 흐름 관찰",
+     "r1": null
+    },
+    {
+     "ticker": "GRAB",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "마이너스 수익률 기록 중",
+     "r1": null
+    },
+    {
+     "ticker": "INTC",
+     "rank": 18,
+     "verdict": "관찰",
+     "why": "정부 지분 루머 관련 변동성",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "RIG",
+     "NVDA",
+     "SIMO"
+    ],
+    "mom": [
+     "SMMT",
+     "NLST",
+     "LIND"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "ViaSat, Inc.",
+     "ticker": "VSAT",
+     "score": 78,
+     "target_pct": 5,
+     "sector": "통신",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "바클레이즈의 상향 조정과 섹터 가치 재평가에 힘입어 상승 추세에 진입했습니다. 기관의 목표가 상향이 당일 모멘텀을 자극할 가능성이 큽니다.",
+     "risk": "통신 섹터 전반의 수급 변화 및 저항선 돌파 여부"
+    },
+    {
+     "name": "Cipher Digital Inc.",
+     "ticker": "CIFR",
+     "score": 75,
+     "sector": "금융",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "최근 연이은 긍정적 리포트와 상승 촉매로 인해 거래량이 집중되며 단기 모멘텀이 매우 강합니다. 금융 섹터 내에서 상대적 우위를 보이고 있습니다.",
+     "risk": "암호화폐 및 관련 인프라 주가 연동성에 따른 변동성",
+     "target_pct": 3
+    },
+    {
+     "name": "Lindblad Expeditions Holdings I",
+     "ticker": "LIND",
+     "score": 73,
+     "sector": "유통",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "도이체방크의 대폭적인 목표가 상향 조정 이후 안정적인 상승 흐름을 이어가고 있습니다. 유통 및 레저 섹터 내에서 견조한 기관 매수세가 관찰됩니다.",
+     "risk": "단기 급등에 따른 숨고르기 가능성",
+     "target_pct": 3
+    },
+    {
+     "name": "TeraWulf Inc.",
+     "ticker": "WULF",
+     "score": 70,
+     "sector": "기술",
+     "basis": [
+      "추세지속"
+     ],
+     "reason": "데이터 센터 관련 수혜주로 묶이며 꾸준한 두 자릿수 상승세를 기록 중입니다. 강한 시장 관심도가 당일 추가 상승을 이끌 수 있습니다.",
+     "risk": "테마성 수급 이탈 시 빠른 하락 전환",
+     "target_pct": 3
+    },
+    {
+     "name": "Silicon Motion Technology Corpo",
+     "ticker": "SIMO",
+     "score": 68,
+     "sector": "반도체",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "AI 리더십 관련 소식과 함께 저평가 매력이 부각되며 반등 시도가 나타나고 있습니다. 반도체 섹터의 단기 반발 매수세 유입을 기대할 수 있습니다.",
+     "risk": "반도체 섹터 전반의 부진한 통계적 승률 및 매물대 저항",
+     "target_pct": 3
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "상승",
+    "conf": 65,
+    "why": "전일 S&P500 및 지수선물 상승 흐름 유지 중이나 VIX 경계감 상존",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "Bloom Energy Corporation",
+     "ticker": "BE",
+     "score": 85,
+     "sector": "에너지",
+     "basis": [
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 10.94,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 3.85,
+      "qty": 1,
+      "notional": 192,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 192.42,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Summit Therapeutics Inc.",
+     "ticker": "SMMT",
+     "score": 82,
+     "sector": "바이오",
+     "basis": [
+      "뉴스재료"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 8.58,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.31,
+      "qty": 13,
+      "notional": 265,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "하락 국면: 신규 진입 보류",
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 20.41,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Netlist, Inc. Common Stock",
+     "ticker": "NLST",
+     "score": 72,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 10.98,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.55,
+      "qty": 50,
+      "notional": 278,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "하락 국면: 신규 진입 보류",
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 5.55,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
