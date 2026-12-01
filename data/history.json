@@ -5062,35 +5062,40 @@
      "rank": 14,
      "verdict": "제외",
      "why": "방어적 성격이나 상승 모멘텀 약함",
-     "r1": 0.8
+     "r1": 0.8,
+     "r5": -1.1
     },
     {
      "ticker": "NVDA",
      "rank": 15,
      "verdict": "제외",
      "why": "급락세 및 하락장 지수 부담",
-     "r1": -1.2
+     "r1": -1.2,
+     "r5": -8.7
     },
     {
      "ticker": "ANT",
      "rank": 16,
      "verdict": "제외",
      "why": "급락 종목 회피",
-     "r1": -6.4
+     "r1": -6.4,
+     "r5": 13.7
     },
     {
      "ticker": "INTC",
      "rank": 17,
      "verdict": "제외",
      "why": "시장 폭락 영향권",
-     "r1": 1
+     "r1": 1,
+     "r5": 0.2
     },
     {
      "ticker": "IREN",
      "rank": 18,
      "verdict": "제외",
      "why": "과도한 낙폭 및 변동성 과다",
-     "r1": -1.2
+     "r1": -1.2,
+     "r5": 0.5
     }
    ],
    "bl": {
@@ -6810,77 +6815,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "국방부 협력 및 광물 연구 재료 우수",
-     "r1": null
+     "r1": -1.7
     },
     {
      "ticker": "VERA",
      "rank": 3,
      "verdict": "선택",
      "why": "경쟁사 FDA 지연 반사이익",
-     "r1": null
+     "r1": 1.2
     },
     {
      "ticker": "SNDK",
      "rank": 4,
      "verdict": "관찰",
      "why": "높은 마진과 소셜 버즈, 단타 후보",
-     "r1": null
+     "r1": -1.1
     },
     {
      "ticker": "AYA",
      "rank": 5,
      "verdict": "관찰",
      "why": "가이던스 상향 및 귀금속 모멘텀",
-     "r1": null
+     "r1": -1.6
     },
     {
      "ticker": "COHR",
      "rank": 6,
      "verdict": "관찰",
      "why": "낙폭 과대 후 기술적 반등",
-     "r1": null
+     "r1": 4.6
     },
     {
      "ticker": "BBD",
      "rank": 7,
      "verdict": "관찰",
      "why": "브라질 재무장관 호재 연동",
-     "r1": null
+     "r1": 0
     },
     {
      "ticker": "ELPC",
      "rank": 8,
      "verdict": "관찰",
      "why": "유틸리티 상대적 아웃퍼폼",
-     "r1": null
+     "r1": 0.7
     },
     {
      "ticker": "AXTI",
      "rank": 9,
      "verdict": "제외",
      "why": "특징주 부각 외 모멘텀 부족",
-     "r1": null
+     "r1": 0.1
     },
     {
      "ticker": "SA",
      "rank": 10,
      "verdict": "제외",
      "why": "변동성 심화 및 펀드 매매 교차",
-     "r1": null
+     "r1": 0.3
     },
     {
      "ticker": "SKE",
      "rank": 11,
      "verdict": "제외",
      "why": "높은 책자가격 대비 프리미엄 및 적자 확대",
-     "r1": null
+     "r1": 0.5
     },
     {
      "ticker": "EXK",
      "rank": 12,
      "verdict": "제외",
      "why": "단기 급등 외 지속성 불투명",
-     "r1": null
+     "r1": 1.3
     },
     {
      "ticker": "ITUB",
@@ -6901,21 +6906,21 @@
      "rank": 15,
      "verdict": "제외",
      "why": "재료 부재 및 관망",
-     "r1": null
+     "r1": 10.1
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "제외",
      "why": "경쟁사 칩 이슈로 상승 제한",
-     "r1": null
+     "r1": 3.5
     },
     {
      "ticker": "INTC",
      "rank": 17,
      "verdict": "제외",
      "why": "파운드리 손실 악재 상존",
-     "r1": null
+     "r1": 1.8
     },
     {
      "ticker": "RIG",
