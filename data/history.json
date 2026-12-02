@@ -7359,42 +7359,42 @@
      "rank": 12,
      "verdict": "제외",
      "why": "반도체 섹터 회피 원칙 적용",
-     "r1": null
+     "r1": 3.5
     },
     {
      "ticker": "SIMO",
      "rank": 13,
      "verdict": "제외",
      "why": "반도체 섹터 회피 원칙 적용",
-     "r1": null
+     "r1": 1.9
     },
     {
      "ticker": "PANW",
      "rank": 14,
      "verdict": "제외",
      "why": "사이버보안 섹터 회피 원칙 적용",
-     "r1": null
+     "r1": 0.8
     },
     {
      "ticker": "RIG",
      "rank": 15,
      "verdict": "제외",
      "why": "마이너스 수익률 기록 중",
-     "r1": null
+     "r1": -1.1
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "관찰",
      "why": "지수 연동 대형주 흐름 관찰",
-     "r1": null
+     "r1": -0.2
     },
     {
      "ticker": "GRAB",
      "rank": 17,
      "verdict": "제외",
      "why": "마이너스 수익률 기록 중",
-     "r1": null
+     "r1": -0.3
     },
     {
      "ticker": "INTC",
@@ -7704,7 +7704,19 @@
     "brief": "개장 후 시가 대비 -2% 이하로 하락한 종목들과 갭 상승 후 모멘텀이 약화된 종목들을 제외한 결과, 기준을 충족하는 종목이 없어 빈 배열로 보류합니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": 2.4,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": -1.2,
+    "blr": {
+     "rand": -2.2,
+     "mom": 3.9
+    }
+   }
   }
  ]
 }
