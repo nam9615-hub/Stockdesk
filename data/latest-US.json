@@ -309,6 +309,50 @@
    "dir": "상승",
    "conf": 65,
    "why": "전일 S&P500 상승세와 완만한 매수 심리가 이어지나 변동성(VIX)을 고려해 선별적 접근 필요"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Summit Therapeutics Inc.",
+    "ticker": "SMMT",
+    "score": 85,
+    "target_pct": 6,
+    "sector": "바이오",
+    "basis": [
+     "MO_UP"
+    ],
+    "reason": "시가갭 2.9% 상승 출발 후 개장 직후 +7% 추가 급등하며 월가 목표가 상향에 따른 강력한 매수세를 실측 데이터로 확인했습니다.",
+    "risk": "급등 후 차익실현 매물 출회 가능성 및 변동성 주의",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 8.54,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.75,
+     "qty": 15,
+     "notional": 388,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "SMMT는 갭 상승 후 추가 급등하며 매수세가 유입되어 선정하였으나, 나머지 종목들은 갭 하락 및 부진한 흐름을 보여 제외합니다."
  }
 }
