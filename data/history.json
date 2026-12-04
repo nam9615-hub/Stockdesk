@@ -6869,7 +6869,8 @@
      "rank": 1,
      "verdict": "선택",
      "why": "국방부 협력 및 광물 연구 재료 우수",
-     "r1": -1.7
+     "r1": -1.7,
+     "r5": 1.2
     },
     {
      "ticker": "VERA",
@@ -6916,7 +6917,8 @@
      "rank": 8,
      "verdict": "관찰",
      "why": "유틸리티 상대적 아웃퍼폼",
-     "r1": 0.7
+     "r1": 0.7,
+     "r5": -8.2
     },
     {
      "ticker": "AXTI",
@@ -6963,35 +6965,40 @@
      "rank": 14,
      "verdict": "제외",
      "why": "실적 뉴스 혼재 및 유동성 부족",
-     "r1": 0.6
+     "r1": 0.6,
+     "r5": -6.1
     },
     {
      "ticker": "ANT",
      "rank": 15,
      "verdict": "제외",
      "why": "재료 부재 및 관망",
-     "r1": 10.1
+     "r1": 10.1,
+     "r5": 30.4
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "제외",
      "why": "경쟁사 칩 이슈로 상승 제한",
-     "r1": 3.5
+     "r1": 3.5,
+     "r5": -5.8
     },
     {
      "ticker": "INTC",
      "rank": 17,
      "verdict": "제외",
      "why": "파운드리 손실 악재 상존",
-     "r1": 1.8
+     "r1": 1.8,
+     "r5": 0.7
     },
     {
      "ticker": "RIG",
      "rank": 18,
      "verdict": "제외",
      "why": "상승 모멘텀 미약",
-     "r1": -2.3
+     "r1": -2.3,
+     "r5": -6.9
     },
     {
      "ticker": "XP",
@@ -6999,7 +7006,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 0.2
+     "r1": 0.2,
+     "r5": -9.1
     }
    ],
    "bl": {
@@ -7240,7 +7248,7 @@
      },
      "p0": 6.38,
      "r1": 12.9,
-     "r5": null,
+     "r5": 13,
      "r20": null,
      "tv": 0,
      "tvx": 0.3,
@@ -8153,7 +8161,7 @@
      "b": 11.789999961853027,
      "gap": -1.5,
      "idx": -0.06,
-     "simOpen": 9.6
+     "simOpen": 5.4
     },
     {
      "kind": "swing",
@@ -8612,7 +8620,7 @@
      "b": 27.31999969482422,
      "gap": -1.3,
      "idx": -0.7,
-     "simOpen": 3.7
+     "simOpen": 6.3
     },
     {
      "kind": "swing",
@@ -8660,7 +8668,8 @@
      "tvx": 0.1,
      "b": 1172.469970703125,
      "gap": 2.3,
-     "idx": -0.7
+     "idx": -0.7,
+     "simOpen": 1.3
     },
     {
      "kind": "swing",
@@ -8743,77 +8752,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "포스트 퀀텀 테마 주도주",
-     "r1": null
+     "r1": 1.9
     },
     {
      "ticker": "QNT",
      "rank": 2,
      "verdict": "선택",
      "why": "양자 컴퓨팅 강한 모멘텀",
-     "r1": null
+     "r1": -4
     },
     {
      "ticker": "IONQ",
      "rank": 3,
      "verdict": "선택",
      "why": "양자 관련 핵심 거래대금 집중",
-     "r1": null
+     "r1": -6.8
     },
     {
      "ticker": "BIIB",
      "rank": 4,
      "verdict": "선택",
      "why": "애널리스트 상향 조정 수혜",
-     "r1": null
+     "r1": -2.1
     },
     {
      "ticker": "FFIV",
      "rank": 5,
      "verdict": "선택",
      "why": "보안 테마 실적 기대감",
-     "r1": null
+     "r1": 1.5
     },
     {
      "ticker": "LSCC",
      "rank": 6,
      "verdict": "관찰",
      "why": "보안 및 반도체 연계성 확인 필요",
-     "r1": null
+     "r1": 3.5
     },
     {
      "ticker": "SAIL",
      "rank": 7,
      "verdict": "관찰",
      "why": "AI 보안 파트너십 후속 흐름 대기",
-     "r1": null
+     "r1": -3.8
     },
     {
      "ticker": "RBRK",
      "rank": 8,
      "verdict": "관찰",
      "why": "장기 투자 관점 접근",
-     "r1": null
+     "r1": 6.7
     },
     {
      "ticker": "RGTI",
      "rank": 9,
      "verdict": "관찰",
      "why": "양자 섹터 동조화 흐름 모니터링",
-     "r1": null
+     "r1": -6.9
     },
     {
      "ticker": "QLYS",
      "rank": 10,
      "verdict": "관찰",
      "why": "내부자 매도 물량 소화 여부 체크",
-     "r1": null
+     "r1": -0.1
     },
     {
      "ticker": "ZS",
      "rank": 11,
      "verdict": "제외",
      "why": "단기 급등에 따른 피로감",
-     "r1": null
+     "r1": -1.3
     },
     {
      "ticker": "PANW",
@@ -8848,14 +8857,14 @@
      "rank": 16,
      "verdict": "제외",
      "why": "AI 악재 영향으로 약보합",
-     "r1": null
+     "r1": -0.9
     },
     {
      "ticker": "ANT",
      "rank": 17,
      "verdict": "제외",
      "why": "AI 관련 변동성 확대 구간",
-     "r1": null
+     "r1": 4.5
     },
     {
      "ticker": "SNDK",
