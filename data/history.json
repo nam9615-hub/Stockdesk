@@ -9188,6 +9188,359 @@
      "mom": -2.9
     }
    }
+  },
+  {
+   "date": "2026-12-07",
+   "market": "US",
+   "regime": "하락",
+   "rules": [
+    "근거'뉴스재료' 성공31%(13) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "ATRC",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "개별 호재와 강력한 상승 모멘텀 보유",
+     "r1": null
+    },
+    {
+     "ticker": "S",
+     "rank": 2,
+     "verdict": "관찰",
+     "why": "사이버보안 섹터 통계적 열위 반영",
+     "r1": null
+    },
+    {
+     "ticker": "DOCU",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "소프트웨어 섹터 우위 및 현금력 부각",
+     "r1": null
+    },
+    {
+     "ticker": "VSXY",
+     "rank": 4,
+     "verdict": "관찰",
+     "why": "실적 미스 및 구조조정 우려 상존",
+     "r1": null
+    },
+    {
+     "ticker": "FTNT",
+     "rank": 5,
+     "verdict": "제외",
+     "why": "사이버보안 섹터 회피 및 실적 리스크",
+     "r1": null
+    },
+    {
+     "ticker": "TTAN",
+     "rank": 6,
+     "verdict": "선택",
+     "why": "소프트웨어 우위 및 AI 채택 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "AKAM",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "기술 섹터 전반의 약세 흐름 고려",
+     "r1": null
+    },
+    {
+     "ticker": "ETON",
+     "rank": 8,
+     "verdict": "제외",
+     "why": "내부자 매도 물량 출회 부담",
+     "r1": null
+    },
+    {
+     "ticker": "DFTX",
+     "rank": 9,
+     "verdict": "관찰",
+     "why": "FDA 파이프라인 진행 상황 확인 필요",
+     "r1": null
+    },
+    {
+     "ticker": "PBLS",
+     "rank": 10,
+     "verdict": "제외",
+     "why": "뚜렷한 재료 부재",
+     "r1": null
+    },
+    {
+     "ticker": "PACS",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "현금흐름 대비 고평가 논란",
+     "r1": null
+    },
+    {
+     "ticker": "PLSE",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "단기 급등에 따른 차익실현 압박 심화",
+     "r1": null
+    },
+    {
+     "ticker": "ULTA",
+     "rank": 13,
+     "verdict": "관찰",
+     "why": "가이던스 상향이나 지수 영향 관망",
+     "r1": null
+    },
+    {
+     "ticker": "F",
+     "rank": 14,
+     "verdict": "관찰",
+     "why": "글로벌 투자 뉴스 있으나 상방 제한적",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "기술주 전반 하락세 및 약세 전환",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "지수 선물 혼조세 속 방향성 탐색 중",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "상승 모멘텀 미약",
+     "r1": null
+    },
+    {
+     "ticker": "INTC",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "급락 추세 및 기술주 회피",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "AKAM",
+     "TTAN",
+     "SNDK"
+    ],
+    "mom": [
+     "ATRC",
+     "S",
+     "DOCU"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "SentinelOne, Inc.",
+     "ticker": "S",
+     "score": 70,
+     "target_pct": 5,
+     "sector": "사이버보안",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "reason": "AWS와의 협력을 통한 기업용 AI 보안 가드레일 출시로 기술력을 입증했습니다. 당일 모멘텀을 활용한 단타 매매에 적합합니다.",
+     "risk": "사이버보안 섹터 통계적 약세"
+    },
+    {
+     "name": "Akamai Technologies, Inc.",
+     "ticker": "AKAM",
+     "score": 68,
+     "target_pct": 4,
+     "sector": "기술",
+     "basis": [
+      "추세지속"
+     ],
+     "reason": "AI 스케일링과 엣지 애널리틱스 글로벌 채택 확대로 기관의 긍정적 시각이 유지되고 있습니다. 단기 변동성을 이용한 트레이딩이 가능합니다.",
+     "risk": "기술 섹터 회피 심리"
+    },
+    {
+     "name": "Ulta Beauty, Inc.",
+     "ticker": "ULTA",
+     "score": 66,
+     "target_pct": 3,
+     "sector": "소비재",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "reason": "NFL 제휴 체결 및 2026 회계연도 가이던스 상향으로 안정적인 상승 흐름을 보이고 있습니다. 낙폭 과대 장세에서 방어적 단타 매매가 가능합니다.",
+     "risk": "지수 하락에 따른 동반 조정을 주의"
+    },
+    {
+     "name": "Ford Motor Company",
+     "ticker": "F",
+     "score": 65,
+     "target_pct": 3,
+     "sector": "자동차",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "태국 1억 달러 규모 투자 발표 등 글로벌 투자 모멘텀이 작용했습니다. 저가 매수세 유입 시 단기 반등을 노릴 수 있습니다.",
+     "risk": "경기 침체 우려에 따른 수요 둔화"
+    },
+    {
+     "name": "Victorias Secret & Co.",
+     "ticker": "VSXY",
+     "score": 63,
+     "target_pct": 4,
+     "sector": "소비재",
+     "basis": [
+      "거래량급증"
+     ],
+     "reason": "브랜드 재정비 및 구조조정 뉴스와 함께 거래량이 동반되며 큰 폭의 변동성을 기록했습니다. 단기 트레이딩 기회를 제공합니다.",
+     "risk": "실적 부진 우려 및 구조조정 리스크"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "하락",
+    "conf": 65,
+    "why": "전일 S&P500 급락과 VIX 22 상회의 영향으로 하락 압력이 우세함",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "DocuSign, Inc.",
+     "ticker": "DOCU",
+     "score": 78,
+     "sector": "소프트웨어",
+     "basis": [
+      "실적/수주계약",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 5.12,
+      "stopPct": 7.68,
+      "targetPct": 15.36,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.3,
+      "qty": 3,
+      "notional": 265,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 88.28,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "AtriCure, Inc.",
+     "ticker": "ATRC",
+     "score": 75,
+     "sector": "헬스케어",
+     "basis": [
+      "수주계약",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 4.84,
+      "stopPct": 7.26,
+      "targetPct": 14.52,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 6.6,
+      "qty": 5,
+      "notional": 330,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 66.02,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "ServiceTitan, Inc.",
+     "ticker": "TTAN",
+     "score": 72,
+     "sector": "소프트웨어",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 6.87,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 4.62,
+      "qty": 3,
+      "notional": 231,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "하락 국면: 신규 진입 보류",
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 77.08,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
