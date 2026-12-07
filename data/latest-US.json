@@ -1,44 +1,40 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "at": "21:29",
  "data": {
-  "brief": "미국 증시는 S&P500 소폭 상승에도 지수 선물 하락 및 VIX 급등으로 혼조세와 경계감이 공존합니다. 포스트 퀀텀 및 사이버보안 관련주가 강세를 보이나, 기술주 전반의 변동성과 AI 관련 우려를 고려해 엄선된 종목 중심의 선별적 접근이 필요합니다.",
-  "mkt": {
-   "dir": "횡보",
-   "conf": 65,
-   "why": "지수 선물 하락과 VIX 상승 속에서 테마별 순환매가 맞물려 횡보장이 예상됩니다."
-  },
+  "brief": "전일 S&P500 급락과 VIX 상승으로 시장 변동성이 확대된 하락장 국면입니다. 섹터 및 통계적 증거를 바탕으로 소프트웨어와 계약 모멘텀이 있는 종목 중심의 선별적 접근이 필요합니다.",
   "picks": [
    {
-    "name": "Biogen Inc.",
-    "ticker": "BIIB",
-    "score": 82,
-    "sector": "바이오",
+    "name": "DocuSign, Inc.",
+    "ticker": "DOCU",
+    "score": 78,
+    "sector": "소프트웨어",
     "basis": [
-     "뉴스재료"
+     "실적/수주계약",
+     "추세지속"
     ],
-    "reason": "BMO Capital의 투자의견 상향과 목표가 350달러 상향 조정 뉴스가 주가 모멘텀을 강화하고 있습니다. 단기 낙폭 이후 기관 매수 유입 가능성이 높아 스윙 관점에서 유리합니다.",
-    "catalyst": "투자의견 및 목표가 상향",
-    "risk": "RBC의 투자의견 하향 조정 이력 및 변동성 주의",
+    "reason": "연준 피벗 기대감과 현금 부자 소프트웨어 기업으로 주목받으며 견조한 상승세를 기록했습니다. 하락장에서도 상대적 우위에 있는 소프트웨어 섹터로 스윙 매매에 적합합니다.",
+    "catalyst": "소프트웨어 섹터 강세 및 현금 자산 부각",
+    "risk": "시장 전반의 하락 압력 확대",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 3.55,
-     "stopPct": 5.32,
-     "targetPct": 10.65,
+     "atrPct": 5.12,
+     "stopPct": 7.68,
+     "targetPct": 15.36,
      "rr": 2,
      "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 6.17,
-     "qty": 1,
-     "notional": 308,
+     "weightPct": 5.3,
+     "qty": 3,
+     "notional": 265,
      "decision": {
       "version": "S2.0",
-      "action": "conditional",
+      "action": "watch",
       "strategy": "swing",
       "reasons": [
-       "추세 중심의 짧은 스윙"
+       "하락 국면: 신규 진입 보류"
       ],
       "plannedHoldDays": 5,
       "reviewAfterDays": 3,
@@ -50,35 +46,36 @@
     }
    },
    {
-    "name": "F5, Inc.",
-    "ticker": "FFIV",
-    "score": 78,
-    "sector": "사이버보안",
+    "name": "AtriCure, Inc.",
+    "ticker": "ATRC",
+    "score": 75,
+    "sector": "헬스케어",
     "basis": [
-     "정책테마"
+     "수주계약",
+     "추세지속"
     ],
-    "reason": "워싱턴의 양자 보안 문제 해결을 위한 긴급 수요 발생으로 사이버보안 관련 실적 수혜 기대로 급등했습니다. 양자 전환 테마의 지속성이 단기 스윙 매매를 지탱할 것입니다.",
-    "catalyst": "포스트 퀀텀 보안 테마 부각",
-    "risk": "섹터 통계상 사이버보안 주의 신호 존재",
+    "reason": "경쟁사의 임상 롤아웃 중단 반사이익과 BoxX NoAF 등록 소식으로 강력한 상승 모멘텀을 형성했습니다. 개별 호재가 뚜렷하여 단기 추세 지속 가능성이 높습니다.",
+    "catalyst": "경쟁사 제품 롤아웃 중단 및 임상 기대감",
+    "risk": "변동성 장세 속 차익실현 매물 출회",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 4.23,
-     "stopPct": 6.35,
-     "targetPct": 12.69,
+     "atrPct": 4.84,
+     "stopPct": 7.26,
+     "targetPct": 14.52,
      "rr": 2,
      "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 7.84,
-     "qty": 1,
-     "notional": 392,
+     "weightPct": 6.6,
+     "qty": 5,
+     "notional": 330,
      "decision": {
       "version": "S2.0",
-      "action": "conditional",
+      "action": "watch",
       "strategy": "swing",
       "reasons": [
-       "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       "하락 국면: 신규 진입 보류"
       ],
       "plannedHoldDays": 10,
       "reviewAfterDays": 3,
@@ -90,35 +87,36 @@
     }
    },
    {
-    "name": "Netskope, Inc.",
-    "ticker": "NTSK",
-    "score": 75,
+    "name": "ServiceTitan, Inc.",
+    "ticker": "TTAN",
+    "score": 72,
     "sector": "소프트웨어",
     "basis": [
-     "뉴스재료"
+     "실적/수주계약"
     ],
-    "reason": "빅테크의 포스트 퀀텀 전환 촉구와 함께 클라우드 및 보안 관련 종목으로 강한 매수세가 유입되었습니다. 대장주격 흐름과 동조화되어 추가 상승 여력이 있습니다.",
-    "catalyst": "클라우드 및 양자 보안 전환",
-    "risk": "급등 후 차익실현 매물 압력",
+    "reason": "최근 견조한 실적 발표와 AI 채택 가속화로 긍정적인 평가를 받고 있습니다. 소프트웨어 섹터의 상대적 우위와 맞물려 스윙 관점에서 유리합니다.",
+    "catalyst": "AI 채택 확대 및 실적 모멘텀",
+    "risk": "고평가 논란에 따른 가격 조정 우려",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 7.16,
+     "atrPct": 6.87,
      "stopPct": 9,
      "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 5.18,
-     "qty": 7,
-     "notional": 259,
+     "weightPct": 4.62,
+     "qty": 3,
+     "notional": 231,
      "decision": {
       "version": "S2.0",
-      "action": "conditional",
-      "strategy": "swing",
+      "action": "watch",
+      "strategy": "watch",
       "reasons": [
-       "추세 중심의 짧은 스윙"
+       "하락 국면: 신규 진입 보류",
+       "지속 재료·추세 확인 전 관찰"
       ],
       "plannedHoldDays": 5,
       "reviewAfterDays": 3,
@@ -132,178 +130,180 @@
   ],
   "day_cands": [
    {
-    "name": "Quantinuum Inc.",
-    "ticker": "QNT",
-    "score": 80,
-    "target_pct": 6,
-    "sector": "기술",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "양자 컴퓨팅 테마의 중심에서 시장의 주목을 받으며 거래량이 집중되고 있습니다.",
-    "risk": "단기 과열 및 변동성 확대"
-   },
-   {
-    "name": "IonQ, Inc.",
-    "ticker": "IONQ",
-    "score": 76,
+    "name": "SentinelOne, Inc.",
+    "ticker": "S",
+    "score": 70,
     "target_pct": 5,
-    "sector": "기술",
-    "basis": [
-     "거래량급증"
-    ],
-    "reason": "Q-day 타임라인 부각과 함께 양자 컴퓨팅 관련 대장주 모멘텀이 이어지고 있습니다.",
-    "risk": "차익실현 매물 출회 가능성"
-   },
-   {
-    "name": "Lattice Semiconductor Corporation",
-    "ticker": "LSCC",
-    "score": 74,
-    "target_pct": 5,
-    "sector": "반도체",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "NSA 암호화 경고 및 클라우드 CEO의 경고에 따른 반도체 보안 수혜가 부각됩니다.",
-    "risk": "기술주 전반의 투자심리 악화 경계"
-   },
-   {
-    "name": "SailPoint, Inc.",
-    "ticker": "SAIL",
-    "score": 72,
-    "target_pct": 4,
     "sector": "사이버보안",
     "basis": [
-     "뉴스재료"
+     "실적/수주계약"
     ],
-    "reason": "AI 에이전트 아이덴티티 보안 파트너십 발표와 보안주 랠리가 맞물려 강세입니다.",
-    "risk": "단기 급등에 따른 되돌림 위험"
+    "reason": "AWS와의 협력을 통한 기업용 AI 보안 가드레일 출시로 기술력을 입증했습니다. 당일 모멘텀을 활용한 단타 매매에 적합합니다.",
+    "risk": "사이버보안 섹터 통계적 약세"
    },
    {
-    "name": "Rubrik, Inc.",
-    "ticker": "RBRK",
-    "score": 70,
+    "name": "Akamai Technologies, Inc.",
+    "ticker": "AKAM",
+    "score": 68,
     "target_pct": 4,
-    "sector": "소프트웨어",
+    "sector": "기술",
     "basis": [
      "추세지속"
     ],
-    "reason": "클라우드 데이터 보안 및 백업 관련 견조한 모멘텀을 유지하고 있습니다.",
-    "risk": "시장 전반의 하방 압력 주의"
+    "reason": "AI 스케일링과 엣지 애널리틱스 글로벌 채택 확대로 기관의 긍정적 시각이 유지되고 있습니다. 단기 변동성을 이용한 트레이딩이 가능합니다.",
+    "risk": "기술 섹터 회피 심리"
+   },
+   {
+    "name": "Ulta Beauty, Inc.",
+    "ticker": "ULTA",
+    "score": 66,
+    "target_pct": 3,
+    "sector": "소비재",
+    "basis": [
+     "실적/수주계약"
+    ],
+    "reason": "NFL 제휴 체결 및 2026 회계연도 가이던스 상향으로 안정적인 상승 흐름을 보이고 있습니다. 낙폭 과대 장세에서 방어적 단타 매매가 가능합니다.",
+    "risk": "지수 하락에 따른 동반 조정을 주의"
+   },
+   {
+    "name": "Ford Motor Company",
+    "ticker": "F",
+    "score": 65,
+    "target_pct": 3,
+    "sector": "자동차",
+    "basis": [
+     "정책테마"
+    ],
+    "reason": "태국 1억 달러 규모 투자 발표 등 글로벌 투자 모멘텀이 작용했습니다. 저가 매수세 유입 시 단기 반등을 노릴 수 있습니다.",
+    "risk": "경기 침체 우려에 따른 수요 둔화"
+   },
+   {
+    "name": "Victorias Secret & Co.",
+    "ticker": "VSXY",
+    "score": 63,
+    "target_pct": 4,
+    "sector": "소비재",
+    "basis": [
+     "거래량급증"
+    ],
+    "reason": "브랜드 재정비 및 구조조정 뉴스와 함께 거래량이 동반되며 큰 폭의 변동성을 기록했습니다. 단기 트레이딩 기회를 제공합니다.",
+    "risk": "실적 부진 우려 및 구조조정 리스크"
    }
   ],
   "cands": [
    {
-    "ticker": "NTSK",
+    "ticker": "ATRC",
     "rank": 1,
     "verdict": "선택",
-    "why": "포스트 퀀텀 테마 주도주"
+    "why": "개별 호재와 강력한 상승 모멘텀 보유"
    },
    {
-    "ticker": "QNT",
+    "ticker": "S",
     "rank": 2,
-    "verdict": "선택",
-    "why": "양자 컴퓨팅 강한 모멘텀"
+    "verdict": "관찰",
+    "why": "사이버보안 섹터 통계적 열위 반영"
    },
    {
-    "ticker": "IONQ",
+    "ticker": "DOCU",
     "rank": 3,
     "verdict": "선택",
-    "why": "양자 관련 핵심 거래대금 집중"
+    "why": "소프트웨어 섹터 우위 및 현금력 부각"
    },
    {
-    "ticker": "BIIB",
+    "ticker": "VSXY",
     "rank": 4,
-    "verdict": "선택",
-    "why": "애널리스트 상향 조정 수혜"
-   },
-   {
-    "ticker": "FFIV",
-    "rank": 5,
-    "verdict": "선택",
-    "why": "보안 테마 실적 기대감"
-   },
-   {
-    "ticker": "LSCC",
-    "rank": 6,
     "verdict": "관찰",
-    "why": "보안 및 반도체 연계성 확인 필요"
+    "why": "실적 미스 및 구조조정 우려 상존"
    },
    {
-    "ticker": "SAIL",
+    "ticker": "FTNT",
+    "rank": 5,
+    "verdict": "제외",
+    "why": "사이버보안 섹터 회피 및 실적 리스크"
+   },
+   {
+    "ticker": "TTAN",
+    "rank": 6,
+    "verdict": "선택",
+    "why": "소프트웨어 우위 및 AI 채택 모멘텀"
+   },
+   {
+    "ticker": "AKAM",
     "rank": 7,
     "verdict": "관찰",
-    "why": "AI 보안 파트너십 후속 흐름 대기"
+    "why": "기술 섹터 전반의 약세 흐름 고려"
    },
    {
-    "ticker": "RBRK",
+    "ticker": "ETON",
     "rank": 8,
-    "verdict": "관찰",
-    "why": "장기 투자 관점 접근"
+    "verdict": "제외",
+    "why": "내부자 매도 물량 출회 부담"
    },
    {
-    "ticker": "RGTI",
+    "ticker": "DFTX",
     "rank": 9,
     "verdict": "관찰",
-    "why": "양자 섹터 동조화 흐름 모니터링"
+    "why": "FDA 파이프라인 진행 상황 확인 필요"
    },
    {
-    "ticker": "QLYS",
+    "ticker": "PBLS",
     "rank": 10,
-    "verdict": "관찰",
-    "why": "내부자 매도 물량 소화 여부 체크"
+    "verdict": "제외",
+    "why": "뚜렷한 재료 부재"
    },
    {
-    "ticker": "ZS",
+    "ticker": "PACS",
     "rank": 11,
     "verdict": "제외",
-    "why": "단기 급등에 따른 피로감"
+    "why": "현금흐름 대비 고평가 논란"
    },
    {
-    "ticker": "PANW",
+    "ticker": "PLSE",
     "rank": 12,
     "verdict": "제외",
-    "why": "테크주 전반 하락 압력 영향"
+    "why": "단기 급등에 따른 차익실현 압박 심화"
    },
    {
-    "ticker": "LYCA",
+    "ticker": "ULTA",
     "rank": 13,
-    "verdict": "제외",
-    "why": "실적 부진(손실 확대)"
+    "verdict": "관찰",
+    "why": "가이던스 상향이나 지수 영향 관망"
    },
    {
-    "ticker": "CRWD",
+    "ticker": "F",
     "rank": 14,
-    "verdict": "제외",
-    "why": "AI 리스크 영향권"
-   },
-   {
-    "ticker": "RKT",
-    "rank": 15,
-    "verdict": "제외",
-    "why": "주가 하락세 및 성장주 약세"
+    "verdict": "관찰",
+    "why": "글로벌 투자 뉴스 있으나 상방 제한적"
    },
    {
     "ticker": "NVDA",
-    "rank": 16,
+    "rank": 15,
     "verdict": "제외",
-    "why": "AI 악재 영향으로 약보합"
+    "why": "기술주 전반 하락세 및 약세 전환"
    },
    {
     "ticker": "ANT",
-    "rank": 17,
+    "rank": 16,
     "verdict": "제외",
-    "why": "AI 관련 변동성 확대 구간"
+    "why": "지수 선물 혼조세 속 방향성 탐색 중"
    },
    {
     "ticker": "SNDK",
+    "rank": 17,
+    "verdict": "제외",
+    "why": "상승 모멘텀 미약"
+   },
+   {
+    "ticker": "INTC",
     "rank": 18,
     "verdict": "제외",
-    "why": "AI 우려로 인한 기술주 하락 동참"
+    "why": "급락 추세 및 기술주 회피"
    }
   ],
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "뉴스재료 성공 확률이 31%로 낮아 단독 추천은 지양해야 하며, 대부분 종목이 시가갭 하락 후 뚜렷한 반등 모멘텀을 보여주지 못해 원칙에 따라 전 종목 부적합으로 판단하여 보류합니다."
+  "mkt": {
+   "dir": "하락",
+   "conf": 65,
+   "why": "전일 S&P500 급락과 VIX 22 상회의 영향으로 하락 압력이 우세함"
+  }
  }
 }
