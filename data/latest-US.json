@@ -304,6 +304,90 @@
    "dir": "하락",
    "conf": 65,
    "why": "전일 S&P500 급락과 VIX 22 상회의 영향으로 하락 압력이 우세함"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "SentinelOne, Inc.",
+    "ticker": "S",
+    "score": 78,
+    "target_pct": 5,
+    "sector": "보안",
+    "basis": [
+     "실적/수주계약"
+    ],
+    "reason": "AWS 협력 및 AI 보안 가드레일 출시 모멘텀이 개장 후 +1.3% 상승으로 확인됨.",
+    "risk": "변동성 확대 시 빠른 이익 실현 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.65,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.81,
+     "qty": 12,
+     "notional": 390,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Ulta Beauty, Inc.",
+    "ticker": "ULTA",
+    "score": 70,
+    "target_pct": 3,
+    "sector": "유통",
+    "basis": [
+     "실적/수주계약"
+    ],
+    "reason": "가이던스 상향 및 NFL 제휴 효과로 개장 후 +1.4% 안정적 상승 흐름 유지 중.",
+    "risk": "단기 고점 도달 시 차익실현 매물 주의",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 3.05,
+     "stopPct": 2.75,
+     "targetPct": 3.71,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 0,
+     "qty": 0,
+     "notional": 0,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "SentinelOne은 AI 보안 모멘텀을 확인하며 상승 중이고, Ulta Beauty는 가이던스 상향 효과로 안정적 흐름을 보여 선정함. Akamai는 개장 후 하락 전환하여 제외함."
  }
 }
