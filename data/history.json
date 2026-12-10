@@ -10427,21 +10427,21 @@
      "rank": 12,
      "verdict": "선택",
      "why": "낙폭 과대 후 강한 기술적 반등",
-     "r1": null
+     "r1": -3.3
     },
     {
      "ticker": "BB",
      "rank": 13,
      "verdict": "선택",
      "why": "소매 투자자 관심 및 지분 이슈",
-     "r1": null
+     "r1": -2.6
     },
     {
      "ticker": "CMCSA",
      "rank": 14,
      "verdict": "관찰",
      "why": "통신 M&A 버즈 동조화",
-     "r1": null
+     "r1": -0.7
     },
     {
      "ticker": "NVDA",
@@ -10469,7 +10469,7 @@
      "rank": 18,
      "verdict": "제외",
      "why": "금리 관련 뉴스 위주로 모멘텀 부족",
-     "r1": null
+     "r1": 1.1
     }
    ],
    "bl": {
@@ -10770,7 +10770,386 @@
     "brief": "개장 후 데이터가 사전 선정 논리를 뚜렷하게 확인시켜 주는 종목이 없어 전 종목 보류합니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": 1.1,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": 1.9,
+    "blr": {
+     "rand": -0.9,
+     "mom": 0.3
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "market": "US",
+   "regime": "하락",
+   "rules": [
+    "단타 실패 분해: 시장충격4·목표과다1·선정3 → 선정 강화",
+    "근거'추세지속' 성공40%(20) → 단독추천 지양",
+    "근거'수주계약' 성공40%(10) → 단독추천 지양",
+    "근거'뉴스재료' 성공35%(17) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "MBX",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "임상 성공 및 목표가 상향으로 스윙 최우선 후보",
+     "r1": null
+    },
+    {
+     "ticker": "AVAV",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "과도한 매도세 후 저가 매수세 유입",
+     "r1": null
+    },
+    {
+     "ticker": "CHWY",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "실적 호조 및 목표가 상향 지속",
+     "r1": null
+    },
+    {
+     "ticker": "MOD",
+     "rank": 4,
+     "verdict": "관찰",
+     "why": "삼성 AI 투자 모멘텀 기반 단기 관찰",
+     "r1": null
+    },
+    {
+     "ticker": "DNTH",
+     "rank": 5,
+     "verdict": "관찰",
+     "why": "신약 개발 및 공모 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "NAVN",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "영업이익 흑자 전환 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "MARA",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "비트코인 관련 변동성 활용",
+     "r1": null
+    },
+    {
+     "ticker": "CIFR",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "AI 인프라 수혜 기대감",
+     "r1": null
+    },
+    {
+     "ticker": "VKTX",
+     "rank": 9,
+     "verdict": "관찰",
+     "why": "M&A 관련 뉴스 지속",
+     "r1": null
+    },
+    {
+     "ticker": "FRVO",
+     "rank": 10,
+     "verdict": "관찰",
+     "why": "구글 전력 계약 재료",
+     "r1": null
+    },
+    {
+     "ticker": "KRMN",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "단순 추천 종목으로 모멘텀 부족",
+     "r1": null
+    },
+    {
+     "ticker": "MU",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "기술주 회피 전략 적용",
+     "r1": null
+    },
+    {
+     "ticker": "USAR",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "애널리스트 목표가 하향",
+     "r1": null
+    },
+    {
+     "ticker": "PURR",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "단기 변동성 과다",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "지수 선물 하락 및 기술주 회피",
+     "r1": null
+    },
+    {
+     "ticker": "NU",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "상대적 모멘텀 약함",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "추가 상승 여력 제한적",
+     "r1": null
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "거래 모멘텀 부족",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "NVDA",
+     "MARA",
+     "CIFR"
+    ],
+    "mom": [
+     "MBX",
+     "AVAV",
+     "CHWY"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "Modexus Solutions, Inc.",
+     "ticker": "MOD",
+     "score": 82,
+     "target_pct": 6,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료",
+      "거래량급증"
+     ],
+     "reason": "삼성의 대규모 AI 관련 투자 소식과 함께 거래량이 급증하며 강한 당일 모멘텀을 형성했습니다. 단기 변동성을 활용한 트레이딩에 적합합니다.",
+     "catalyst": "삼성의 AI 대규모 투자 발표",
+     "risk": "단기 급등 후 변동성 확대"
+    },
+    {
+     "name": "Dianthus Therapeutics, Inc.",
+     "ticker": "DNTH",
+     "score": 79,
+     "target_pct": 5,
+     "sector": "헬스케어",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "reason": "대규모 공모 발행과 신약 개발 모멘텀이 맞물리며 주가가 강세를 보이고 있습니다. 헬스케어 섹터 우위 통계를 참고하여 단기 접근합니다.",
+     "catalyst": "공모 발행 및 파이프라인 모멘텀",
+     "risk": "공모 물량 출회 가능성"
+    },
+    {
+     "name": "Navan, Inc.",
+     "ticker": "NAVN",
+     "score": 75,
+     "target_pct": 5,
+     "sector": "기술",
+     "basis": [
+      "실적",
+      "뉴스재료"
+     ],
+     "reason": "첫 GAAP 영업이익 흑자 달성 뉴스로 장기 성장성과 함께 단기 매수세가 유입되고 있습니다. 실적 개선 모멘텀을 활용한 단타가 가능합니다.",
+     "catalyst": "첫 GAAP 영업이익 흑자 달성",
+     "risk": "기술주 전반의 지수 영향"
+    },
+    {
+     "name": "Fervo Energy Company",
+     "ticker": "FRVO",
+     "score": 74,
+     "target_pct": 6,
+     "sector": "에너지",
+     "basis": [
+      "수주계약",
+      "뉴스재료"
+     ],
+     "reason": "구글과의 전력 공급 계약 체결 소식으로 저평가 매력이 부각되며 거래가 몰리고 있습니다. 명확한 재료를 바탕으로 단기 반등을 노립니다.",
+     "catalyst": "구글 전력 공급 계약",
+     "risk": "연초 대비 주가 하락 추세 잔존"
+    },
+    {
+     "name": "MARA Holdings, Inc.",
+     "ticker": "MARA",
+     "score": 72,
+     "target_pct": 5,
+     "sector": "금융",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "reason": "비트코인 관련 시장 관심 증대와 함께 관련주로 매수세가 유입되고 있습니다. 암호화폐 가격 변동에 연동된 단기 트레이딩 대상입니다.",
+     "catalyst": "비트코인 관련 시장 관심",
+     "risk": "암호화폐 시장 변동성 위험"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "하락",
+    "conf": 65,
+    "why": "지수선물 하락과 VIX 상승으로 하방 압력이 우세함",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "MBX Biosciences, Inc.",
+     "ticker": "MBX",
+     "score": 85,
+     "sector": "헬스케어",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 8.07,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 4.82,
+      "qty": 3,
+      "notional": 241,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 80.38,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "AeroVironment, Inc.",
+     "ticker": "AVAV",
+     "score": 80,
+     "sector": "방산",
+     "basis": [
+      "낙폭과대",
+      "뉴스재료"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 6.53,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 2.8,
+      "qty": 1,
+      "notional": 140,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "하락 국면: 신규 진입 보류",
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 140.05,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Chewy, Inc.",
+     "ticker": "CHWY",
+     "score": 78,
+     "sector": "소비재",
+     "basis": [
+      "실적",
+      "뉴스재료"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 4.59,
+      "stopPct": 6.88,
+      "targetPct": 13.77,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 6.86,
+      "qty": 13,
+      "notional": 343,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 26.38,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
