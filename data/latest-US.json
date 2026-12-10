@@ -1,34 +1,34 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "at": "21:29",
  "data": {
-  "brief": "전일 S&P500은 상승했으나 지수선물이 하락하고 VIX가 23대로 상승하며 변동성이 확대되는 하락장 국면입니다. 기술주와 사이버보안 섹터는 회피하고, M&A 및 행동주의 펀드 개입 등 개별 강력한 모멘텀을 지닌 종목 위주로 선별 접근합니다.",
+  "brief": "지수선물 하락과 VIX 상승 등 변동성 확대 국면에서 모멘텀이 강한 종목들을 선별했습니다. 과거 유사 국면의 실측 데이터를 반영하여 변동성이 큰 기술주를 회피하고 검증된 재료를 지닌 종목 위주로 구성했습니다.",
   "picks": [
    {
-    "name": "Charter Communications, Inc.",
-    "ticker": "CHTR",
+    "name": "MBX Biosciences, Inc.",
+    "ticker": "MBX",
     "score": 85,
-    "sector": "통신",
+    "sector": "헬스케어",
     "basis": [
      "뉴스재료",
      "추세지속"
     ],
-    "reason": "텔코 랠리 속 M&A 및 합병 기대감이 부각되며 강한 상승 모멘텀을 유지하고 있습니다. 변동성 장세에서 상대적 방어력과 수급 집중도가 높습니다.",
-    "catalyst": "합병 및 M&A 루머",
-    "risk": "통신 업종 규제 및 시장 변동성 확대",
+    "reason": "비만 치료제 임상 성공 결과와 함께 대형 투자사의 목표가 상향 조치가 이어지며 강력한 모멘텀을 형성했습니다. 헬스케어 섹터의 높은 성공 확률 통계를 바탕으로 스윙 관점 매수 유효합니다.",
+    "catalyst": "비만 임상 성공 및 목표가 상향",
+    "risk": "바이오 섹터 특유의 높은 변동성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 5.19,
-     "stopPct": 7.79,
-     "targetPct": 15.57,
+     "atrPct": 8.07,
+     "stopPct": 9,
+     "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 3.57,
-     "qty": 1,
-     "notional": 178,
+     "weightPct": 4.82,
+     "qty": 3,
+     "notional": 241,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -46,29 +46,30 @@
     }
    },
    {
-    "name": "Owens Corning Inc",
-    "ticker": "OC",
-    "score": 82,
-    "sector": "건자재",
+    "name": "AeroVironment, Inc.",
+    "ticker": "AVAV",
+    "score": 80,
+    "sector": "방산",
     "basis": [
+     "낙폭과대",
      "뉴스재료"
     ],
-    "reason": "행동주의 펀드 안코라의 전략적 검토 요구 및 저평가 부각으로 주가가 급등했습니다. 목표가 상향 조정 리포트가 이어지며 추가 상승 여력이 있습니다.",
-    "catalyst": "행동주의 펀드 개입 및 목표가 상향",
-    "risk": "거시경제 둔화에 따른 건설 수요 위축",
+    "reason": "최근 과도한 매도세 이후 대형 증권사의 높은 목표가 제시에 힘입어 낙폭 과대 매수세가 유입되고 있습니다. 실적 기반의 반등 추세가 이어질 것으로 기대됩니다.",
+    "catalyst": "과도한 매도세 이후 저가 매수세 유입",
+    "risk": "단기 급등에 따른 차익실현 물량",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 4.03,
-     "stopPct": 6.04,
-     "targetPct": 12.09,
+     "atrPct": 6.53,
+     "stopPct": 9,
+     "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 7.87,
-     "qty": 3,
-     "notional": 394,
+     "weightPct": 2.8,
+     "qty": 1,
+     "notional": 140,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -87,30 +88,30 @@
     }
    },
    {
-    "name": "Applovin Corporation",
-    "ticker": "APP",
-    "score": 80,
-    "sector": "기술",
+    "name": "Chewy, Inc.",
+    "ticker": "CHWY",
+    "score": 78,
+    "sector": "소비재",
     "basis": [
-     "뉴스재료",
-     "추세지속"
+     "실적",
+     "뉴스재료"
     ],
-    "reason": "투자자와 애널리스트의 동반 매수세 유입으로 강한 상승세를 기록 중입니다. 강력한 실적 기반의 추세 지속성이 돋보입니다.",
-    "catalyst": "애널리스트 상향 및 투자자 유입",
-    "risk": "기술주 전반의 수급 불안정",
+    "reason": "실적 호조와 함께 주요 기관의 목표가 상향 조치가 지속되며 긍정적인 추세를 유지하고 있습니다. 견조한 실적을 바탕으로 안정적인 스윙 접근이 가능합니다.",
+    "catalyst": "어닝 서프라이즈 및 목표가 상향",
+    "risk": "지수 하락 시 동반 조정 가능성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 6.51,
-     "stopPct": 9,
-     "targetPct": 18,
+     "atrPct": 4.59,
+     "stopPct": 6.88,
+     "targetPct": 13.77,
      "rr": 2,
-     "maxHoldDays": 5,
+     "maxHoldDays": 15,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 0,
-     "qty": 0,
-     "notional": 0,
+     "weightPct": 6.86,
+     "qty": 13,
+     "notional": 343,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -118,9 +119,9 @@
       "reasons": [
        "하락 국면: 신규 진입 보류"
       ],
-      "plannedHoldDays": 5,
+      "plannedHoldDays": 15,
       "reviewAfterDays": 3,
-      "maxHoldDays": 5,
+      "maxHoldDays": 15,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -130,184 +131,190 @@
   ],
   "day_cands": [
    {
-    "name": "Manchester United",
-    "ticker": "MANU",
-    "score": 78,
-    "target_pct": 5,
-    "sector": "엔터테인먼트",
+    "name": "Modexus Solutions, Inc.",
+    "ticker": "MOD",
+    "score": 82,
+    "target_pct": 6,
+    "sector": "기술",
     "basis": [
      "뉴스재료",
      "거래량급증"
     ],
-    "reason": "인수합병 루머와 현금 흐름 가치 부각으로 거래량이 급증하며 단기 모멘텀이 매우 강합니다.",
-    "risk": "루머 소멸 시 급락 위험"
+    "reason": "삼성의 대규모 AI 관련 투자 소식과 함께 거래량이 급증하며 강한 당일 모멘텀을 형성했습니다. 단기 변동성을 활용한 트레이딩에 적합합니다.",
+    "catalyst": "삼성의 AI 대규모 투자 발표",
+    "risk": "단기 급등 후 변동성 확대"
    },
    {
-    "name": "United Natural Foods, Inc.",
-    "ticker": "UNFI",
+    "name": "Dianthus Therapeutics, Inc.",
+    "ticker": "DNTH",
+    "score": 79,
+    "target_pct": 5,
+    "sector": "헬스케어",
+    "basis": [
+     "뉴스재료",
+     "추세지속"
+    ],
+    "reason": "대규모 공모 발행과 신약 개발 모멘텀이 맞물리며 주가가 강세를 보이고 있습니다. 헬스케어 섹터 우위 통계를 참고하여 단기 접근합니다.",
+    "catalyst": "공모 발행 및 파이프라인 모멘텀",
+    "risk": "공모 물량 출회 가능성"
+   },
+   {
+    "name": "Navan, Inc.",
+    "ticker": "NAVN",
     "score": 75,
-    "target_pct": 4,
-    "sector": "유통",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "이익 반등과 장기 투자 관점의 핵심 테이크아웃 보도가 나오며 단기 수급이 유입되고 있습니다.",
-    "risk": "단기 급등에 따른 차익실현 매물"
-   },
-   {
-    "name": "John Wiley & Sons, Inc.",
-    "ticker": "WLY",
-    "score": 74,
-    "target_pct": 4,
-    "sector": "미디어",
-    "basis": [
-     "실적"
-    ],
-    "reason": "Q2 실적 발표 서머리와 함께 안정적인 실적 모멘텀이 단기 매수세를 자극하고 있습니다.",
-    "risk": "상승폭 제한 가능성"
-   },
-   {
-    "name": "Fastly, Inc.",
-    "ticker": "FSLY",
-    "score": 72,
     "target_pct": 5,
     "sector": "기술",
     "basis": [
-     "낙폭과대"
-    ],
-    "reason": "과거 낙폭에 따른 기술적 반등이 9% 이상 강하게 출현하며 단기 트레이딩 구간을 제공합니다.",
-    "risk": "추세 하락 중 기술적 반등에 불과"
-   },
-   {
-    "name": "BlackBerry Limited",
-    "ticker": "BB",
-    "score": 70,
-    "target_pct": 6,
-    "sector": "사이버보안",
-    "basis": [
+     "실적",
      "뉴스재료"
     ],
-    "reason": "소매 투자자들의 관심 집중과 Arctic Wolf 지분 관련 기대감이 주가에 활력을 불어넣고 있습니다.",
-    "risk": "사이버보안 섹터 회피 성향 및 변동성"
+    "reason": "첫 GAAP 영업이익 흑자 달성 뉴스로 장기 성장성과 함께 단기 매수세가 유입되고 있습니다. 실적 개선 모멘텀을 활용한 단타가 가능합니다.",
+    "catalyst": "첫 GAAP 영업이익 흑자 달성",
+    "risk": "기술주 전반의 지수 영향"
+   },
+   {
+    "name": "Fervo Energy Company",
+    "ticker": "FRVO",
+    "score": 74,
+    "target_pct": 6,
+    "sector": "에너지",
+    "basis": [
+     "수주계약",
+     "뉴스재료"
+    ],
+    "reason": "구글과의 전력 공급 계약 체결 소식으로 저평가 매력이 부각되며 거래가 몰리고 있습니다. 명확한 재료를 바탕으로 단기 반등을 노립니다.",
+    "catalyst": "구글 전력 공급 계약",
+    "risk": "연초 대비 주가 하락 추세 잔존"
+   },
+   {
+    "name": "MARA Holdings, Inc.",
+    "ticker": "MARA",
+    "score": 72,
+    "target_pct": 5,
+    "sector": "금융",
+    "basis": [
+     "뉴스재료",
+     "추세지속"
+    ],
+    "reason": "비트코인 관련 시장 관심 증대와 함께 관련주로 매수세가 유입되고 있습니다. 암호화폐 가격 변동에 연동된 단기 트레이딩 대상입니다.",
+    "catalyst": "비트코인 관련 시장 관심",
+    "risk": "암호화폐 시장 변동성 위험"
    }
   ],
   "cands": [
    {
-    "ticker": "FRHC",
+    "ticker": "MBX",
     "rank": 1,
     "verdict": "선택",
-    "why": "상승률 최상위이나 카자흐스탄 은행 리스크 관리 필요"
+    "why": "임상 성공 및 목표가 상향으로 스윙 최우선 후보"
    },
    {
-    "ticker": "MANU",
+    "ticker": "AVAV",
     "rank": 2,
     "verdict": "선택",
-    "why": "인수합병 루머로 단기 모멘텀 우수"
+    "why": "과도한 매도세 후 저가 매수세 유입"
    },
    {
-    "ticker": "UNFI",
+    "ticker": "CHWY",
     "rank": 3,
     "verdict": "선택",
-    "why": "이익 반등 기대감 유효"
+    "why": "실적 호조 및 목표가 상향 지속"
    },
    {
-    "ticker": "WLY",
+    "ticker": "MOD",
     "rank": 4,
-    "verdict": "선택",
-    "why": "실적 발표 및 안정적 흐름"
+    "verdict": "관찰",
+    "why": "삼성 AI 투자 모멘텀 기반 단기 관찰"
    },
    {
-    "ticker": "CHTR",
+    "ticker": "DNTH",
     "rank": 5,
-    "verdict": "선택",
-    "why": "M&A 버즈 및 텔코 랠리 수혜"
+    "verdict": "관찰",
+    "why": "신약 개발 및 공모 모멘텀"
    },
    {
-    "ticker": "APP",
+    "ticker": "NAVN",
     "rank": 6,
-    "verdict": "선택",
-    "why": "이중 호재로 인한 강력한 추세"
+    "verdict": "관찰",
+    "why": "영업이익 흑자 전환 모멘텀"
    },
    {
-    "ticker": "SAIL",
+    "ticker": "MARA",
     "rank": 7,
-    "verdict": "선택",
-    "why": "목표가 상향 리포트 다수 발행"
+    "verdict": "관찰",
+    "why": "비트코인 관련 변동성 활용"
    },
    {
-    "ticker": "ATEN",
+    "ticker": "CIFR",
     "rank": 8,
     "verdict": "관찰",
-    "why": "대규모 유상증자로 인한 희석 우려"
+    "why": "AI 인프라 수혜 기대감"
    },
    {
-    "ticker": "FTNT",
+    "ticker": "VKTX",
     "rank": 9,
     "verdict": "관찰",
-    "why": "비즈니스 업데이트 앞둔 선반영 가능성"
+    "why": "M&A 관련 뉴스 지속"
    },
    {
-    "ticker": "OC",
+    "ticker": "FRVO",
     "rank": 10,
-    "verdict": "선택",
-    "why": "행동주의 펀드 개입 및 목표가 상향"
+    "verdict": "관찰",
+    "why": "구글 전력 계약 재료"
    },
    {
-    "ticker": "EXTR",
+    "ticker": "KRMN",
     "rank": 11,
-    "verdict": "관찰",
-    "why": "중립 의견 및 제한적 상승"
+    "verdict": "제외",
+    "why": "단순 추천 종목으로 모멘텀 부족"
    },
    {
-    "ticker": "FSLY",
+    "ticker": "MU",
     "rank": 12,
-    "verdict": "선택",
-    "why": "낙폭 과대 후 강한 기술적 반등"
+    "verdict": "제외",
+    "why": "기술주 회피 전략 적용"
    },
    {
-    "ticker": "BB",
+    "ticker": "USAR",
     "rank": 13,
-    "verdict": "선택",
-    "why": "소매 투자자 관심 및 지분 이슈"
+    "verdict": "제외",
+    "why": "애널리스트 목표가 하향"
    },
    {
-    "ticker": "CMCSA",
+    "ticker": "PURR",
     "rank": 14,
-    "verdict": "관찰",
-    "why": "통신 M&A 버즈 동조화"
+    "verdict": "제외",
+    "why": "단기 변동성 과다"
    },
    {
     "ticker": "NVDA",
     "rank": 15,
     "verdict": "제외",
-    "why": "중국 수출 규제 강화로 하락세"
+    "why": "지수 선물 하락 및 기술주 회피"
    },
    {
-    "ticker": "ANT",
+    "ticker": "NU",
     "rank": 16,
     "verdict": "제외",
-    "why": "매크로 불확실성 및 금리 우려"
+    "why": "상대적 모멘텀 약함"
    },
    {
     "ticker": "SNDK",
     "rank": 17,
     "verdict": "제외",
-    "why": "업황 우려 및 하락세 지속"
+    "why": "추가 상승 여력 제한적"
    },
    {
-    "ticker": "SOFI",
+    "ticker": "SPCX",
     "rank": 18,
     "verdict": "제외",
-    "why": "금리 관련 뉴스 위주로 모멘텀 부족"
+    "why": "거래 모멘텀 부족"
    }
   ],
   "mkt": {
    "dir": "하락",
    "conf": 65,
-   "why": "지수선물 약세 및 VIX 상승으로 변동성 확대 국면"
-  },
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "개장 후 데이터가 사전 선정 논리를 뚜렷하게 확인시켜 주는 종목이 없어 전 종목 보류합니다."
+   "why": "지수선물 하락과 VIX 상승으로 하방 압력이 우세함"
+  }
  }
 }
