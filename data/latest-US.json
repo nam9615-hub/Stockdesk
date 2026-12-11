@@ -1,34 +1,74 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "at": "21:29",
  "data": {
-  "brief": "지수선물 하락과 VIX 상승 등 변동성 확대 국면에서 모멘텀이 강한 종목들을 선별했습니다. 과거 유사 국면의 실측 데이터를 반영하여 변동성이 큰 기술주를 회피하고 검증된 재료를 지닌 종목 위주로 구성했습니다.",
+  "brief": "전일 S&P 500의 급락(-2.9%)과 VIX 25의 높은 변동성 속에서 시장은 방어적 태세를 유지하고 있습니다. 지수 선물은 소폭 반등(+0.3%)하고 있으나, 뉴스 재료와 수주 계약 단독 추천의 낮은 성공률 통계를 반영해 철저한 리스크 관리가 필요합니다. 따라서 낙폭 과대 및 개별 모멘텀이 검증된 종목 중심의 선별적 접근을 취합니다.",
   "picks": [
    {
-    "name": "MBX Biosciences, Inc.",
-    "ticker": "MBX",
-    "score": 85,
-    "sector": "헬스케어",
+    "name": "Viking Therapeutics",
+    "ticker": "VKTX",
+    "score": 82,
+    "sector": "바이오",
+    "basis": [
+     "뉴스재료"
+    ],
+    "reason": "인수합병(M&A) 루머와 경영진 매각 계획 사이에서 리테일 매수세가 유입되며 강한 상승 탄력을 보이고 있습니다. 변동성이 크나 핵심 모멘텀이 유지되고 있어 스윙 관점에서 주목됩니다.",
+    "catalyst": "AbbVie 인수합병 루머 및 2027년 성장 기대감",
+    "risk": "경영진 지분 매각 계획에 따른 단기 변동성 확대",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "swing",
+     "atrPct": 6.17,
+     "stopPct": 9,
+     "targetPct": 18,
+     "rr": 2,
+     "maxHoldDays": 5,
+     "riskPct": 0.5,
+     "maxWeightPct": 10,
+     "weightPct": 4.85,
+     "qty": 6,
+     "notional": 242,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "swing",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 5,
+      "reviewAfterDays": 3,
+      "maxHoldDays": 5,
+      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Skydance Corporation",
+    "ticker": "SKYD",
+    "score": 78,
+    "sector": "미디어",
     "basis": [
      "뉴스재료",
-     "추세지속"
+     "수주계약"
     ],
-    "reason": "비만 치료제 임상 성공 결과와 함께 대형 투자사의 목표가 상향 조치가 이어지며 강력한 모멘텀을 형성했습니다. 헬스케어 섹터의 높은 성공 확률 통계를 바탕으로 스윙 관점 매수 유효합니다.",
-    "catalyst": "비만 임상 성공 및 목표가 상향",
-    "risk": "바이오 섹터 특유의 높은 변동성",
+    "reason": "대규모 내부자 매수($9.8M 이상)가 SEC 공시를 통해 확인되며 주가 하방 경직성을 확보했습니다. 모건스탠리의 목표가 조정과 함께 저가 매수세 유입 가능성이 높습니다.",
+    "catalyst": "대규모 내부자 자사주 매입 및 목표가 유지",
+    "risk": "미디어 섹터 전반의 투자 심리 위축 가능성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 8.07,
-     "stopPct": 9,
-     "targetPct": 18,
+     "atrPct": 4.42,
+     "stopPct": 6.63,
+     "targetPct": 13.26,
      "rr": 2,
-     "maxHoldDays": 5,
+     "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 4.82,
-     "qty": 3,
-     "notional": 241,
+     "weightPct": 7.48,
+     "qty": 54,
+     "notional": 374,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -36,9 +76,9 @@
       "reasons": [
        "하락 국면: 신규 진입 보류"
       ],
-      "plannedHoldDays": 5,
+      "plannedHoldDays": 10,
       "reviewAfterDays": 3,
-      "maxHoldDays": 5,
+      "maxHoldDays": 10,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -46,72 +86,30 @@
     }
    },
    {
-    "name": "AeroVironment, Inc.",
-    "ticker": "AVAV",
-    "score": 80,
-    "sector": "방산",
+    "name": "XPeng Inc.",
+    "ticker": "XPEV",
+    "score": 75,
+    "sector": "자동차",
     "basis": [
-     "낙폭과대",
-     "뉴스재료"
+     "뉴스재료",
+     "정책테마"
     ],
-    "reason": "최근 과도한 매도세 이후 대형 증권사의 높은 목표가 제시에 힘입어 낙폭 과대 매수세가 유입되고 있습니다. 실적 기반의 반등 추세가 이어질 것으로 기대됩니다.",
-    "catalyst": "과도한 매도세 이후 저가 매수세 유입",
-    "risk": "단기 급등에 따른 차익실현 물량",
+    "reason": "홍콩 R&D 센터 설립을 통한 피지컬 AI 연구 가속화 뉴스가 주가에 긍정적으로 작용하고 있습니다. 경쟁사의 가이던스 하향 속에서도 차별화된 기술 모멘텀을 보여줍니다.",
+    "catalyst": "홍콩 R&D 센터 설립 및 피지컬 AI 연구 진척",
+    "risk": "중국 전기차 섹터 경쟁 심화 및 거시 경제 불확실성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 6.53,
-     "stopPct": 9,
-     "targetPct": 18,
+     "atrPct": 5.58,
+     "stopPct": 8.37,
+     "targetPct": 16.74,
      "rr": 2,
-     "maxHoldDays": 5,
+     "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 2.8,
-     "qty": 1,
-     "notional": 140,
-     "decision": {
-      "version": "S2.0",
-      "action": "watch",
-      "strategy": "watch",
-      "reasons": [
-       "하락 국면: 신규 진입 보류",
-       "지속 재료·추세 확인 전 관찰"
-      ],
-      "plannedHoldDays": 5,
-      "reviewAfterDays": 3,
-      "maxHoldDays": 5,
-      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
-      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
-      "allowAutoOrder": false
-     }
-    }
-   },
-   {
-    "name": "Chewy, Inc.",
-    "ticker": "CHWY",
-    "score": 78,
-    "sector": "소비재",
-    "basis": [
-     "실적",
-     "뉴스재료"
-    ],
-    "reason": "실적 호조와 함께 주요 기관의 목표가 상향 조치가 지속되며 긍정적인 추세를 유지하고 있습니다. 견조한 실적을 바탕으로 안정적인 스윙 접근이 가능합니다.",
-    "catalyst": "어닝 서프라이즈 및 목표가 상향",
-    "risk": "지수 하락 시 동반 조정 가능성",
-    "plan": {
-     "engine": "R2.0",
-     "strategy": "swing",
-     "atrPct": 4.59,
-     "stopPct": 6.88,
-     "targetPct": 13.77,
-     "rr": 2,
-     "maxHoldDays": 15,
-     "riskPct": 0.5,
-     "maxWeightPct": 10,
-     "weightPct": 6.86,
-     "qty": 13,
-     "notional": 343,
+     "weightPct": 5.81,
+     "qty": 34,
+     "notional": 290,
      "decision": {
       "version": "S2.0",
       "action": "watch",
@@ -119,9 +117,9 @@
       "reasons": [
        "하락 국면: 신규 진입 보류"
       ],
-      "plannedHoldDays": 15,
+      "plannedHoldDays": 10,
       "reviewAfterDays": 3,
-      "maxHoldDays": 15,
+      "maxHoldDays": 10,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -131,193 +129,181 @@
   ],
   "day_cands": [
    {
-    "name": "Modexus Solutions, Inc.",
-    "ticker": "MOD",
-    "score": 82,
-    "target_pct": 6,
-    "sector": "기술",
-    "basis": [
-     "뉴스재료",
-     "거래량급증"
-    ],
-    "reason": "삼성의 대규모 AI 관련 투자 소식과 함께 거래량이 급증하며 강한 당일 모멘텀을 형성했습니다. 단기 변동성을 활용한 트레이딩에 적합합니다.",
-    "catalyst": "삼성의 AI 대규모 투자 발표",
-    "risk": "단기 급등 후 변동성 확대"
-   },
-   {
-    "name": "Dianthus Therapeutics, Inc.",
-    "ticker": "DNTH",
-    "score": 79,
-    "target_pct": 5,
-    "sector": "헬스케어",
-    "basis": [
-     "뉴스재료",
-     "추세지속"
-    ],
-    "reason": "대규모 공모 발행과 신약 개발 모멘텀이 맞물리며 주가가 강세를 보이고 있습니다. 헬스케어 섹터 우위 통계를 참고하여 단기 접근합니다.",
-    "catalyst": "공모 발행 및 파이프라인 모멘텀",
-    "risk": "공모 물량 출회 가능성"
-   },
-   {
-    "name": "Navan, Inc.",
-    "ticker": "NAVN",
-    "score": 75,
-    "target_pct": 5,
-    "sector": "기술",
-    "basis": [
-     "실적",
-     "뉴스재료"
-    ],
-    "reason": "첫 GAAP 영업이익 흑자 달성 뉴스로 장기 성장성과 함께 단기 매수세가 유입되고 있습니다. 실적 개선 모멘텀을 활용한 단타가 가능합니다.",
-    "catalyst": "첫 GAAP 영업이익 흑자 달성",
-    "risk": "기술주 전반의 지수 영향"
-   },
-   {
-    "name": "Fervo Energy Company",
-    "ticker": "FRVO",
+    "name": "Brady Corporation",
+    "ticker": "BRC",
     "score": 74,
-    "target_pct": 6,
-    "sector": "에너지",
+    "target_pct": 4,
+    "sector": "제조업",
     "basis": [
-     "수주계약",
-     "뉴스재료"
+     "뉴스재료",
+     "실적"
     ],
-    "reason": "구글과의 전력 공급 계약 체결 소식으로 저평가 매력이 부각되며 거래가 몰리고 있습니다. 명확한 재료를 바탕으로 단기 반등을 노립니다.",
-    "catalyst": "구글 전력 공급 계약",
-    "risk": "연초 대비 주가 하락 추세 잔존"
+    "reason": "실적 호조(Earnings Beat)와 1억 달러 규모의 자사주 매입 프로그램 확대로 기관 및 개인의 관심이 집중되었습니다. 낙폭 이후 반등 모멘텀을 활용한 단타 매매에 적합합니다.",
+    "risk": "단기 급등에 따른 차익실현 매물 출회"
    },
    {
-    "name": "MARA Holdings, Inc.",
-    "ticker": "MARA",
+    "name": "Karman Holdings Inc.",
+    "ticker": "KRMN",
     "score": 72,
     "target_pct": 5,
+    "sector": "우주항공",
+    "basis": [
+     "수주계약"
+    ],
+    "reason": "L3하리스와의 3억 달러 규모 솔리드 로켓 모터 노즐 공급 계약 체결로 실질적인 수주 모멘텀을 확보했습니다. 방산 및 우주 테마 내에서 강한 당일 탄력이 기대됩니다.",
+    "risk": "지정학적 및 계약 이행 관련 지연 리스크"
+   },
+   {
+    "name": "Maase Inc.",
+    "ticker": "MAAS",
+    "score": 70,
+    "target_pct": 4,
+    "sector": "기타",
+    "basis": [
+     "수주계약"
+    ],
+    "reason": "칭다오 마이시 유닛이 이륜차 EV 제조업체와 신규 공급 계약을 체결하며 재료를 형성했습니다. 소형주 특유의 빠른 순환매를 노린 단타 접근이 유효합니다.",
+    "risk": "유동성 부족에 따른 호가 공백 위험"
+   },
+   {
+    "name": "Planet Labs PBC",
+    "score": 68,
+    "target_pct": 5,
+    "sector": "기술",
+    "basis": [
+     "뉴스재료"
+    ],
+    "reason": "도이체방크의 목표가 하향에도 매수(Buy) 의견을 유지하며 방어력을 보이고 있습니다. 기술주 회피 패턴이 있으나 개별 종목의 저가 매수세 유입 여부를 테스트할 수 있습니다.",
+    "risk": "목표가 하향 조정에 따른 투자 심리 냉판",
+    "ticker": "PL"
+   },
+   {
+    "name": "Freedom Holding Corp.",
+    "ticker": "FRHC",
+    "score": 65,
+    "target_pct": 4,
     "sector": "금융",
     "basis": [
-     "뉴스재료",
-     "추세지속"
+     "뉴스재료"
     ],
-    "reason": "비트코인 관련 시장 관심 증대와 함께 관련주로 매수세가 유입되고 있습니다. 암호화폐 가격 변동에 연동된 단기 트레이딩 대상입니다.",
-    "catalyst": "비트코인 관련 시장 관심",
-    "risk": "암호화폐 시장 변동성 위험"
+    "reason": "S&플레이의 국제 신용등급 유지 발표로 대형주 장세 속에서 상대적 안정감을 제공합니다. 시장 하락 방어적인 성격의 단기 트레이딩 후보입니다.",
+    "risk": "광범위한 시장 매도세 지속 시 동반 하락 위험"
    }
   ],
   "cands": [
    {
-    "ticker": "MBX",
+    "ticker": "VKTX",
     "rank": 1,
     "verdict": "선택",
-    "why": "임상 성공 및 목표가 상향으로 스윙 최우선 후보"
+    "why": "인수합병 루머와 리테일 매수세 유입으로 가장 강한 모멘텀 보유"
    },
    {
-    "ticker": "AVAV",
+    "name": "SKYD",
     "rank": 2,
     "verdict": "선택",
-    "why": "과도한 매도세 후 저가 매수세 유입"
+    "why": "천만 달러에 육박하는 내부자 매수로 확실한 하방 지지 확보"
    },
    {
-    "ticker": "CHWY",
+    "name": "XPEV",
     "rank": 3,
     "verdict": "선택",
-    "why": "실적 호조 및 목표가 상향 지속"
+    "why": "피지컬 AI R&D 센터 설립으로 차별화된 기술 모멘텀 형성"
    },
    {
-    "ticker": "MOD",
+    "name": "FRHC",
     "rank": 4,
     "verdict": "관찰",
-    "why": "삼성 AI 투자 모멘텀 기반 단기 관찰"
+    "why": "S&P 신용등급 유지로 안정성 있으나 폭발력 제한적"
    },
    {
-    "ticker": "DNTH",
+    "name": "VSNT",
     "rank": 5,
     "verdict": "관찰",
-    "why": "신약 개발 및 공모 모멘텀"
+    "why": "신규 디지털 구독 제품 런칭 예정이나 단기 재료 소화 필요"
    },
    {
-    "ticker": "NAVN",
+    "name": "LYCA",
     "rank": 6,
-    "verdict": "관찰",
-    "why": "영업이익 흑자 전환 모멘텀"
+    "verdict": "제외",
+    "why": "Q3 손실 확대 등 실적 악화 요인 존재"
    },
    {
-    "ticker": "MARA",
+    "name": "GPI",
     "rank": 7,
-    "verdict": "관찰",
-    "why": "비트코인 관련 변동성 활용"
+    "verdict": "제외",
+    "why": "자동차 유통 섹터전망 약화로 회피 대상"
    },
    {
-    "ticker": "CIFR",
+    "name": "BRC",
     "rank": 8,
-    "verdict": "관찰",
-    "why": "AI 인프라 수혜 기대감"
+    "verdict": "선택",
+    "why": "실적 호조 및 1억 달러 자사주 매입 확대로 단기 반등 유리"
    },
    {
-    "ticker": "VKTX",
+    "name": "SMDS",
     "rank": 9,
-    "verdict": "관찰",
-    "why": "M&A 관련 뉴스 지속"
+    "verdict": "제외",
+    "why": "스핀오프 이후 매력도 저하 평가 존재"
    },
    {
-    "ticker": "FRVO",
+    "name": "PL",
     "rank": 10,
     "verdict": "관찰",
-    "why": "구글 전력 계약 재료"
+    "why": "목표가 하향 조정으로 단기 변동성 주의 필요"
    },
    {
-    "ticker": "KRMN",
+    "name": "CPRT",
     "rank": 11,
-    "verdict": "제외",
-    "why": "단순 추천 종목으로 모멘텀 부족"
+    "verdict": "관찰",
+    "why": "지수 하락 속 방어력 있으나 상승 모멘텀 부족"
    },
    {
-    "ticker": "MU",
+    "name": "MAAS",
     "rank": 12,
-    "verdict": "제외",
-    "why": "기술주 회피 전략 적용"
+    "verdict": "선택",
+    "why": "이륜차 EV 공급 계약 체결로 단기 수급 유입 가능"
    },
    {
-    "ticker": "USAR",
+    "name": "VAC",
     "rank": 13,
     "verdict": "제외",
-    "why": "애널리스트 목표가 하향"
+    "why": "특별한 촉매 뉴스 부재"
    },
    {
-    "ticker": "PURR",
+    "name": "KRMN",
     "rank": 14,
-    "verdict": "제외",
-    "why": "단기 변동성 과다"
+    "verdict": "선택",
+    "why": "3억 달러 규모 대형 로켓 모터 노즐 수주 계약 보유"
    },
    {
-    "ticker": "NVDA",
+    "name": "NVDA",
     "rank": 15,
     "verdict": "제외",
-    "why": "지수 선물 하락 및 기술주 회피"
+    "why": "AI 안전성 우려 제기 및 기술주 회피 패턴 적용"
    },
    {
-    "ticker": "NU",
+    "name": "NIO",
     "rank": 16,
     "verdict": "제외",
-    "why": "상대적 모멘텀 약함"
+    "why": "Q4 매출 가이던스 하향 조정 리스크"
    },
    {
-    "ticker": "SNDK",
+    "name": "SPCX",
     "rank": 17,
     "verdict": "제외",
-    "why": "추가 상승 여력 제한적"
+    "why": "테슬라 합병 무산 및 복잡한 노이즈 발생"
    },
    {
-    "ticker": "SPCX",
+    "name": "SNDK",
     "rank": 18,
     "verdict": "제외",
-    "why": "거래 모멘텀 부족"
+    "why": "전일 급락세 기록 및 연말 테크주 경계감"
    }
   ],
   "mkt": {
-   "dir": "하락",
-   "conf": 65,
-   "why": "지수선물 하락과 VIX 상승으로 하방 압력이 우세함"
-  },
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "개장 후 데이터가 사전 선정 논리를 뚜렷하게 확인시켜 준 종목이 없어 전 종목 보류합니다."
+   "dir": "횡보",
+   "conf": 55,
+   "why": "전일 대폭락 이후 선물 반등과 VIX 하락이 나타나나 기술적 반발 매수와 하방 압력이 팽팽히 맞서는 국면"
+  }
  }
 }
