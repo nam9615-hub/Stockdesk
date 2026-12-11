@@ -8929,42 +8929,48 @@
      "rank": 13,
      "verdict": "제외",
      "why": "실적 부진(손실 확대)",
-     "r1": -1
+     "r1": -1,
+     "r5": -5.2
     },
     {
      "ticker": "CRWD",
      "rank": 14,
      "verdict": "제외",
      "why": "AI 리스크 영향권",
-     "r1": -1.4
+     "r1": -1.4,
+     "r5": -13.4
     },
     {
      "ticker": "RKT",
      "rank": 15,
      "verdict": "제외",
      "why": "주가 하락세 및 성장주 약세",
-     "r1": 0.6
+     "r1": 0.6,
+     "r5": -1.7
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "제외",
      "why": "AI 악재 영향으로 약보합",
-     "r1": -0.9
+     "r1": -0.9,
+     "r5": -10.3
     },
     {
      "ticker": "ANT",
      "rank": 17,
      "verdict": "제외",
      "why": "AI 관련 변동성 확대 구간",
-     "r1": 4.5
+     "r1": 4.5,
+     "r5": -3.6
     },
     {
      "ticker": "SNDK",
      "rank": 18,
      "verdict": "제외",
      "why": "AI 우려로 인한 기술주 하락 동참",
-     "r1": 6
+     "r1": 6,
+     "r5": -11.6
     }
    ],
    "bl": {
@@ -10818,77 +10824,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "임상 성공 및 목표가 상향으로 스윙 최우선 후보",
-     "r1": null
+     "r1": 4.3
     },
     {
      "ticker": "AVAV",
      "rank": 2,
      "verdict": "선택",
      "why": "과도한 매도세 후 저가 매수세 유입",
-     "r1": null
+     "r1": -0.1
     },
     {
      "ticker": "CHWY",
      "rank": 3,
      "verdict": "선택",
      "why": "실적 호조 및 목표가 상향 지속",
-     "r1": null
+     "r1": -3.1
     },
     {
      "ticker": "MOD",
      "rank": 4,
      "verdict": "관찰",
      "why": "삼성 AI 투자 모멘텀 기반 단기 관찰",
-     "r1": null
+     "r1": 0.7
     },
     {
      "ticker": "DNTH",
      "rank": 5,
      "verdict": "관찰",
      "why": "신약 개발 및 공모 모멘텀",
-     "r1": null
+     "r1": -2.6
     },
     {
      "ticker": "NAVN",
      "rank": 6,
      "verdict": "관찰",
      "why": "영업이익 흑자 전환 모멘텀",
-     "r1": null
+     "r1": -3.1
     },
     {
      "ticker": "MARA",
      "rank": 7,
      "verdict": "관찰",
      "why": "비트코인 관련 변동성 활용",
-     "r1": null
+     "r1": -4.9
     },
     {
      "ticker": "CIFR",
      "rank": 8,
      "verdict": "관찰",
      "why": "AI 인프라 수혜 기대감",
-     "r1": null
+     "r1": -0.3
     },
     {
      "ticker": "VKTX",
      "rank": 9,
      "verdict": "관찰",
      "why": "M&A 관련 뉴스 지속",
-     "r1": null
+     "r1": 15.9
     },
     {
      "ticker": "FRVO",
      "rank": 10,
      "verdict": "관찰",
      "why": "구글 전력 계약 재료",
-     "r1": null
+     "r1": -7.4
     },
     {
      "ticker": "KRMN",
      "rank": 11,
      "verdict": "제외",
      "why": "단순 추천 종목으로 모멘텀 부족",
-     "r1": null
+     "r1": 2.1
     },
     {
      "ticker": "MU",
@@ -10916,7 +10922,7 @@
      "rank": 15,
      "verdict": "제외",
      "why": "지수 선물 하락 및 기술주 회피",
-     "r1": null
+     "r1": -4
     },
     {
      "ticker": "NU",
@@ -10930,7 +10936,7 @@
      "rank": 17,
      "verdict": "제외",
      "why": "추가 상승 여력 제한적",
-     "r1": null
+     "r1": -6.5
     },
     {
      "ticker": "SPCX",
