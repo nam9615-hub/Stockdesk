@@ -11402,7 +11402,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -0.9
     },
     {
      "ticker": "VAC",
@@ -11410,7 +11410,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 1
     },
     {
      "ticker": "KRMN",
@@ -11418,7 +11418,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -4
     },
     {
      "ticker": "NVDA",
@@ -11434,7 +11434,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 1.2
     },
     {
      "ticker": "SPCX",
@@ -11442,7 +11442,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 4.4
     },
     {
      "ticker": "SNDK",
@@ -11741,7 +11741,19 @@
     "brief": "모든 후보가 시가갭 및 개장 후 가격 데이터가 누락되었거나 음전하여 단타 원칙을 충족하지 못했습니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": 0.8,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": null,
+    "blr": {
+     "rand": -0.8,
+     "mom": -0.3
+    }
+   }
   }
  ]
 }
