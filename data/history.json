@@ -11754,6 +11754,381 @@
      "mom": -0.3
     }
    }
+  },
+  {
+   "date": "2026-12-14",
+   "market": "US",
+   "regime": "하락",
+   "rules": [
+    "단타 실패 분해: 시장충격4·목표과다1·선정3 → 선정 강화",
+    "근거'추세지속' 성공38%(21) → 단독추천 지양",
+    "섹터'바이오' 성공67%(12) → 우위"
+   ],
+   "cands": [
+    {
+     "ticker": "TRLN",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "역합병 완료 및 바이오 섹터 우위 반영",
+     "r1": null
+    },
+    {
+     "ticker": "AGLT",
+     "rank": 91,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "ULCC",
+     "rank": 92,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "MMYT",
+     "rank": 93,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "ALK",
+     "rank": 94,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "UAL",
+     "rank": 95,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "ALGT",
+     "rank": 96,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "SHOP",
+     "rank": 97,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "SEZL",
+     "rank": 98,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "LTM",
+     "rank": 99,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "IQMX",
+     "rank": 100,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "AAL",
+     "rank": 101,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "ARQT",
+     "rank": 102,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "LSCC",
+     "rank": 103,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 104,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 105,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 106,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    },
+    {
+     "ticker": "HBAN",
+     "rank": 107,
+     "verdict": "관찰",
+     "why": "LLM 평가 누락",
+     "miss": 1,
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "LSCC",
+     "ANT",
+     "AAL"
+    ],
+    "mom": [
+     "TRLN",
+     "AGLT",
+     "ULCC"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "United Airlines Holdings, 인코포레이티드",
+     "ticker": "UAL",
+     "score": 80,
+     "target_pct": 5,
+     "sector": "항공",
+     "basis": [
+      "뉴스재료",
+      "낙폭과대"
+     ],
+     "reason": "유가 하락 수혜로 항공주 전반이 강세를 보이며 당일 모멘텀 활용이 유리합니다.",
+     "risk": "급등 후 변동성 확대 주의"
+    },
+    {
+     "name": "MakeMyTrip Limited",
+     "ticker": "MMYT",
+     "score": 77,
+     "target_pct": 6,
+     "sector": "여행",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "reason": "이익 반등과 함께 주가 상승 모멘텀이 이어져 단기 트레이딩 기회를 제공합니다.",
+     "risk": "단기 과열 진입 가능성"
+    },
+    {
+     "name": "Shopify Inc.",
+     "ticker": "SHOP",
+     "score": 75,
+     "target_pct": 4,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료",
+      "거래량급증"
+     ],
+     "reason": "대규모 거래량 유입과 함께 강한 일일 상승 흐름을 보여 단타 접근이 가능합니다.",
+     "risk": "기술주 전반의 변동성 경계"
+    },
+    {
+     "name": "Frontier Group Holdings, Inc.",
+     "ticker": "ULCC",
+     "score": 74,
+     "target_pct": 5,
+     "sector": "항공",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "항공 섹터 전반의 순환매와 유가 하락 호재로 단기 반등 모멘텀이 유지되고 있습니다.",
+     "risk": "매물대 저항 가능성"
+    },
+    {
+     "name": "Lattice Semiconductor Corporation",
+     "ticker": "LSCC",
+     "score": 72,
+     "target_pct": 5,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "BofA의 투자의견 상향 조정으로 투자심리가 개선되며 단기 수급 유입이 기대됩니다.",
+     "risk": "기술 섹터 회피 성향 영향 가능성"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "상승",
+    "conf": 65,
+    "why": "지수선물 강세와 유가 하락이 위험선호 심리를 일부 지지함",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "Alaska Air Group, Inc.",
+     "ticker": "ALK",
+     "score": 85,
+     "sector": "항공",
+     "basis": [
+      "뉴스재료",
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 5.09,
+      "stopPct": 7.63,
+      "targetPct": 15.27,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 6.25,
+      "qty": 8,
+      "notional": 313,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 39.09,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Treeline Biosciences, Inc.",
+     "ticker": "TRLN",
+     "score": 82,
+     "sector": "바이오",
+     "basis": [
+      "뉴스재료",
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 11.32,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 4.96,
+      "qty": 8,
+      "notional": 248,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 31.01,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Sezzle Inc.",
+     "ticker": "SEZL",
+     "score": 78,
+     "sector": "유통",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 7.51,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 3.03,
+      "qty": 1,
+      "notional": 152,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 151.5,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
