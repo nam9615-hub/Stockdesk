@@ -307,6 +307,92 @@
    "dir": "상승",
    "conf": 65,
    "why": "지수선물 강세와 유가 하락이 위험선호 심리를 일부 지지함"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Shopify Inc.",
+    "ticker": "SHOP",
+    "score": 75,
+    "target_pct": 4,
+    "sector": "이커머스",
+    "basis": [
+     "대규모 거래량 유입",
+     "개장 후 상승 전환"
+    ],
+    "reason": "시가갭 -0.2%로 출발했으나 개장 후 +1% 상승하며 매수세가 유입되어 단기 모멘텀이 확인됨.",
+    "risk": "추세지속 성공 확률을 고려하여 빠른 익절 대응 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.62,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 6.5,
+     "qty": 2,
+     "notional": 325,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Frontier Group Holdings, Inc.",
+    "ticker": "ULCC",
+    "score": 74,
+    "target_pct": 5,
+    "sector": "항공",
+    "basis": [
+     "유가 하락 호재",
+     "개장 후 강한 상승"
+    ],
+    "reason": "시가갭 -0.3%에서 개장 후 +3% 급등하며 항공 섹터 내에서 가장 강한 수급과 반등 모멘텀을 증명함.",
+    "risk": "변동성이 커 손절가 엄수 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 6.86,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.9,
+     "qty": 42,
+     "notional": 395,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "개장 후 양의 수익률을 기록하며 수급이 유입된 SHOP과 ULCC를 중심(지시사항에 따라 최대 3개 중 2개)으로 선정하였으며, UAL과 LSCC는 모멘텀이 미미하여 제외했습니다."
  }
 }
