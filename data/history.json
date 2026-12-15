@@ -2885,12 +2885,14 @@
      "p0": 85.69,
      "r1": 0.9,
      "r5": 0.8,
-     "r20": null,
+     "r20": 7.4,
      "tv": 2,
      "tvx": 0.1,
      "b": 83.04000091552734,
      "gap": -3.1,
-     "idx": -0.82
+     "idx": -0.82,
+     "mfe": 12.2,
+     "mae": -0.9
     },
     {
      "kind": "swing",
@@ -9992,42 +9994,48 @@
      "rank": 13,
      "verdict": "관찰",
      "why": "섹터 내 적정가 판단",
-     "r1": -1.9
+     "r1": -1.9,
+     "r5": 4.4
     },
     {
      "ticker": "BHVN",
      "rank": 14,
      "verdict": "선택",
      "why": "내부자 매수 강력",
-     "r1": -10.6
+     "r1": -10.6,
+     "r5": -17.6
     },
     {
      "ticker": "NVDA",
      "rank": 15,
      "verdict": "제외",
      "why": "시장 주도주 약세",
-     "r1": -0.6
+     "r1": -0.6,
+     "r5": -5.5
     },
     {
      "ticker": "SNDK",
      "rank": 16,
      "verdict": "제외",
      "why": "하락 모멘텀 지속",
-     "r1": -0.7
+     "r1": -0.7,
+     "r5": -4.5
     },
     {
      "ticker": "ANT",
      "rank": 17,
      "verdict": "제외",
      "why": "기술주 하락 흐름",
-     "r1": 1.9
+     "r1": 1.9,
+     "r5": 7.5
     },
     {
      "ticker": "SPCX",
      "rank": 18,
      "verdict": "제외",
      "why": "섹터 전반 하락",
-     "r1": 5.2
+     "r1": 5.2,
+     "r5": 14.4
     }
    ],
    "bl": {
@@ -11786,7 +11794,7 @@
      "rank": 1,
      "verdict": "선택",
      "why": "역합병 완료 및 바이오 섹터 우위 반영",
-     "r1": null
+     "r1": 3.9
     },
     {
      "ticker": "AGLT",
@@ -11794,7 +11802,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 2.6
     },
     {
      "ticker": "ULCC",
@@ -11802,7 +11810,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -5.4
     },
     {
      "ticker": "MMYT",
@@ -11810,7 +11818,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -4.2
     },
     {
      "ticker": "ALK",
@@ -11818,7 +11826,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -4.1
     },
     {
      "ticker": "UAL",
@@ -11826,7 +11834,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -3.9
     },
     {
      "ticker": "ALGT",
@@ -11834,7 +11842,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -5.7
     },
     {
      "ticker": "SHOP",
@@ -11842,7 +11850,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 2
     },
     {
      "ticker": "SEZL",
@@ -11850,7 +11858,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -2.9
     },
     {
      "ticker": "LTM",
@@ -11858,7 +11866,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -3
     },
     {
      "ticker": "IQMX",
@@ -11866,7 +11874,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 10.4
     },
     {
      "ticker": "AAL",
@@ -11898,7 +11906,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -2.8
     },
     {
      "ticker": "SPCX",
@@ -11906,7 +11914,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 1.5
     },
     {
      "ticker": "ANT",
@@ -11914,7 +11922,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 4.8
     },
     {
      "ticker": "HBAN",
@@ -12269,8 +12277,17 @@
      "cAt": "23:34",
      "eTs": "2026-12-14T14:34:13.238Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": 1,
+     "hit": false,
+     "mfe": 3.2,
+     "mae": -0.2,
+     "tv": 2868,
+     "tvx": 1.6,
+     "touch": "none",
+     "idx": -1.15,
+     "simExit": "close",
+     "simR": 1,
+     "postFixed": 1
     },
     {
      "kind": "day",
@@ -12317,8 +12334,18 @@
      "cAt": "23:34",
      "eTs": "2026-12-14T14:34:13.295Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": -8.1,
+     "hit": false,
+     "mfe": 0.7,
+     "mae": -8.7,
+     "tv": 34,
+     "tvx": 1.1,
+     "touch": "stop",
+     "idx": -1.15,
+     "simExit": "stop",
+     "simR": -4,
+     "seq": "stop-first",
+     "postFixed": 1
     }
    ],
    "day2": {
