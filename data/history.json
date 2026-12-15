@@ -11882,7 +11882,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -1.9
     },
     {
      "ticker": "ARQT",
@@ -11890,7 +11890,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -1
     },
     {
      "ticker": "LSCC",
@@ -11898,7 +11898,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": 2
     },
     {
      "ticker": "NVDA",
@@ -11930,7 +11930,7 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": null
+     "r1": -0.8
     }
    ],
    "bl": {
@@ -12352,7 +12352,374 @@
     "at": "23:34",
     "brief": "개장 후 양의 수익률을 기록하며 수급이 유입된 SHOP과 ULCC를 중심(지시사항에 따라 최대 3개 중 2개)으로 선정하였으며, UAL과 LSCC는 모멘텀이 미미하여 제외했습니다.",
     "n": 2
+   },
+   "cstat": {
+    "n": 18,
+    "med": -1,
+    "ex": null,
+    "exD": -0.7,
+    "rg": 12.1,
+    "rej": null,
+    "blr": {
+     "rand": 2.6,
+     "mom": 1.4
+    }
    }
+  },
+  {
+   "date": "2026-12-15",
+   "market": "US",
+   "regime": "하락",
+   "rules": [
+    "단타 실패 분해: 시장충격5·목표과다1·선정4 → 선정 강화",
+    "근거'추세지속' 성공32%(22) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "BRVE",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "단기 거래량 급증 및 강한 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "IQMX",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "대규모 정부 수주 및 자금 조달 모멘텀 탁월",
+     "r1": null
+    },
+    {
+     "ticker": "ORKA",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "임상 데이터 기반 재료 유효",
+     "r1": null
+    },
+    {
+     "ticker": "MAAS",
+     "rank": 4,
+     "verdict": "선택",
+     "why": "대형 공급 계약으로 실적 가시성 확보",
+     "r1": null
+    },
+    {
+     "ticker": "PRM",
+     "rank": 5,
+     "verdict": "선택",
+     "why": "S&P SmallCap 600 편입 수혜",
+     "r1": null
+    },
+    {
+     "ticker": "XE",
+     "rank": 6,
+     "verdict": "선택",
+     "why": "아마존 딜 및 목표가 상향 추세 지속",
+     "r1": null
+    },
+    {
+     "ticker": "COAG",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "임상 데이터 발표 있으나 헬스케어 기피 성향 반영",
+     "r1": null
+    },
+    {
+     "ticker": "SKYD",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "콘텐츠 기대감 있으나 변동성 큼",
+     "r1": null
+    },
+    {
+     "ticker": "LQDA",
+     "rank": 9,
+     "verdict": "관찰",
+     "why": "목표가 상향이나 중립 의견 공존",
+     "r1": null
+    },
+    {
+     "ticker": "LNC",
+     "rank": 10,
+     "verdict": "관찰",
+     "why": "임원 인사 및 배당 매력 있으나 상단 제한적",
+     "r1": null
+    },
+    {
+     "ticker": "CTRI",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "대주주 지분 매각 압박",
+     "r1": null
+    },
+    {
+     "ticker": "FRVO",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "금리 민감 섹터 동반 하방 압력",
+     "r1": null
+    },
+    {
+     "ticker": "DDOG",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "소프트웨어 섹터 회피 및 지수 하방 압력",
+     "r1": null
+    },
+    {
+     "ticker": "PCG",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "유틸리티/배당주로 스윙 모멘텀 부족",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "AI 주도권 전환 우려로 최근 하락세",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "상승폭 미미함",
+     "r1": null
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "관심도 낮음",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "모멘텀 부족",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "SKYD",
+     "PRM",
+     "CTRI"
+    ],
+    "mom": [
+     "BRVE",
+     "IQMX",
+     "ORKA"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "Braveheart Bio, Inc.",
+     "ticker": "BRVE",
+     "score": 75,
+     "target_pct": 5,
+     "sector": "헬스케어",
+     "basis": [
+      "거래량급증",
+      "뉴스재료"
+     ],
+     "reason": "한 달간 급등세를 보이며 거래량이 집중되고 있어 당일 단기 모멘텀이 이어질 가능성이 높습니다.",
+     "risk": "변동성 극심 및 차익실현 매물"
+    },
+    {
+     "name": "Oruka Therapeutics, Inc.",
+     "ticker": "ORKA",
+     "score": 74,
+     "target_pct": 6,
+     "sector": "헬스케어",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "연 1회 투여 데이터 발표 등 임상 결과가 주목받으며 단기 자금이 유입되고 있습니다.",
+     "risk": "바이오 섹터 회피 패턴 유의"
+    },
+    {
+     "name": "Perimeter Group Inc.",
+     "ticker": "PRM",
+     "score": 72,
+     "target_pct": 4,
+     "sector": "유통",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "S&P SmallCap 600 편입 호재로 지수 추종 자금 유입 기회가 있습니다.",
+     "risk": "유통 섹터 약세 심리"
+    },
+    {
+     "name": "Skydance Corporation",
+     "ticker": "SKYD",
+     "score": 70,
+     "target_pct": 5,
+     "sector": "엔터테인먼트",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "더블 데뷔 기대감 및 신규 판권 협상 뉴스로 단기 시세가 분출될 수 있습니다.",
+     "risk": "루머 소멸 시 급락 위험"
+    },
+    {
+     "name": "Liquidia Corporation",
+     "ticker": "LQDA",
+     "score": 68,
+     "target_pct": 4,
+     "sector": "헬스케어",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "목표주가 상향 조정 및 호실적 후속 매수세가 유입 중입니다.",
+     "risk": "중립 등급 유지에 따른 상방 제한"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "상승",
+    "conf": 65,
+    "why": "전일 하락에 따른 지수선물 반등과 VIX 하락으로 단기 기술적 반등 유리",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "IQM Quantum Computers Oyj",
+     "ticker": "IQMX",
+     "score": 88,
+     "sector": "기술",
+     "basis": [
+      "수주계약",
+      "정책테마"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 8.27,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.4,
+      "qty": 24,
+      "notional": 270,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 11.25,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Maase Inc.",
+     "ticker": "MAAS",
+     "score": 82,
+     "sector": "제조",
+     "basis": [
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 10.16,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.48,
+      "qty": 16,
+      "notional": 274,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "swing",
+       "reasons": [
+        "하락 국면: 신규 진입 보류"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 17.13,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "X-Energy, Inc.",
+     "ticker": "XE",
+     "score": 78,
+     "sector": "에너지",
+     "basis": [
+      "신고가",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 8.8,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.48,
+      "qty": 32,
+      "notional": 274,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "day-watch",
+       "reasons": [
+        "하락 국면: 신규 진입 보류",
+        "단기 수급만 확인: 단타 재평가 후보, 자동 전환 아님"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 8.57,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
