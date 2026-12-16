@@ -301,6 +301,50 @@
    "dir": "상승",
    "conf": 65,
    "why": "지수 선물의 1.4% 반등과 VIX 하락이 시장의 저가 매수 심리를 자극할 것으로 보입니다."
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Oracle Corporation",
+    "ticker": "ORCL",
+    "score": 85,
+    "target_pct": 4,
+    "sector": "소프트웨어",
+    "basis": [
+     "CLOUD_AI"
+    ],
+    "reason": "시가갭 3.5%로 출발한 뒤 개장 후 +2.1% 추가 상승하며 견고한 매수세와 강도를 증명함.",
+    "risk": "빅테크 지수 연동성 높음, 지수 급락 시 빠른 익절 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.73,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 6.87,
+     "qty": 3,
+     "notional": 343,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "오라클(ORCL)은 시가갭 3.5%와 개장 후 +2.1%의 강한 상승 모멘텀을 유지하며 사전 시나리오를 가장 잘 충족해 유일하게 추천합니다. 나머지 종목들은 개장 후 상승 탄력이 미흡해 제외했습니다."
  }
 }
