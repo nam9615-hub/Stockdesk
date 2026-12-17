@@ -295,6 +295,92 @@
    "dir": "상승",
    "conf": 65,
    "why": "전일 S&P500 상승 및 지수선물 강세가 이어지고 있으나 VIX 변동성 고려해 제한적 상승 예상"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Endeavour Silver Corporation",
+    "ticker": "EXK",
+    "score": 88,
+    "target_pct": 5,
+    "sector": "소재",
+    "basis": [
+     "M&A",
+     "거래량급증"
+    ],
+    "reason": "시가갭 1.1%로 안정적으로 출발한 뒤 개장 후 +2.2% 추가 상승을 기록하며 사전 M&A 호재와 강한 거래량 유입 논리를 완벽히 확인했습니다.",
+    "risk": "귀금속 가격 변동성에 따른 급등락 주의",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.59,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.87,
+     "qty": 49,
+     "notional": 394,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Ciena Corporation",
+    "ticker": "CIEN",
+    "score": 85,
+    "target_pct": 5,
+    "sector": "기술",
+    "basis": [
+     "AI수혜",
+     "신고가"
+    ],
+    "reason": "시가갭 4.5%로 강하게 출발한 후 개장 후에도 추가 상승(+0.4%)하며 신고가 영역에서의 매수세가 유지됨을 실측 데이터로 증명했습니다.",
+    "risk": "단기 차익실현 물량 출회 주의",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 7.19,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 5.87,
+     "qty": 1,
+     "notional": 293,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "하락 국면: 신규 진입 보류"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "EXK와 CIEN은 개장 후 상승 흐름을 유지하며 선정 논리를 확인했으나, ORKA는 하락 반전, CBRS는 통계적 근거 부족으로 제외합니다."
  }
 }
