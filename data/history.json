@@ -3832,12 +3832,14 @@
      "p0": 80.53,
      "r1": 0.8,
      "r5": 1.5,
-     "r20": null,
+     "r20": 3.2,
      "tv": 5,
      "tvx": 0,
      "b": 79.5,
      "gap": -1.3,
-     "idx": 0.26
+     "idx": 0.26,
+     "mfe": 9.4,
+     "mae": -2
     },
     {
      "kind": "swing",
@@ -10996,42 +10998,48 @@
      "rank": 13,
      "verdict": "제외",
      "why": "애널리스트 목표가 하향",
-     "r1": -6.2
+     "r1": -6.2,
+     "r5": -35.7
     },
     {
      "ticker": "PURR",
      "rank": 14,
      "verdict": "제외",
      "why": "단기 변동성 과다",
-     "r1": -7.3
+     "r1": -7.3,
+     "r5": -2.2
     },
     {
      "ticker": "NVDA",
      "rank": 15,
      "verdict": "제외",
      "why": "지수 선물 하락 및 기술주 회피",
-     "r1": -4
+     "r1": -4,
+     "r5": -5.7
     },
     {
      "ticker": "NU",
      "rank": 16,
      "verdict": "제외",
      "why": "상대적 모멘텀 약함",
-     "r1": -4.5
+     "r1": -4.5,
+     "r5": -3.8
     },
     {
      "ticker": "SNDK",
      "rank": 17,
      "verdict": "제외",
      "why": "추가 상승 여력 제한적",
-     "r1": -6.5
+     "r1": -6.5,
+     "r5": 0.8
     },
     {
      "ticker": "SPCX",
      "rank": 18,
      "verdict": "제외",
      "why": "거래 모멘텀 부족",
-     "r1": 0.4
+     "r1": 0.4,
+     "r5": 6.2
     }
    ],
    "bl": {
@@ -12985,77 +12993,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "FDA 모멘텀 기반 추세 상향",
-     "r1": null
+     "r1": 4.5
     },
     {
      "ticker": "IQMX",
      "rank": 2,
      "verdict": "선택",
      "why": "확실한 정부 정책 수주",
-     "r1": null
+     "r1": 2
     },
     {
      "ticker": "HSAI",
      "rank": 3,
      "verdict": "선택",
      "why": "자율주행 테마 정책 수혜",
-     "r1": null
+     "r1": -2.8
     },
     {
      "ticker": "ORCL",
      "rank": 4,
      "verdict": "관찰",
      "why": "대형주 안정적 우상향",
-     "r1": null
+     "r1": -0.2
     },
     {
      "ticker": "LMND",
      "rank": 5,
      "verdict": "관찰",
      "why": "IB 상향 조정 수급 유입",
-     "r1": null
+     "r1": 4.5
     },
     {
      "ticker": "ABVX",
      "rank": 6,
      "verdict": "관찰",
      "why": "밸류에이션 재평가 구간",
-     "r1": null
+     "r1": -2.7
     },
     {
      "ticker": "INFQ",
      "rank": 7,
      "verdict": "관찰",
      "why": "평가 보고서발 단기 상승",
-     "r1": null
+     "r1": -6.6
     },
     {
      "ticker": "RGTI",
      "rank": 8,
      "verdict": "관찰",
      "why": "섹터 내 동조화 및 저가 매수",
-     "r1": null
+     "r1": -4.1
     },
     {
      "ticker": "NET",
      "rank": 9,
      "verdict": "제외",
      "why": "소프트웨어 섹터 과열 주의",
-     "r1": null
+     "r1": -2
     },
     {
      "ticker": "FSLY",
      "rank": 10,
      "verdict": "제외",
      "why": "사이버보안 섹터 회피",
-     "r1": null
+     "r1": 2.2
     },
     {
      "ticker": "MANE",
      "rank": 11,
      "verdict": "제외",
      "why": "단기 급등 후 밸류에이션 논란",
-     "r1": null
+     "r1": 1.6
     },
     {
      "ticker": "QNT",
@@ -13083,7 +13091,7 @@
      "rank": 15,
      "verdict": "제외",
      "why": "섹터 조정 압력",
-     "r1": null
+     "r1": 1.4
     },
     {
      "ticker": "ANT",
@@ -13097,7 +13105,7 @@
      "rank": 17,
      "verdict": "제외",
      "why": "모멘텀 부족",
-     "r1": null
+     "r1": -2.2
     },
     {
      "ticker": "PFE",
@@ -13441,8 +13449,18 @@
      "cAt": "23:34",
      "eTs": "2026-12-16T14:34:20.363Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": -1.8,
+     "hit": false,
+     "mfe": 1,
+     "mae": -6.9,
+     "tv": 6410,
+     "tvx": 1.7,
+     "touch": "stop",
+     "idx": 1.17,
+     "simExit": "stop",
+     "simR": -4,
+     "seq": "stop-first",
+     "postFixed": 1
     }
    ],
    "day2": {
