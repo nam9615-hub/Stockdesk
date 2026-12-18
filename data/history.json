@@ -11503,7 +11503,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 1
+     "r1": 1,
+     "r5": -1.6
     },
     {
      "ticker": "KRMN",
@@ -11511,7 +11512,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": -4
+     "r1": -4,
+     "r5": 0.2
     },
     {
      "ticker": "NVDA",
@@ -11519,7 +11521,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 1.8
+     "r1": 1.8,
+     "r5": 9.9
     },
     {
      "ticker": "NIO",
@@ -11527,7 +11530,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 1.2
+     "r1": 1.2,
+     "r5": -2.7
     },
     {
      "ticker": "SPCX",
@@ -11535,7 +11539,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 4.4
+     "r1": 4.4,
+     "r5": 9.9
     },
     {
      "ticker": "SNDK",
@@ -11543,7 +11548,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": -1.2
+     "r1": -1.2,
+     "r5": 11.5
     }
    ],
    "bl": {
@@ -13516,77 +13522,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "목표가 상향 및 임상 성공 모멘텀",
-     "r1": null
+     "r1": 1
     },
     {
      "ticker": "XENE",
      "rank": 2,
      "verdict": "선택",
      "why": "투자의견 상향 및 강력한 거래량 랠리",
-     "r1": null
+     "r1": 3.2
     },
     {
      "ticker": "FRVO",
      "rank": 3,
      "verdict": "선택",
      "why": "DOE 정책 자금 지원 확정",
-     "r1": null
+     "r1": 4.8
     },
     {
      "ticker": "JBL",
      "rank": 4,
      "verdict": "관찰",
      "why": "투자의견 하향 조정 반영 필요",
-     "r1": null
+     "r1": 5.8
     },
     {
      "ticker": "WOR",
      "rank": 5,
      "verdict": "관찰",
      "why": "실적 및 밸류에이션 매력 있으나 추가 관찰 필요",
-     "r1": null
+     "r1": 1.7
     },
     {
      "ticker": "TXG",
      "rank": 6,
      "verdict": "관찰",
      "why": "라이프사이언스 섹터 반등 동반 상승",
-     "r1": null
+     "r1": -7.6
     },
     {
      "ticker": "CBRS",
      "rank": 7,
      "verdict": "선택",
      "why": "애널리스트 긍정 리포트 및 거래량 급증",
-     "r1": null
+     "r1": 9.9
     },
     {
      "ticker": "EXK",
      "rank": 8,
      "verdict": "선택",
      "why": "대규모 M&A 딜 성사로 인한 강한 모멘텀",
-     "r1": null
+     "r1": 4.8
     },
     {
      "ticker": "ORKA",
      "rank": 9,
      "verdict": "관찰",
      "why": "신고가 경신 후 변동성 주시",
-     "r1": null
+     "r1": -5.2
     },
     {
      "ticker": "TWST",
      "rank": 10,
      "verdict": "관찰",
      "why": "섹터 랠리 동조화 확인 필요",
-     "r1": null
+     "r1": -1.1
     },
     {
      "ticker": "CRWV",
      "rank": 11,
      "verdict": "제외",
      "why": "채권 비용 관련 리스크 및 소프트웨어 유사 회피",
-     "r1": null
+     "r1": 3.3
     },
     {
      "ticker": "GRAL",
@@ -13614,7 +13620,7 @@
      "rank": 15,
      "verdict": "제외",
      "why": "원격 칩 액세스 신규 규제 영향 소폭 하락",
-     "r1": null
+     "r1": 5.6
     },
     {
      "ticker": "ANT",
@@ -13628,14 +13634,14 @@
      "rank": 17,
      "verdict": "제외",
      "why": "하락세 기록 중으로 제외",
-     "r1": null
+     "r1": 2.6
     },
     {
      "ticker": "SNDK",
      "rank": 18,
      "verdict": "관찰",
      "why": "마이크론 실적 연동 지켜볼 필요",
-     "r1": null
+     "r1": 0.4
     }
    ],
    "bl": {
@@ -13957,8 +13963,17 @@
      "cAt": "23:34",
      "eTs": "2026-12-17T14:34:17.841Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": 2.8,
+     "hit": false,
+     "mfe": 4,
+     "mae": 0.5,
+     "tv": 170,
+     "tvx": 2.6,
+     "touch": "none",
+     "idx": 3.19,
+     "simExit": "close",
+     "simR": 2.8,
+     "postFixed": 1
     },
     {
      "kind": "day",
@@ -14005,8 +14020,17 @@
      "cAt": "23:34",
      "eTs": "2026-12-17T14:34:17.931Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": 1.6,
+     "hit": false,
+     "mfe": 2.6,
+     "mae": -1,
+     "tv": 1233,
+     "tvx": 1.4,
+     "touch": "none",
+     "idx": 3.19,
+     "simExit": "close",
+     "simR": 1.6,
+     "postFixed": 1
     }
    ],
    "day2": {
