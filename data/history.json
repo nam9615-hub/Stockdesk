@@ -11983,7 +11983,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": -1
+     "r1": -1,
+     "r5": 2.2
     },
     {
      "ticker": "LSCC",
@@ -11991,7 +11992,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 2
+     "r1": 2,
+     "r5": 22.8
     },
     {
      "ticker": "NVDA",
@@ -11999,7 +12001,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": -2.8
+     "r1": -2.8,
+     "r5": 10.9
     },
     {
      "ticker": "SPCX",
@@ -12007,7 +12010,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 1.5
+     "r1": 1.5,
+     "r5": 6.4
     },
     {
      "ticker": "ANT",
@@ -12015,7 +12019,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": 4.8
+     "r1": 4.8,
+     "r5": 31.9
     },
     {
      "ticker": "HBAN",
@@ -12023,7 +12028,8 @@
      "verdict": "관찰",
      "why": "LLM 평가 누락",
      "miss": 1,
-     "r1": -0.8
+     "r1": -0.8,
+     "r5": 2.3
     }
    ],
    "bl": {
@@ -14083,77 +14089,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "휴머노이드 로봇 시장 호재로 강한 상승 주도",
-     "r1": null
+     "r1": 6.3
     },
     {
      "ticker": "GLXY",
      "rank": 3,
      "verdict": "선택",
      "why": "데이터센터 확장 승인으로 실질적 가치 부각",
-     "r1": null
+     "r1": 7.4
     },
     {
      "ticker": "CRDO",
      "rank": 4,
      "verdict": "관찰",
      "why": "AI 반도체 신고가 추세 지속 여부 확인",
-     "r1": null
+     "r1": -1.1
     },
     {
      "ticker": "ALAB",
      "rank": 5,
      "verdict": "선택",
      "why": "월가 호평 및 AI 인프라 수혜 지속",
-     "r1": null
+     "r1": 3.4
     },
     {
      "ticker": "PENG",
      "rank": 6,
      "verdict": "관찰",
      "why": "메모리 및 실적 모멘텀 추이 지켜봄",
-     "r1": null
+     "r1": 3.4
     },
     {
      "ticker": "KMX",
      "rank": 7,
      "verdict": "관찰",
      "why": "목표가 상향이나 유통 섹터 주의 필요",
-     "r1": null
+     "r1": 3
     },
     {
      "ticker": "SITM",
      "rank": 8,
      "verdict": "제외",
      "why": "소프트웨어 및 AI 관련 복합 테마로 변동성 큼",
-     "r1": null
+     "r1": 0.7
     },
     {
      "ticker": "INFQ",
      "rank": 9,
      "verdict": "관찰",
      "why": "애널리스트 리포트 기반 단기 급등 후 눌림 필요",
-     "r1": null
+     "r1": 8.2
     },
     {
      "ticker": "MXL",
      "rank": 10,
      "verdict": "관찰",
      "why": "아날로그 반도체 업황 개선 여부 확인 필요",
-     "r1": null
+     "r1": 0.5
     },
     {
      "ticker": "BRVE",
      "rank": 11,
      "verdict": "제외",
      "why": "바이오 섹터 위험 요인 지속 집중",
-     "r1": null
+     "r1": -6.6
     },
     {
      "ticker": "ALGM",
      "rank": 12,
      "verdict": "제외",
      "why": "단기 31% 상승으로 가격 부담 구간",
-     "r1": null
+     "r1": -0.1
     },
     {
      "ticker": "CIFR",
@@ -14174,14 +14180,14 @@
      "rank": 15,
      "verdict": "관찰",
      "why": "시장 전체 지표 역할로 관망",
-     "r1": null
+     "r1": 2.6
     },
     {
      "ticker": "ANT",
      "rank": 16,
      "verdict": "관찰",
      "why": "AI 랠리 동조화 흐름 확인",
-     "r1": null
+     "r1": 12.6
     },
     {
      "ticker": "INTC",
@@ -14195,7 +14201,7 @@
      "rank": 18,
      "verdict": "제외",
      "why": "이슈 소폭 희석 및 대형 스핀오프 관망",
-     "r1": null
+     "r1": 1.7
     },
     {
      "ticker": "BMNR",
@@ -14504,7 +14510,8 @@
      "tvx": 0.1,
      "b": 232.77999877929688,
      "gap": -2.1,
-     "idx": -0.13
+     "idx": -0.13,
+     "simOpen": 3.4
     }
    ],
    "day2": {
