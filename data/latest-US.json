@@ -305,6 +305,90 @@
    "dir": "혼조",
    "conf": 55,
    "why": "전일 S&P500 상승에도 선물 하락 및 VIX 상승으로 방향성 탐색 국면"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Lyntris Inc.",
+    "ticker": "LYNX",
+    "score": 82,
+    "target_pct": 5,
+    "sector": "방산",
+    "basis": [
+     "정책테마"
+    ],
+    "reason": "시가갭 -0.4%로 보합권 출발 후 개장 직후 +0.3% 상승하며 방산·드론 모멘텀을 실제 가격으로 확인시켰음",
+    "risk": "변동성 확대 시 빠른 익절 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.16,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.7,
+     "qty": 22,
+     "notional": 385,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Rivian Automotive, Inc.",
+    "ticker": "RIVN",
+    "score": 75,
+    "target_pct": 5,
+    "sector": "자동차",
+    "basis": [
+     "추세지속"
+    ],
+    "reason": "시가갭 -1.4%에서 개장 후 +0.2%로 반전하며 자동차 섹터 우위 흐름과 자체 칩 뉴스 모멘텀을 입증함",
+    "risk": "시가 이탈 시 즉시 손절",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.21,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.94,
+     "qty": 29,
+     "notional": 397,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "대부분의 후보가 시가갭 하락과 약세를 보였으나 LYNX와 RIVN은 보합권 방어 및 소폭 상승으로 개장 데이터가 사전 논리를 뒷받침합니다."
  }
 }
