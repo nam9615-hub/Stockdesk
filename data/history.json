@@ -13168,42 +13168,48 @@
      "rank": 13,
      "verdict": "제외",
      "why": "사이버보안 섹터 회피",
-     "r1": 4.1
+     "r1": 4.1,
+     "r5": 28.8
     },
     {
      "ticker": "LIFE",
      "rank": 14,
      "verdict": "제외",
      "why": "단기 재료 소멸",
-     "r1": 1
+     "r1": 1,
+     "r5": 13.3
     },
     {
      "ticker": "NVDA",
      "rank": 15,
      "verdict": "제외",
      "why": "섹터 조정 압력",
-     "r1": 1.4
+     "r1": 1.4,
+     "r5": 11
     },
     {
      "ticker": "ANT",
      "rank": 16,
      "verdict": "제외",
      "why": "소프트웨어 섹터 회피",
-     "r1": -1
+     "r1": -1,
+     "r5": 3.8
     },
     {
      "ticker": "SPCX",
      "rank": 17,
      "verdict": "제외",
      "why": "모멘텀 부족",
-     "r1": -2.2
+     "r1": -2.2,
+     "r5": -0.2
     },
     {
      "ticker": "PFE",
      "rank": 18,
      "verdict": "제외",
      "why": "목표가 하향 악재",
-     "r1": -2
+     "r1": -2,
+     "r5": 1
     }
    ],
    "bl": {
@@ -14503,7 +14509,9 @@
      "b": 10.130000114440918,
      "gap": -3.3,
      "idx": -0.13,
-     "simOpen": 2.8
+     "simR": -9,
+     "simExit": "stop",
+     "simD": "2026-12-22"
     },
     {
      "kind": "swing",
@@ -14552,7 +14560,9 @@
      "b": 232.77999877929688,
      "gap": -2.1,
      "idx": -0.13,
-     "simOpen": -3.6
+     "simR": -9,
+     "simExit": "stop",
+     "simD": "2026-12-22"
     }
    ],
    "day2": {
@@ -14912,7 +14922,8 @@
      "tvx": 0.4,
      "b": 17.049999237060547,
      "gap": 0.3,
-     "idx": 0.76
+     "idx": 0.76,
+     "simOpen": -1.5
     },
     {
      "kind": "swing",
@@ -14960,7 +14971,8 @@
      "tvx": 0,
      "b": 18.700000762939453,
      "gap": -10.7,
-     "idx": 0.76
+     "idx": 0.76,
+     "simOpen": 14
     },
     {
      "kind": "swing",
@@ -15045,77 +15057,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "쇼트 스퀴즈 및 거래량 급증으로 스윙 및 단타 모두 최우선 후보",
-     "r1": null
+     "r1": 2.5
     },
     {
      "ticker": "ASTS",
      "rank": 2,
      "verdict": "선택",
      "why": "대형 계약 및 위성 브로드밴드 호재로 강력한 수급 유지",
-     "r1": null
+     "r1": -7.4
     },
     {
      "ticker": "LYNX",
      "rank": 3,
      "verdict": "선택",
      "why": "미 국방부 드론 발주 재료로 단기 모멘텀 우수",
-     "r1": null
+     "r1": -4.9
     },
     {
      "ticker": "HAWK",
      "rank": 4,
      "verdict": "선택",
      "why": "대규모 글로벌 계약 체결로 펀더멘털 뒷받침",
-     "r1": null
+     "r1": -3
     },
     {
      "ticker": "RIVN",
      "rank": 5,
      "verdict": "관찰",
      "why": "자동차 섹터 우위 있으나 지수 선물 하락 영향 체크 필요",
-     "r1": null
+     "r1": -3.9
     },
     {
      "ticker": "ONDS",
      "rank": 6,
      "verdict": "관찰",
      "why": "규제 승인 모멘텀 있으나 추가 거래량 확인 필요",
-     "r1": null
+     "r1": -6.1
     },
     {
      "ticker": "XE",
      "rank": 7,
      "verdict": "관찰",
      "why": "에너지 섹터 통계 열위 감안하여 신중 접근",
-     "r1": null
+     "r1": -2.7
     },
     {
      "ticker": "PBLS",
      "rank": 8,
      "verdict": "관찰",
      "why": "임상 제3상 개시 호재이나 바이오 특유의 변동성 존재",
-     "r1": null
+     "r1": -1.1
     },
     {
      "ticker": "SDGR",
      "rank": 9,
      "verdict": "관찰",
      "why": "기관 매수 유입이나 단기 반등 폭 제한적 가능성",
-     "r1": null
+     "r1": -5.6
     },
     {
      "ticker": "NOVT",
      "rank": 10,
      "verdict": "제외",
      "why": "실적 우려 및 프리미엄 논란 존재",
-     "r1": null
+     "r1": -1.8
     },
     {
      "ticker": "CSGP",
      "rank": 11,
      "verdict": "제외",
      "why": "AI 수혜이나 상승 폭 대비 모멘텀 분산",
-     "r1": null
+     "r1": -4.2
     },
     {
      "ticker": "CAR",
@@ -15143,14 +15155,14 @@
      "rank": 15,
      "verdict": "제외",
      "why": "역외 하락세 및 모멘텀 부재",
-     "r1": null
+     "r1": -3.9
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "제외",
      "why": "보합권 움직임으로 단기 탄력 부족",
-     "r1": null
+     "r1": 0
     },
     {
      "ticker": "SNDK",
@@ -15164,7 +15176,7 @@
      "rank": 18,
      "verdict": "제외",
      "why": "일론 머스크 주식 증여 이슈로 하락 압박",
-     "r1": null
+     "r1": -0.5
     }
    ],
    "bl": {
@@ -15503,8 +15515,19 @@
      "cAt": "23:34",
      "eTs": "2026-12-22T14:34:12.813Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": -5.2,
+     "hit": false,
+     "mfe": 0.3,
+     "mae": -6.3,
+     "tv": 8,
+     "tvx": 0.9,
+     "touch": "stop",
+     "simR": -4,
+     "simExit": "stop",
+     "simD": "2026-12-22",
+     "idx": -0.42,
+     "seq": "stop-first",
+     "postFixed": 1
     },
     {
      "kind": "day",
@@ -15550,8 +15573,19 @@
      "cAt": "23:34",
      "eTs": "2026-12-22T14:34:12.900Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": -4.1,
+     "hit": false,
+     "mfe": 0.6,
+     "mae": -4.4,
+     "tv": 406,
+     "tvx": 1,
+     "touch": "stop",
+     "simR": -4,
+     "simExit": "stop",
+     "simD": "2026-12-22",
+     "idx": -0.42,
+     "seq": "stop-first",
+     "postFixed": 1
     }
    ],
    "day2": {
