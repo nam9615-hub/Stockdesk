@@ -14923,7 +14923,7 @@
      "b": 17.049999237060547,
      "gap": 0.3,
      "idx": 0.76,
-     "simOpen": -1.5
+     "simOpen": 1.3
     },
     {
      "kind": "swing",
@@ -14972,7 +14972,7 @@
      "b": 18.700000762939453,
      "gap": -10.7,
      "idx": 0.76,
-     "simOpen": 14
+     "simOpen": 13.4
     },
     {
      "kind": "swing",
@@ -15593,6 +15593,361 @@
     "brief": "대부분의 후보가 시가갭 하락과 약세를 보였으나 LYNX와 RIVN은 보합권 방어 및 소폭 상승으로 개장 데이터가 사전 논리를 뒷받침합니다.",
     "n": 2
    }
+  },
+  {
+   "date": "2026-12-23",
+   "market": "US",
+   "regime": "혼조",
+   "rules": [
+    "단타 실패 분해: 시장충격5·목표과다2·선정10 → 선정 강화",
+    "근거'추세지속' 성공38%(26) → 단독추천 지양",
+    "섹터'바이오' 성공65%(17) → 우위"
+   ],
+   "cands": [
+    {
+     "ticker": "MP",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "희토류 규제 반사이익으로 가장 강한 수급 유입",
+     "r1": null
+    },
+    {
+     "ticker": "DAO",
+     "rank": 4,
+     "verdict": "관찰",
+     "why": "실적 발표 전후 변동성 주시 필요",
+     "r1": null
+    },
+    {
+     "ticker": "USAR",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "희토류 테마 연동 단기 모멘텀 우수",
+     "r1": null
+    },
+    {
+     "ticker": "TREX",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "낙폭과대 매력 및 기술적 반등 국면",
+     "r1": null
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "비트코인 가격 연동성 모니터링 필요",
+     "r1": null
+    },
+    {
+     "ticker": "IQMX",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "거래량 미흡으로 관망",
+     "r1": null
+    },
+    {
+     "ticker": "KBR",
+     "rank": 6,
+     "verdict": "선택",
+     "why": "지수 편입 이벤트에 따른 수급 유입",
+     "r1": null
+    },
+    {
+     "ticker": "VSNT",
+     "rank": 5,
+     "verdict": "선택",
+     "why": "지분 인수 뉴스 모멘텀 유효",
+     "r1": null
+    },
+    {
+     "ticker": "BEKE",
+     "rank": 10,
+     "verdict": "제외",
+     "why": "아시아 ADR 약세 영향 회피",
+     "r1": null
+    },
+    {
+     "ticker": "AMRX",
+     "rank": 9,
+     "verdict": "선택",
+     "why": "목표가 상향 및 바이오 섹터 우위 반영",
+     "r1": null
+    },
+    {
+     "ticker": "EXE",
+     "rank": 11,
+     "verdict": "선택",
+     "why": "LNG 관련 뉴스에 따른 단기 반등 기대",
+     "r1": null
+    },
+    {
+     "ticker": "GPOR",
+     "rank": 12,
+     "verdict": "관찰",
+     "why": "에너지 섹터 보수적 접근",
+     "r1": null
+    },
+    {
+     "ticker": "WIX",
+     "rank": 13,
+     "verdict": "선택",
+     "why": "파트너십 재료 유효",
+     "r1": null
+    },
+    {
+     "ticker": "RRC",
+     "rank": 14,
+     "verdict": "관찰",
+     "why": "천연가스 시황 연동",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "지수 하락 주도 매물 출회 중",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "규제 리스크로 인한 강한 하방 압력",
+     "r1": null
+    },
+    {
+     "ticker": "INTC",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "추세적 하락 국면",
+     "r1": null
+    },
+    {
+     "ticker": "GRAB",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "모멘텀 부족",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "RRC",
+     "WIX",
+     "DAO"
+    ],
+    "mom": [
+     "MP",
+     "DAO",
+     "USAR"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "USA Rare Earth, Inc.",
+     "ticker": "USAR",
+     "score": 50,
+     "target_pct": 5,
+     "sector": "소재",
+     "basis": [
+      "정책테마",
+      "거래량급증"
+     ],
+     "reason": "중국 희토류 규제 관련 뉴스 직혜택을 받아 장초반 강한 모멘텀 형성이 기대되는 단기 트레이딩 유망 종목입니다.",
+     "risk": "변동성이 극심하므로 철저한 손절 관리 필수"
+    },
+    {
+     "name": "Versant Media Group, Inc.",
+     "ticker": "VSNT",
+     "sector": "미디어",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "reason": "대주주의 지분 인수 계약 소식이 전해지며 단기 수급이 강하게 집중되고 있는 모멘텀 플레이 종목입니다.",
+     "risk": "재료 소멸 후 급락 가능성",
+     "score": 50,
+     "target_pct": 3
+    },
+    {
+     "name": "KBR, Inc.",
+     "ticker": "KBR",
+     "sector": "산업재",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "S&P SmallCap 600 편입 이슈로 인해 패시브 자금 유입 및 단기 수급 개선 효과가 기대됩니다.",
+     "risk": "지수 편입 이벤트 이후 차익실현 압력",
+     "score": 50,
+     "target_pct": 3
+    },
+    {
+     "name": "Expand Energy Corporation",
+     "ticker": "EXE",
+     "sector": "에너지",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "reason": "LNG 관련 이사회 뉴스 및 실적 관련 모멘텀이 부각되며 저가 매수세가 유입되고 있습니다.",
+     "risk": "에너지 원자재 가격 변동성",
+     "score": 50,
+     "target_pct": 3
+    },
+    {
+     "name": "Wix.com Ltd.",
+     "ticker": "WIX",
+     "sector": "기술",
+     "basis": [
+      "실적/수주계약"
+     ],
+     "reason": "신규 파트너십 체결 뉴스를 바탕으로 안정적인 거래대금이 유지되며 데이트레이딩 관점 접근이 가능합니다.",
+     "risk": "소프트웨어 섹터 투자 심리 위축",
+     "score": 50,
+     "target_pct": 3
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.5-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "상승",
+    "conf": 62,
+    "why": "지수선물 강세와 전일 S&P500 상승 흐름이 이어지며 완만한 우상향이 예상됩니다.",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "MP Materials Corp.",
+     "ticker": "MP",
+     "score": 55,
+     "sector": "소재",
+     "basis": [
+      "정책테마",
+      "거래량급증"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 7.2,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 4.9,
+      "qty": 6,
+      "notional": 245,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 40.83,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Trex Company, Inc.",
+     "ticker": "TREX",
+     "score": 50,
+     "sector": "소재",
+     "basis": [
+      "낙폭과대"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 3.78,
+      "stopPct": 5.67,
+      "targetPct": 11.34,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 8.25,
+      "qty": 8,
+      "notional": 412,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 51.55,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Amneal Pharmaceuticals, Inc.",
+     "ticker": "AMRX",
+     "score": 50,
+     "sector": "바이오",
+     "basis": [
+      "실적/수주계약",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 3.73,
+      "stopPct": 5.59,
+      "targetPct": 11.19,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 8.72,
+      "qty": 19,
+      "notional": 436,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "day-watch",
+       "reasons": [
+        "단기 수급만 확인: 단타 재평가 후보, 자동 전환 아님"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 22.96,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
