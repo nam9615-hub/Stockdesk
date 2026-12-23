@@ -304,6 +304,50 @@
     "verdict": "제외",
     "why": "모멘텀 부족"
    }
-  ]
+  ],
+  "day_picks": [
+   {
+    "name": "USA Rare Earth, Inc.",
+    "ticker": "USAR",
+    "score": 85,
+    "target_pct": 5,
+    "sector": "소재",
+    "basis": [
+     "정책테마"
+    ],
+    "reason": "7.2%의 강한 시가갭과 개장 후 +2.7% 추가 상승을 기록하며 중국 희토류 규제 정책 테마의 모멘텀을 완벽하게 입증함.",
+    "risk": "급등락에 따른 빠른 이익실현 및 손절가 준수 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 13.94,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.98,
+     "qty": 65,
+     "notional": 399,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "갭 과열: 추격 진입 금지"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "중국 희토류 규제 수혜와 강한 시가갭 및 상승 모멘텀을 유지한 USAR을 제외한 나머지 종목들은 개장 후 약세를 보이거나 선정 논리를 입증하지 못해 제외함."
  }
 }
