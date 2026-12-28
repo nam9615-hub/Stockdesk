@@ -16617,6 +16617,360 @@
      "mom": 0
     }
    }
+  },
+  {
+   "date": "2026-12-28",
+   "market": "US",
+   "regime": "혼조",
+   "rules": [
+    "단타 실패 분해: 시장충격5·목표과다2·선정10 → 선정 강화",
+    "근거'추세지속' 성공36%(28) → 단독추천 지양",
+    "근거'정책테마' 성공75%(12) → 신뢰"
+   ],
+   "cands": [
+    {
+     "ticker": "USAR",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "정책 테마 및 소재 섹터의 우위",
+     "r1": null
+    },
+    {
+     "ticker": "XE",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "실적 및 수주 기반의 안정적 성장",
+     "r1": null
+    },
+    {
+     "ticker": "GNRC",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "AI 연계 백업 수요라는 확실한 재료",
+     "r1": null
+    },
+    {
+     "ticker": "AGLT",
+     "rank": 4,
+     "verdict": "선택",
+     "why": "단기 거래량 급증 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "LYCA",
+     "rank": 5,
+     "verdict": "선택",
+     "why": "내부자 매수 신호",
+     "r1": null
+    },
+    {
+     "ticker": "ONDS",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "수주 재료 보유하나 섹터 특성 주의",
+     "r1": null
+    },
+    {
+     "ticker": "GLXY",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "암호화폐 시장 연동성 주의",
+     "r1": null
+    },
+    {
+     "ticker": "TPR",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "유통 섹터 회피 권고 사항 반영",
+     "r1": null
+    },
+    {
+     "ticker": "MAAS",
+     "rank": 9,
+     "verdict": "제외",
+     "why": "단기 급등 후 과열 구간",
+     "r1": null
+    },
+    {
+     "ticker": "IREN",
+     "rank": 10,
+     "verdict": "제외",
+     "why": "비트코인 하락장 민감도",
+     "r1": null
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "섹터 및 전반적 시장 하방 압력",
+     "r1": null
+    },
+    {
+     "ticker": "HSAI",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "중국 수요 우려",
+     "r1": null
+    },
+    {
+     "ticker": "MGNI",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "성장성 모멘텀 부족",
+     "r1": null
+    },
+    {
+     "ticker": "WIX",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "소프트웨어 섹터 회피 권고",
+     "r1": null
+    },
+    {
+     "ticker": "IOND",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "재료 부재",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피 권고",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "기술 규제 리스크",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "과도한 단기 상승 이력",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "USAR",
+     "GNRC",
+     "WIX"
+    ],
+    "mom": [
+     "AGLT",
+     "MAAS",
+     "LYCA"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "Agility Robotics, Inc.",
+     "ticker": "AGLT",
+     "score": 60,
+     "target_pct": 5,
+     "sector": "기술",
+     "basis": [
+      "거래량급증"
+     ],
+     "reason": "상장 이슈와 로봇 상용화 뉴스에 따른 강한 거래량 유입이 기대됩니다.",
+     "risk": "SPAC 관련 상장 초기 변동성"
+    },
+    {
+     "name": "Lycia Therapeutics, Inc.",
+     "ticker": "LYCA",
+     "score": 50,
+     "target_pct": 4,
+     "sector": "바이오",
+     "basis": [
+      "추세지속"
+     ],
+     "reason": "내부자의 지분 매입 이후 견조한 상승 추세를 유지하고 있습니다.",
+     "risk": "급등에 따른 단기 과매수 구간 진입"
+    },
+    {
+     "name": "Ondas Inc",
+     "ticker": "ONDS",
+     "score": 45,
+     "target_pct": 5,
+     "sector": "통신",
+     "basis": [
+      "수주계약"
+     ],
+     "reason": "대형 수주 공시를 통해 이번 주 시장에서 주목받고 있는 종목입니다.",
+     "risk": "통신 섹터의 낮은 과거 성공률"
+    },
+    {
+     "name": "Galaxy Digital Inc.",
+     "ticker": "GLXY",
+     "score": 40,
+     "target_pct": 3,
+     "sector": "금융",
+     "basis": [
+      "낙폭과대"
+     ],
+     "reason": "비트코인 하락세에도 불구하고 연말 강세 흐름을 유지하려는 반등 시도가 관찰됩니다.",
+     "risk": "암호화폐 시장 변동성에 직접 노출"
+    },
+    {
+     "name": "Tapestry, Inc.",
+     "ticker": "TPR",
+     "score": 35,
+     "target_pct": 4,
+     "sector": "유통",
+     "basis": [
+      "낙폭과대"
+     ],
+     "reason": "애널리스트들의 목표가 상향 조정이 지속되고 있어 기술적 반등 가능성이 있습니다.",
+     "risk": "유통 섹터의 전반적인 약세 흐름"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.1-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "횡보",
+    "conf": 45,
+    "why": "VIX 급등으로 인한 공포 심리와 정책 테마주 위주의 저점 매수세가 충돌하는 혼조장 예상",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "USA Rare Earth, Inc.",
+     "ticker": "USAR",
+     "score": 65,
+     "sector": "소재",
+     "basis": [
+      "정책테마",
+      "신고가"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 12.3,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.49,
+      "qty": 45,
+      "notional": 274,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 6.095,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "X-Energy, Inc.",
+     "ticker": "XE",
+     "score": 55,
+     "sector": "에너지",
+     "basis": [
+      "실적",
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 7.9,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.38,
+      "qty": 25,
+      "notional": 269,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 10.75,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Generac Holdings Inc.",
+     "ticker": "GNRC",
+     "score": 50,
+     "sector": "기계",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 4.58,
+      "stopPct": 6.87,
+      "targetPct": 13.74,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 4.79,
+      "qty": 1,
+      "notional": 240,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "지속 재료와 중기 추세가 함께 확인됨"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 239.55,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
