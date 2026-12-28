@@ -1,75 +1,34 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "at": "21:29",
  "data": {
-  "brief": "S&P500 상승과 안정적인 VIX를 바탕으로 시장은 온화한 혼조세를 보이고 있습니다. 정책 테마 및 개별 호재가 뚜렷한 소재와 제약 섹터 중심로 선별적 접근이 유효합니다.",
+  "brief": "시장 변동성지수(VIX) 급등과 혼조세 속에서 정책 테마와 소재 업종의 상대적 강세가 관찰됩니다. 스윙은 재료의 연속성이 확보된 소재 및 에너지 종목 위주로 선별하고, 단타는 당일 모멘텀이 강한 종목 위주로 구성했습니다.",
   "picks": [
    {
-    "name": "Seabridge Gold, Inc.",
-    "ticker": "SA",
-    "score": 62,
+    "name": "USA Rare Earth, Inc.",
+    "ticker": "USAR",
+    "score": 65,
     "sector": "소재",
     "basis": [
      "정책테마",
-     "뉴스재료"
+     "신고가"
     ],
-    "reason": "브리티시컬럼비아주의 핵심 광산 승인 복원으로 강력한 상승 모멘텀을 확보했습니다. 규제 리스크 해소에 따른 지속적인 추세 유지가 기대됩니다.",
-    "catalyst": "광산 승인 복원",
-    "risk": "원자재 가격 변동성",
+    "reason": "중국의 칩 규제 관련 정책 수혜로 강력한 모멘텀을 형성하고 있습니다. 소재 섹터는 최근 혼조장에서 높은 성공률을 보여 신뢰도가 높습니다.",
+    "catalyst": "대중국 반도체 규제 및 자국 공급망 확보",
+    "risk": "지수 선물 하락에 따른 단기 차익 실현 매물",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 5.49,
-     "stopPct": 8.23,
-     "targetPct": 16.47,
-     "rr": 2,
-     "maxHoldDays": 10,
-     "riskPct": 0.5,
-     "maxWeightPct": 10,
-     "weightPct": 5.92,
-     "qty": 12,
-     "notional": 296,
-     "decision": {
-      "version": "S2.0",
-      "action": "conditional",
-      "strategy": "swing",
-      "reasons": [
-       "재료 지속성 확인, 짧은 주기로 추세 재평가"
-      ],
-      "plannedHoldDays": 10,
-      "reviewAfterDays": 3,
-      "maxHoldDays": 10,
-      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
-      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
-      "allowAutoOrder": false
-     }
-    }
-   },
-   {
-    "name": "Almonty Industries Inc.",
-    "ticker": "ALM",
-    "score": 60,
-    "sector": "소재",
-    "basis": [
-     "실적",
-     "뉴스재료"
-    ],
-    "reason": "상동 텅스텐 플랜트가 정상 가동(Steady State) 단계에 진입하며 본격적인 실적 성장이 기대됩니다. 핵심 광물 공급망 이슈와 맞물려 재료 지속성이 높습니다.",
-    "catalyst": "상동 텅스텐 플랜트 정상 가동",
-    "risk": "글로벌 수요 둔화",
-    "plan": {
-     "engine": "R2.0",
-     "strategy": "swing",
-     "atrPct": 6.83,
+     "atrPct": 12.3,
      "stopPct": 9,
      "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 5.53,
-     "qty": 30,
-     "notional": 276,
+     "weightPct": 5.49,
+     "qty": 45,
+     "notional": 274,
      "decision": {
       "version": "S2.0",
       "action": "conditional",
@@ -87,40 +46,80 @@
     }
    },
    {
-    "name": "Abivax SA",
-    "ticker": "ABVX",
-    "score": 58,
-    "sector": "바이오",
+    "name": "X-Energy, Inc.",
+    "ticker": "XE",
+    "score": 55,
+    "sector": "에너지",
     "basis": [
-     "뉴스재료",
-     "추세지속"
+     "실적",
+     "수주계약"
     ],
-    "reason": "궤양성 대장염 치료제 오베파지모드(obefazimod)의 FDA 신약 허가 신청(NDA) 완료로 파이프라인 가치가 부각되었습니다. 중기적 모멘텀이 유효합니다.",
-    "catalyst": "FDA 신약 허가 신청",
-    "risk": "바이오 섹터 전반의 변동성",
+    "reason": "대규모 수주 계약과 초기 인허가 획득으로 펀더멘털이 강화되고 있습니다. 기술적 흐름이 양호하며 장기적인 정책 테마로 분류됩니다.",
+    "catalyst": "12개 유닛 공급 계약 및 Q3 성과",
+    "risk": "금리 환경 변화에 따른 에너지 섹터 민감도",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 4.98,
-     "stopPct": 7.47,
-     "targetPct": 14.94,
+     "atrPct": 7.9,
+     "stopPct": 9,
+     "targetPct": 18,
      "rr": 2,
-     "maxHoldDays": 5,
+     "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 6.55,
-     "qty": 4,
-     "notional": 327,
+     "weightPct": 5.38,
+     "qty": 25,
+     "notional": 269,
      "decision": {
       "version": "S2.0",
-      "action": "watch",
-      "strategy": "day-watch",
+      "action": "conditional",
+      "strategy": "swing",
       "reasons": [
-       "단기 수급만 확인: 단타 재평가 후보, 자동 전환 아님"
+       "재료 지속성 확인, 짧은 주기로 추세 재평가"
       ],
-      "plannedHoldDays": 5,
+      "plannedHoldDays": 10,
       "reviewAfterDays": 3,
-      "maxHoldDays": 5,
+      "maxHoldDays": 10,
+      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Generac Holdings Inc.",
+    "ticker": "GNRC",
+    "score": 50,
+    "sector": "기계",
+    "basis": [
+     "실적"
+    ],
+    "reason": "AI 데이터센터 확대에 따른 비상 전력 수요 증가가 확인됩니다. 현재 주가가 저평가 영역이라는 분석이 지속적인 매수세를 유도할 것으로 보입니다.",
+    "catalyst": "AI 인프라 확장으로 인한 백업 전력 수요",
+    "risk": "시장 전반의 기술주 조정 여파",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "swing",
+     "atrPct": 4.58,
+     "stopPct": 6.87,
+     "targetPct": 13.74,
+     "rr": 2,
+     "maxHoldDays": 15,
+     "riskPct": 0.5,
+     "maxWeightPct": 10,
+     "weightPct": 4.79,
+     "qty": 1,
+     "notional": 240,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "swing",
+      "reasons": [
+       "지속 재료와 중기 추세가 함께 확인됨"
+      ],
+      "plannedHoldDays": 15,
+      "reviewAfterDays": 3,
+      "maxHoldDays": 15,
       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
       "allowAutoOrder": false
@@ -130,184 +129,180 @@
   ],
   "day_cands": [
    {
-    "name": "Erasca, Inc.",
-    "ticker": "ERAS",
-    "score": 55,
-    "target_pct": 5,
-    "sector": "바이오",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "4억 6천만 달러 규모의 대규모 공모를 성공적으로 마무리하며 재무적 안정성을 확보했습니다. 단기 유동성 유입에 따른 모멘텀 플레이가 가능합니다.",
-    "risk": "추가 유증 발행 부담"
-   },
-   {
-    "name": "Vera Therapeutics, Inc.",
-    "ticker": "VERA",
-    "score": 55,
-    "target_pct": 5,
-    "sector": "바이오",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "헬스케어 섹터 전반의 온기 속에서 뚜렷한 개별 상승 모멘텀을 유지하고 있습니다. 단기 거래량 집중 구간에서의 변동성 활용이 유효합니다.",
-    "risk": "단기 차익실현 매물"
-   },
-   {
-    "name": "Applied Digital Corporation",
-    "ticker": "APLD",
-    "score": 52,
+    "name": "Agility Robotics, Inc.",
+    "ticker": "AGLT",
+    "score": 60,
     "target_pct": 5,
     "sector": "기술",
     "basis": [
-     "뉴스재료",
-     "수주계약"
+     "거래량급증"
     ],
-    "reason": "핵심 투자자의 지분 확대와 데이터센터 관련 인프라 강점이 부각되고 있습니다. AI 및 데이터센터 테마의 단기 수급 집중이 예상됩니다.",
-    "risk": "대형주 수급 이탈 가능성"
+    "reason": "상장 이슈와 로봇 상용화 뉴스에 따른 강한 거래량 유입이 기대됩니다.",
+    "risk": "SPAC 관련 상장 초기 변동성"
    },
    {
-    "name": "Wingstop Inc.",
-    "ticker": "WING",
+    "name": "Lycia Therapeutics, Inc.",
+    "ticker": "LYCA",
     "score": 50,
+    "target_pct": 4,
+    "sector": "바이오",
+    "basis": [
+     "추세지속"
+    ],
+    "reason": "내부자의 지분 매입 이후 견조한 상승 추세를 유지하고 있습니다.",
+    "risk": "급등에 따른 단기 과매수 구간 진입"
+   },
+   {
+    "name": "Ondas Inc",
+    "ticker": "ONDS",
+    "score": 45,
+    "target_pct": 5,
+    "sector": "통신",
+    "basis": [
+     "수주계약"
+    ],
+    "reason": "대형 수주 공시를 통해 이번 주 시장에서 주목받고 있는 종목입니다.",
+    "risk": "통신 섹터의 낮은 과거 성공률"
+   },
+   {
+    "name": "Galaxy Digital Inc.",
+    "ticker": "GLXY",
+    "score": 40,
+    "target_pct": 3,
+    "sector": "금융",
+    "basis": [
+     "낙폭과대"
+    ],
+    "reason": "비트코인 하락세에도 불구하고 연말 강세 흐름을 유지하려는 반등 시도가 관찰됩니다.",
+    "risk": "암호화폐 시장 변동성에 직접 노출"
+   },
+   {
+    "name": "Tapestry, Inc.",
+    "ticker": "TPR",
+    "score": 35,
     "target_pct": 4,
     "sector": "유통",
     "basis": [
-     "뉴스재료"
+     "낙폭과대"
     ],
-    "reason": "일부 매장 구조조정 뉴스에도 불구하고 브랜드 성장성과 펀더멘털은 견고합니다. 기술적 반등 구간을 노린 짧은 단타 접근이 가능합니다.",
-    "risk": "외식업 섹터 투자 심리 부진"
-   },
-   {
-    "name": "Power Integrations, Inc.",
-    "ticker": "POWI",
-    "score": 50,
-    "target_pct": 4,
-    "sector": "반도체",
-    "basis": [
-     "뉴스재료"
-    ],
-    "reason": "주식 보상 및 유도 보조금 관련 공시가 있었으며, 안정적인 배당 매력이 하단을 지지합니다. 박스권 내 기술적 반등을 노릴 수 있습니다.",
-    "risk": "모멘텀 부족으로 인한 횡보"
+    "reason": "애널리스트들의 목표가 상향 조정이 지속되고 있어 기술적 반등 가능성이 있습니다.",
+    "risk": "유통 섹터의 전반적인 약세 흐름"
    }
   ],
   "cands": [
    {
-    "ticker": "SA",
+    "ticker": "USAR",
     "rank": 1,
     "verdict": "선택",
-    "why": "광산 승인 복원이라는 강력한 정책 테마와 소재 섹터 우위 반영"
+    "why": "정책 테마 및 소재 섹터의 우위"
    },
    {
-    "ticker": "ANT",
-    "rank": 14,
-    "verdict": "관찰",
-    "why": "AI 관련 파트너십 뉴스가 있으나 실적 연계성 확인 필요"
-   },
-   {
-    "ticker": "ALM",
+    "ticker": "XE",
     "rank": 2,
     "verdict": "선택",
-    "why": "상동 광산 정상 가동에 따른 실적 가시화 및 소재 섹터 강세"
+    "why": "실적 및 수주 기반의 안정적 성장"
    },
    {
-    "ticker": "APLD",
-    "rank": 4,
-    "verdict": "선택",
-    "why": "핵심 투자자 매수세 유입 및 데이터센터 테마 모멘텀"
-   },
-   {
-    "ticker": "ABVX",
+    "ticker": "GNRC",
     "rank": 3,
     "verdict": "선택",
-    "why": "FDA 신약 신청 완료라는 명확한 대형 제약/바이오 재료 보유"
+    "why": "AI 연계 백업 수요라는 확실한 재료"
    },
    {
-    "ticker": "ERAS",
+    "ticker": "AGLT",
+    "rank": 4,
+    "verdict": "선택",
+    "why": "단기 거래량 급증 모멘텀"
+   },
+   {
+    "ticker": "LYCA",
     "rank": 5,
     "verdict": "선택",
-    "why": "대규모 자금 조달 성공으로 단기 수급 유입 기대"
+    "why": "내부자 매수 신호"
    },
    {
-    "ticker": "VERA",
+    "ticker": "ONDS",
     "rank": 6,
-    "verdict": "선택",
-    "why": "헬스케어 섹터 수급 속 양호한 가격 제어력"
-   },
-   {
-    "ticker": "WING",
-    "rank": 7,
-    "verdict": "선택",
-    "why": "낙폭 과대 구간에서의 기술적 단기 반등 기대"
-   },
-   {
-    "ticker": "POWI",
-    "rank": 8,
-    "verdict": "선택",
-    "why": "안정적 배당 및 하단 지지력을 바탕한 단기 접근"
-   },
-   {
-    "ticker": "CRWV",
-    "rank": 9,
     "verdict": "관찰",
-    "why": "내부자 매도와 애널리스트 목표가 상향 혼재로 변동성 주시"
+    "why": "수주 재료 보유하나 섹터 특성 주의"
    },
    {
-    "ticker": "COLD",
+    "ticker": "GLXY",
+    "rank": 7,
+    "verdict": "관찰",
+    "why": "암호화폐 시장 연동성 주의"
+   },
+   {
+    "ticker": "TPR",
+    "rank": 8,
+    "verdict": "관찰",
+    "why": "유통 섹터 회피 권고 사항 반영"
+   },
+   {
+    "ticker": "MAAS",
+    "rank": 9,
+    "verdict": "제외",
+    "why": "단기 급등 후 과열 구간"
+   },
+   {
+    "ticker": "IREN",
+    "rank": 10,
+    "verdict": "제외",
+    "why": "비트코인 하락장 민감도"
+   },
+   {
+    "ticker": "MSTR",
+    "rank": 11,
+    "verdict": "제외",
+    "why": "섹터 및 전반적 시장 하방 압력"
+   },
+   {
+    "ticker": "HSAI",
+    "rank": 12,
+    "verdict": "제외",
+    "why": "중국 수요 우려"
+   },
+   {
+    "ticker": "MGNI",
+    "rank": 13,
+    "verdict": "제외",
+    "why": "성장성 모멘텀 부족"
+   },
+   {
+    "ticker": "WIX",
+    "rank": 14,
+    "verdict": "제외",
+    "why": "소프트웨어 섹터 회피 권고"
+   },
+   {
+    "ticker": "IOND",
     "rank": 15,
     "verdict": "제외",
-    "why": "배당주 성격이 강해 단기 스윙/단타 모멘텀 부족"
-   },
-   {
-    "ticker": "AXTI",
-    "rank": 12,
-    "verdict": "관찰",
-    "why": "주가 하락에 따른 저가 매수세와 리스크 공존"
-   },
-   {
-    "ticker": "ACAD",
-    "rank": 11,
-    "verdict": "관찰",
-    "why": "제조업체 컨퍼런스 일정 대기로 당장 모멘텀 제한적"
-   },
-   {
-    "ticker": "BKD",
-    "rank": 16,
-    "verdict": "제외",
-    "why": "애널리스트 목표가 하향 조정으로 상승 추세 훼손"
+    "why": "재료 부재"
    },
    {
     "ticker": "NVDA",
-    "rank": 13,
-    "verdict": "관찰",
-    "why": "지수 연동성이 높으나 스윙 관점에서는 타 종목 대비 메리트 낮음"
+    "rank": 16,
+    "verdict": "제외",
+    "why": "반도체 섹터 회피 권고"
    },
    {
-    "ticker": "USAR",
+    "ticker": "ANT",
     "rank": 17,
     "verdict": "제외",
-    "why": "프리마켓 하락 종목으로 분류되어 수급 불리"
+    "why": "기술 규제 리스크"
    },
    {
-    "ticker": "SPCX",
-    "rank": 10,
-    "verdict": "관찰",
-    "why": "우주 항공 관련 테마이나 직접적 단기 모멘텀 관찰 필요"
-   },
-   {
-    "ticker": "GRAB",
+    "ticker": "SNDK",
     "rank": 18,
     "verdict": "제외",
-    "why": "플랫폼 수수료 인상 악재 및 하락 마감 종목"
+    "why": "과도한 단기 상승 이력"
    }
   ],
   "mkt": {
-   "dir": "상승",
-   "conf": 60,
-   "why": "S&P500 전일 상승 추세와 안정적인 VIX를 바탕으로 완만한 상승세 예상"
-  },
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "전체 후보군이 개장 후 실측 데이터상 뚜렷한 주도력을 보여주지 못하고 혼조세를 보여 보수적으로 관망합니다."
+   "dir": "횡보",
+   "conf": 45,
+   "why": "VIX 급등으로 인한 공포 심리와 정책 테마주 위주의 저점 매수세가 충돌하는 혼조장 예상"
+  }
  }
 }
