@@ -303,6 +303,90 @@
    "dir": "횡보",
    "conf": 45,
    "why": "VIX 급등으로 인한 공포 심리와 정책 테마주 위주의 저점 매수세가 충돌하는 혼조장 예상"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Ondas Inc",
+    "ticker": "ONDS",
+    "score": 85,
+    "target_pct": 5,
+    "sector": "테크",
+    "basis": [
+     "MOMENTUM_CONFIRMED"
+    ],
+    "reason": "시가갭 마이너스 출발에도 불구하고 개장 후 +3.7% 상승하며 수주 공시 모멘텀을 실제 가격 액션으로 확인시켜 줌.",
+    "risk": "단기 변동성이 크므로 빠른 익절 및 손절 대응 필수",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 7.28,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.96,
+     "qty": 75,
+     "notional": 398,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "Lycia Therapeutics, Inc.",
+    "ticker": "LYCA",
+    "score": 80,
+    "target_pct": 4,
+    "sector": "바이오",
+    "basis": [
+     "TREND_CONTINUATION"
+    ],
+    "reason": "사전 근거인 내부자 지분 매입에 따른 상승 추세가 개장 후 +1.7% 상승으로 이어지며 시가 대비 견조한 흐름 유지.",
+    "risk": "바이오 섹터 특유의 장중 변동성 주의",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 9.16,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.52,
+     "qty": 8,
+     "notional": 376,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "개장 직후 마이너스 갭을 극복하고 양전환에 성공하며 매수세가 유입된 종목들을 중심으로 선별했습니다."
  }
 }
