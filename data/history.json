@@ -16576,7 +16576,8 @@
      "tvx": 0.1,
      "b": 8.983699798583984,
      "gap": -2.5,
-     "idx": 0.36
+     "idx": 0.36,
+     "simOpen": 4.2
     },
     {
      "kind": "swing",
@@ -16738,28 +16739,28 @@
      "rank": 12,
      "verdict": "제외",
      "why": "중국 수요 우려",
-     "r1": null
+     "r1": -0.1
     },
     {
      "ticker": "MGNI",
      "rank": 13,
      "verdict": "제외",
      "why": "성장성 모멘텀 부족",
-     "r1": null
+     "r1": 0.8
     },
     {
      "ticker": "WIX",
      "rank": 14,
      "verdict": "제외",
      "why": "소프트웨어 섹터 회피 권고",
-     "r1": null
+     "r1": 0.1
     },
     {
      "ticker": "IOND",
      "rank": 15,
      "verdict": "제외",
      "why": "재료 부재",
-     "r1": null
+     "r1": 3
     },
     {
      "ticker": "NVDA",
@@ -16773,14 +16774,14 @@
      "rank": 17,
      "verdict": "제외",
      "why": "기술 규제 리스크",
-     "r1": null
+     "r1": -2.2
     },
     {
      "ticker": "SNDK",
      "rank": 18,
      "verdict": "제외",
      "why": "과도한 단기 상승 이력",
-     "r1": null
+     "r1": 5.2
     }
    ],
    "bl": {
@@ -17196,7 +17197,373 @@
     "at": "23:34",
     "brief": "개장 직후 마이너스 갭을 극복하고 양전환에 성공하며 매수세가 유입된 종목들을 중심으로 선별했습니다.",
     "n": 2
+   },
+   "cstat": {
+    "n": 18,
+    "med": 1.3,
+    "ex": null,
+    "exD": -4.1,
+    "rg": 9.9,
+    "rej": -1.2,
+    "blr": {
+     "rand": 0.3,
+     "mom": -10.7
+    }
    }
+  },
+  {
+   "date": "2026-12-29",
+   "market": "US",
+   "regime": "혼조",
+   "rules": [
+    "단타 목표5~6% 적중14%(14)·목표~4% 적중13%(8)",
+    "단타 실패 분해: 시장충격5·목표과다2·선정12 → 선정 강화",
+    "강도80+ 실측 25%(8) — 확신도 과장, 보수화",
+    "근거'추세지속' 성공39%(28) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "NLST",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "확실한 AI 메모리 재료와 상승 추세",
+     "r1": null
+    },
+    {
+     "ticker": "YOU",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "현금 흐름 기반 저평가 매력",
+     "r1": null
+    },
+    {
+     "ticker": "CDLR",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "대규모 수주로 인한 하방 경직성 확보",
+     "r1": null
+    },
+    {
+     "ticker": "USAR",
+     "rank": 4,
+     "verdict": "관찰",
+     "why": "희토류 테마 단기 변동성 존재",
+     "r1": null
+    },
+    {
+     "ticker": "BOOT",
+     "rank": 5,
+     "verdict": "관찰",
+     "why": "성장성 대비 시장 관심 유지",
+     "r1": null
+    },
+    {
+     "ticker": "AB",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "배당주로서의 방어력 확인 필요",
+     "r1": null
+    },
+    {
+     "ticker": "ONTO",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "기술적 반등 가능성",
+     "r1": null
+    },
+    {
+     "ticker": "STLA",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "낙폭과대 구간 매매",
+     "r1": null
+    },
+    {
+     "ticker": "ASML",
+     "rank": 9,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피 권고",
+     "r1": null
+    },
+    {
+     "ticker": "LRCX",
+     "rank": 10,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피 권고",
+     "r1": null
+    },
+    {
+     "ticker": "DLTR",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "유통 섹터 회피 권고",
+     "r1": null
+    },
+    {
+     "ticker": "PLBL",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "기업 특이 재료 부재 및 변동성 심화",
+     "r1": null
+    },
+    {
+     "ticker": "CIFR",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "부채 리스크 부각",
+     "r1": null
+    },
+    {
+     "ticker": "BSP",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "고평가 의견 우세",
+     "r1": null
+    },
+    {
+     "ticker": "NWL",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "섹터 매력도 부족",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "반도체 섹터 회피",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "소프트웨어 섹터 회피",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "반도체 관련 하락세 동조",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "PLBL",
+     "USAR",
+     "NWL"
+    ],
+    "mom": [
+     "NLST",
+     "USAR",
+     "PLBL"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "USA Rare Earth, Inc.",
+     "ticker": "USAR",
+     "score": 50,
+     "target_pct": 4,
+     "sector": "광물",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "희토류 섹터의 지정학적 민감도가 높아 단기 거래량 급증을 동반한 변동성 매매에 적합합니다.",
+     "risk": "과거 유사 국면에서 상승폭을 반납한 전례 있음"
+    },
+    {
+     "name": "Boot Barn Holdings, Inc.",
+     "ticker": "BOOT",
+     "score": 45,
+     "target_pct": 3,
+     "sector": "유통",
+     "basis": [
+      "추세지속"
+     ],
+     "reason": "유통 섹터임에도 불구하고 견고한 성장 지표를 보여주고 있어 시장 하락 시 반등 탄력이 기대됩니다.",
+     "risk": "고평가 논란 및 유통 섹터 전반의 약세"
+    },
+    {
+     "name": "AllianceBernstein Holding L.P.",
+     "ticker": "AB",
+     "score": 40,
+     "target_pct": 3,
+     "sector": "금융",
+     "basis": [
+      "실적"
+     ],
+     "reason": "배당 매력과 저평가 상태가 부각되어 혼조장에서 자금이 유입될 가능성이 있습니다.",
+     "risk": "시장 전체적인 하락세 동조"
+    },
+    {
+     "name": "Onto Innovation Inc.",
+     "ticker": "ONTO",
+     "score": 35,
+     "target_pct": 4,
+     "sector": "반도체",
+     "basis": [
+      "낙폭과대"
+     ],
+     "reason": "반도체 장비주 전반의 조정 과정에서 기술적 반등 시점이 도래할 것으로 판단됩니다.",
+     "risk": "낙폭과대주 단독 추천 지양 원칙 위배 가능성"
+    },
+    {
+     "name": "Stellantis N.V.",
+     "ticker": "STLA",
+     "score": 30,
+     "target_pct": 5,
+     "sector": "자동차",
+     "basis": [
+      "낙폭과대"
+     ],
+     "reason": "정부와의 협상 이슈가 있지만 하락세가 과도하여 단기 낙폭 과대에 따른 기술적 반등 가능성을 봅니다.",
+     "risk": "정부 규제 및 경영 불확실성"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.1-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "횡보",
+    "conf": 45,
+    "why": "VIX 상승과 지수선물의 소폭 하락세가 겹쳐 명확한 방향성보다는 종목 장세가 예상됨",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "Netlist, Inc.",
+     "ticker": "NLST",
+     "score": 65,
+     "sector": "반도체",
+     "basis": [
+      "뉴스재료",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 6.55,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.5,
+      "qty": 44,
+      "notional": 275,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "day-watch",
+       "reasons": [
+        "단기 수급만 확인: 단타 재평가 후보, 자동 전환 아님"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 6.25,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Clear Secure, Inc.",
+     "ticker": "YOU",
+     "score": 60,
+     "sector": "소프트웨어",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 5.7,
+      "stopPct": 8.55,
+      "targetPct": 17.1,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.81,
+      "qty": 5,
+      "notional": 291,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "지속 재료와 중기 추세가 함께 확인됨"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 58.12,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "Cadeler plc",
+     "ticker": "CDLR",
+     "score": 55,
+     "sector": "에너지",
+     "basis": [
+      "수주계약"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 4.07,
+      "stopPct": 6.11,
+      "targetPct": 12.21,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 8.14,
+      "qty": 72,
+      "notional": 407,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 5.65,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
