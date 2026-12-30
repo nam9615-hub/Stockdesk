@@ -9256,7 +9256,10 @@
      "b": 308,
      "gap": -0.1,
      "idx": -0.5,
-     "simOpen": -1.9
+     "simOpen": -1.9,
+     "simR": -2.1,
+     "simExit": "time",
+     "simD": "2026-12-10"
     },
     {
      "kind": "swing",
@@ -9304,7 +9307,9 @@
      "b": 390,
      "gap": -0.5,
      "idx": -0.5,
-     "simOpen": 2.9
+     "simR": 12.69,
+     "simExit": "target",
+     "simD": "2026-12-16"
     },
     {
      "kind": "swing",
@@ -9352,7 +9357,10 @@
      "b": 36.20500183105469,
      "gap": -2.2,
      "idx": -0.5,
-     "simOpen": -5.2
+     "simOpen": -5.2,
+     "simR": -4.9,
+     "simExit": "time",
+     "simD": "2026-12-10"
     }
    ],
    "day2": {
@@ -15833,42 +15841,48 @@
      "rank": 13,
      "verdict": "선택",
      "why": "파트너십 재료 유효",
-     "r1": -6.8
+     "r1": -6.8,
+     "r5": -6.7
     },
     {
      "ticker": "RRC",
      "rank": 14,
      "verdict": "관찰",
      "why": "천연가스 시황 연동",
-     "r1": 0.6
+     "r1": 0.6,
+     "r5": -1.8
     },
     {
      "ticker": "NVDA",
      "rank": 15,
      "verdict": "제외",
      "why": "지수 하락 주도 매물 출회 중",
-     "r1": 5.2
+     "r1": 5.2,
+     "r5": 2.1
     },
     {
      "ticker": "ANT",
      "rank": 16,
      "verdict": "제외",
      "why": "규제 리스크로 인한 강한 하방 압력",
-     "r1": 8.8
+     "r1": 8.8,
+     "r5": 9.1
     },
     {
      "ticker": "INTC",
      "rank": 17,
      "verdict": "제외",
      "why": "추세적 하락 국면",
-     "r1": 3.7
+     "r1": 3.7,
+     "r5": 1.1
     },
     {
      "ticker": "GRAB",
      "rank": 18,
      "verdict": "제외",
      "why": "모멘텀 부족",
-     "r1": -1.1
+     "r1": -1.1,
+     "r5": -3.7
     }
    ],
    "bl": {
@@ -16573,7 +16587,7 @@
      "b": 22.6200008392334,
      "gap": -8.2,
      "idx": 0.36,
-     "simOpen": -0.8
+     "simOpen": -4.6
     },
     {
      "kind": "swing",
@@ -16622,7 +16636,7 @@
      "b": 8.983699798583984,
      "gap": -2.5,
      "idx": 0.36,
-     "simOpen": 6.6
+     "simOpen": 5.6
     },
     {
      "kind": "swing",
@@ -17026,7 +17040,7 @@
      "b": 6.724999904632568,
      "gap": 10.3,
      "idx": -0.49,
-     "simOpen": 7.7
+     "simOpen": -1.4
     },
     {
      "kind": "swing",
@@ -17075,7 +17089,7 @@
      "b": 10.350000381469727,
      "gap": -3.7,
      "idx": -0.49,
-     "simOpen": 5.1
+     "simOpen": 0.9
     },
     {
      "kind": "swing",
@@ -17122,7 +17136,8 @@
      "tvx": 0,
      "b": 228.77999877929688,
      "gap": -4.5,
-     "idx": -0.49
+     "idx": -0.49,
+     "simOpen": 4.4
     },
     {
      "kind": "day",
@@ -17637,7 +17652,8 @@
      "tvx": 0.1,
      "b": 54.349998474121094,
      "gap": -6.5,
-     "idx": -0.06
+     "idx": -0.06,
+     "simOpen": 7.2
     },
     {
      "kind": "swing",
@@ -17724,77 +17740,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "실적 우위",
-     "r1": null
+     "r1": -0.4
     },
     {
      "ticker": "NMM",
      "rank": 2,
      "verdict": "선택",
      "why": "내부자 매수",
-     "r1": null
+     "r1": -1.3
     },
     {
      "ticker": "BCO",
      "rank": 3,
      "verdict": "선택",
      "why": "실적 견고",
-     "r1": null
+     "r1": -5.1
     },
     {
      "ticker": "S",
      "rank": 4,
      "verdict": "관찰",
      "why": "보안 섹터 모멘텀",
-     "r1": null
+     "r1": 4.6
     },
     {
      "ticker": "OKTA",
      "rank": 5,
      "verdict": "관찰",
      "why": "보안 섹터 모멘텀",
-     "r1": null
+     "r1": 2.4
     },
     {
      "ticker": "NLST",
      "rank": 6,
      "verdict": "관찰",
      "why": "잠재력",
-     "r1": null
+     "r1": 4
     },
     {
      "ticker": "PBF",
      "rank": 7,
      "verdict": "관찰",
      "why": "에너지 마진",
-     "r1": null
+     "r1": -2.9
     },
     {
      "ticker": "BEP",
      "rank": 8,
      "verdict": "관찰",
      "why": "정책 수급",
-     "r1": null
+     "r1": 0.6
     },
     {
      "ticker": "IONQ",
      "rank": 9,
      "verdict": "제외",
      "why": "섹터 내 불확실성",
-     "r1": null
+     "r1": 2.6
     },
     {
      "ticker": "MRNA",
      "rank": 10,
      "verdict": "제외",
      "why": "상승폭 과다",
-     "r1": null
+     "r1": 3.1
     },
     {
      "ticker": "USAR",
      "rank": 11,
      "verdict": "제외",
      "why": "낮은 유동성",
-     "r1": null
+     "r1": -7.5
     },
     {
      "ticker": "BRBR",
@@ -17822,14 +17838,14 @@
      "rank": 15,
      "verdict": "제외",
      "why": "섹터 회피",
-     "r1": null
+     "r1": -2.6
     },
     {
      "ticker": "ANT",
      "rank": 16,
      "verdict": "제외",
      "why": "섹터 회피",
-     "r1": null
+     "r1": 0.3
     },
     {
      "ticker": "SPCX",
@@ -18183,8 +18199,19 @@
      "cAt": "23:34",
      "eTs": "2026-12-30T14:34:21.564Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": 1.8,
+     "hit": true,
+     "mfe": 6.5,
+     "mae": -0.1,
+     "tv": 1302,
+     "tvx": 3,
+     "touch": "target",
+     "simR": 5.1,
+     "simExit": "target",
+     "simD": "2026-12-30",
+     "idx": -0.84,
+     "seq": "target-first",
+     "postFixed": 1
     },
     {
      "kind": "day",
@@ -18231,8 +18258,18 @@
      "cAt": "23:34",
      "eTs": "2026-12-30T14:34:21.619Z",
      "cm": 4,
-     "r1": null,
-     "hit": null
+     "r1": -0.3,
+     "hit": false,
+     "mfe": 3.6,
+     "mae": -0.9,
+     "tv": 1472,
+     "tvx": 1.9,
+     "touch": "none",
+     "simR": -0.3,
+     "simExit": "close",
+     "simD": "2026-12-30",
+     "idx": -0.84,
+     "postFixed": 1
     }
    ],
    "day2": {
