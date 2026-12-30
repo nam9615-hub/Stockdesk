@@ -8822,7 +8822,10 @@
      "b": 1172.469970703125,
      "gap": 2.3,
      "idx": -0.7,
-     "simOpen": 1.2
+     "simOpen": 1.2,
+     "simR": -1.5,
+     "simExit": "time",
+     "simD": "2026-12-23"
     },
     {
      "kind": "swing",
@@ -15238,42 +15241,48 @@
      "rank": 13,
      "verdict": "제외",
      "why": "ADR 전반의 흐름에 의존",
-     "r1": -0.1
+     "r1": -0.1,
+     "r5": -0.2
     },
     {
      "ticker": "RBLX",
      "rank": 14,
      "verdict": "제외",
      "why": "FTC 소송 등 악재성 뉴스 노출",
-     "r1": -1.5
+     "r1": -1.5,
+     "r5": 2.5
     },
     {
      "ticker": "ANT",
      "rank": 15,
      "verdict": "제외",
      "why": "역외 하락세 및 모멘텀 부재",
-     "r1": -3.9
+     "r1": -3.9,
+     "r5": 4.8
     },
     {
      "ticker": "NVDA",
      "rank": 16,
      "verdict": "제외",
      "why": "보합권 움직임으로 단기 탄력 부족",
-     "r1": 0
+     "r1": 0,
+     "r5": 3.9
     },
     {
      "ticker": "SNDK",
      "rank": 17,
      "verdict": "제외",
      "why": "하락 프리마켓 및 소셜 버즈 부정적",
-     "r1": -0.1
+     "r1": -0.1,
+     "r5": 1.5
     },
     {
      "ticker": "SPCX",
      "rank": 18,
      "verdict": "제외",
      "why": "일론 머스크 주식 증여 이슈로 하락 압박",
-     "r1": -0.5
+     "r1": -0.5,
+     "r5": 2.3
     }
    ],
    "bl": {
@@ -16546,7 +16555,7 @@
      "b": 22.6200008392334,
      "gap": -8.2,
      "idx": 0.36,
-     "simOpen": 2
+     "simOpen": -0.8
     },
     {
      "kind": "swing",
@@ -16595,7 +16604,7 @@
      "b": 8.983699798583984,
      "gap": -2.5,
      "idx": 0.36,
-     "simOpen": 4.2
+     "simOpen": 6.6
     },
     {
      "kind": "swing",
@@ -16998,7 +17007,8 @@
      "tvx": 0.8,
      "b": 6.724999904632568,
      "gap": 10.3,
-     "idx": -0.49
+     "idx": -0.49,
+     "simOpen": 7.7
     },
     {
      "kind": "swing",
@@ -17046,7 +17056,8 @@
      "tvx": 0.1,
      "b": 10.350000381469727,
      "gap": -3.7,
-     "idx": -0.49
+     "idx": -0.49,
+     "simOpen": 5.1
     },
     {
      "kind": "swing",
@@ -17245,77 +17256,77 @@
      "rank": 1,
      "verdict": "선택",
      "why": "확실한 AI 메모리 재료와 상승 추세",
-     "r1": null
+     "r1": -0.5
     },
     {
      "ticker": "YOU",
      "rank": 2,
      "verdict": "선택",
      "why": "현금 흐름 기반 저평가 매력",
-     "r1": null
+     "r1": -4.1
     },
     {
      "ticker": "CDLR",
      "rank": 3,
      "verdict": "선택",
      "why": "대규모 수주로 인한 하방 경직성 확보",
-     "r1": null
+     "r1": -0.2
     },
     {
      "ticker": "USAR",
      "rank": 4,
      "verdict": "관찰",
      "why": "희토류 테마 단기 변동성 존재",
-     "r1": null
+     "r1": 2.4
     },
     {
      "ticker": "BOOT",
      "rank": 5,
      "verdict": "관찰",
      "why": "성장성 대비 시장 관심 유지",
-     "r1": null
+     "r1": -2.3
     },
     {
      "ticker": "AB",
      "rank": 6,
      "verdict": "관찰",
      "why": "배당주로서의 방어력 확인 필요",
-     "r1": null
+     "r1": -1.8
     },
     {
      "ticker": "ONTO",
      "rank": 7,
      "verdict": "관찰",
      "why": "기술적 반등 가능성",
-     "r1": null
+     "r1": -2.9
     },
     {
      "ticker": "STLA",
      "rank": 8,
      "verdict": "관찰",
      "why": "낙폭과대 구간 매매",
-     "r1": null
+     "r1": 0
     },
     {
      "ticker": "ASML",
      "rank": 9,
      "verdict": "제외",
      "why": "반도체 섹터 회피 권고",
-     "r1": null
+     "r1": -1
     },
     {
      "ticker": "LRCX",
      "rank": 10,
      "verdict": "제외",
      "why": "반도체 섹터 회피 권고",
-     "r1": null
+     "r1": -0.6
     },
     {
      "ticker": "DLTR",
      "rank": 11,
      "verdict": "제외",
      "why": "유통 섹터 회피 권고",
-     "r1": null
+     "r1": -1.6
     },
     {
      "ticker": "PLBL",
@@ -17350,21 +17361,21 @@
      "rank": 16,
      "verdict": "제외",
      "why": "반도체 섹터 회피",
-     "r1": null
+     "r1": -1.2
     },
     {
      "ticker": "ANT",
      "rank": 17,
      "verdict": "제외",
      "why": "소프트웨어 섹터 회피",
-     "r1": null
+     "r1": -3.1
     },
     {
      "ticker": "SNDK",
      "rank": 18,
      "verdict": "제외",
      "why": "반도체 관련 하락세 동조",
-     "r1": null
+     "r1": 0.4
     }
    ],
    "bl": {
