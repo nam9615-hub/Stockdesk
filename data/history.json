@@ -17333,28 +17333,28 @@
      "rank": 12,
      "verdict": "제외",
      "why": "기업 특이 재료 부재 및 변동성 심화",
-     "r1": null
+     "r1": -15.1
     },
     {
      "ticker": "CIFR",
      "rank": 13,
      "verdict": "제외",
      "why": "부채 리스크 부각",
-     "r1": null
+     "r1": -5.9
     },
     {
      "ticker": "BSP",
      "rank": 14,
      "verdict": "제외",
      "why": "고평가 의견 우세",
-     "r1": null
+     "r1": -0.8
     },
     {
      "ticker": "NWL",
      "rank": 15,
      "verdict": "제외",
      "why": "섹터 매력도 부족",
-     "r1": null
+     "r1": 1.6
     },
     {
      "ticker": "NVDA",
@@ -17674,7 +17674,374 @@
     "brief": "개장 직후 데이터가 사전 논리를 뒷받침하지 못하거나 변동성 및 확률 우위 기준을 충족하는 종목이 없어 전량 제외합니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": -1,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": -1.7,
+    "blr": {
+     "rand": -2.7,
+     "mom": -3.4
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "market": "US",
+   "regime": "혼조",
+   "rules": [
+    "단타 목표5~6% 적중14%(14)·목표~4% 적중13%(8)",
+    "단타 실패 분해: 시장충격5·목표과다2·선정12 → 선정 강화",
+    "강도80+ 실측 25%(8) — 확신도 과장, 보수화",
+    "근거'추세지속' 성공38%(29) → 단독추천 지양",
+    "근거'뉴스재료' 성공40%(40) → 단독추천 지양",
+    "근거'거래량급증' 성공40%(10) → 단독추천 지양"
+   ],
+   "cands": [
+    {
+     "ticker": "INSW",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "실적 우위",
+     "r1": null
+    },
+    {
+     "ticker": "NMM",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "내부자 매수",
+     "r1": null
+    },
+    {
+     "ticker": "BCO",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "실적 견고",
+     "r1": null
+    },
+    {
+     "ticker": "S",
+     "rank": 4,
+     "verdict": "관찰",
+     "why": "보안 섹터 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "OKTA",
+     "rank": 5,
+     "verdict": "관찰",
+     "why": "보안 섹터 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "NLST",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "잠재력",
+     "r1": null
+    },
+    {
+     "ticker": "PBF",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "에너지 마진",
+     "r1": null
+    },
+    {
+     "ticker": "BEP",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "정책 수급",
+     "r1": null
+    },
+    {
+     "ticker": "IONQ",
+     "rank": 9,
+     "verdict": "제외",
+     "why": "섹터 내 불확실성",
+     "r1": null
+    },
+    {
+     "ticker": "MRNA",
+     "rank": 10,
+     "verdict": "제외",
+     "why": "상승폭 과다",
+     "r1": null
+    },
+    {
+     "ticker": "USAR",
+     "rank": 11,
+     "verdict": "제외",
+     "why": "낮은 유동성",
+     "r1": null
+    },
+    {
+     "ticker": "BRBR",
+     "rank": 12,
+     "verdict": "제외",
+     "why": "재료 희소",
+     "r1": null
+    },
+    {
+     "ticker": "DHT",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "가격 부담",
+     "r1": null
+    },
+    {
+     "ticker": "ECO",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "재료 부재",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "섹터 회피",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "섹터 회피",
+     "r1": null
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "모멘텀 부족",
+     "r1": null
+    },
+    {
+     "ticker": "IREN",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "재료 없음",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "INSW",
+     "OKTA",
+     "NLST"
+    ],
+    "mom": [
+     "IONQ",
+     "BEP",
+     "MRNA"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "사이버보안",
+     "ticker": "S",
+     "score": 55,
+     "target_pct": 4,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "구글 제미나이 이슈로 인한 사이버 보안 섹터 전반의 수혜가 예상됩니다. 단기 급등 시 차익 실현이 필수적입니다.",
+     "risk": "섹터 변동성"
+    },
+    {
+     "name": "옥타",
+     "ticker": "OKTA",
+     "score": 52,
+     "target_pct": 3,
+     "sector": "기술",
+     "basis": [
+      "뉴스재료"
+     ],
+     "reason": "섹터 전체의 모멘텀과 함께 동반 상승 흐름이 강합니다. 기술적 저항선 돌파 여부를 당일 확인해야 합니다.",
+     "risk": "단기 과열"
+    },
+    {
+     "name": "넷리스트",
+     "ticker": "NLST",
+     "score": 48,
+     "target_pct": 5,
+     "sector": "반도체",
+     "basis": [
+      "추세지속"
+     ],
+     "reason": "경쟁사 대비 높은 상승 잠재력이 부각되고 있으나 반도체 섹터의 변동성을 고려해야 합니다.",
+     "risk": "섹터 전반의 부진"
+    },
+    {
+     "name": "PBF 에너지",
+     "ticker": "PBF",
+     "score": 45,
+     "target_pct": 3,
+     "sector": "에너지",
+     "basis": [
+      "실적"
+     ],
+     "reason": "정제 마진 흐름에 따른 변동성을 노린 단기 접근입니다. 뉴스 재료가 약해 당일 거래량을 살피며 대응합니다.",
+     "risk": "정제 마진 축소"
+    },
+    {
+     "name": "브룩필드",
+     "ticker": "BEP",
+     "score": 42,
+     "target_pct": 2,
+     "sector": "에너지",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "정부 정책 및 발행 관련 뉴스로 인한 등락입니다. 방어적 관점의 짧은 목표가 설정이 적절합니다.",
+     "risk": "수급 불균형"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.1-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "횡보",
+    "conf": 65,
+    "why": "지수 선물은 상승하나 VIX가 소폭 상승하며 혼조세가 지속될 것으로 예상됩니다.",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "국제해운",
+     "ticker": "INSW",
+     "score": 65,
+     "sector": "운송",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 3.95,
+      "stopPct": 5.93,
+      "targetPct": 11.85,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 7.09,
+      "qty": 3,
+      "notional": 354,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 118.14,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "나비오스 마리타임",
+     "ticker": "NMM",
+     "score": 62,
+     "sector": "운송",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 2.64,
+      "stopPct": 4,
+      "targetPct": 8,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 9.99,
+      "qty": 5,
+      "notional": 500,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "지속 재료와 중기 추세가 함께 확인됨"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 99.93,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "브링스",
+     "ticker": "BCO",
+     "score": 60,
+     "sector": "서비스",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 3.16,
+      "stopPct": 4.74,
+      "targetPct": 9.48,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 8.02,
+      "qty": 3,
+      "notional": 401,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "지속 재료와 중기 추세가 함께 확인됨"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 133.67,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
