@@ -1,75 +1,34 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "at": "21:29",
  "data": {
-  "brief": "S&P500 하락 및 VIX 상승의 혼조세 속에서 구글·앤트로픽 보안 사고 관련 사이버보안 섹터가 강세를 보이나 과거 통계상 주의가 필요하다. 과도한 확신을 낮추고 실적 및 펀더멘털이 뒷받침되는 종목 위주로 선별 접근한다.",
+  "brief": "미국 증시는 관세 불확실성과 변동성 확대로 혼조세가 예상됩니다. 정책 테마인 구리주가 단기 급등했으나, 추세 지속성을 고려해 실적이 뒷받침되는 저평가 종목 위주로 스윙 전략을 구성했습니다.",
   "picks": [
    {
-    "name": "Rubrik, Inc.",
-    "ticker": "RBRK",
-    "score": 62,
-    "sector": "사이버보안",
+    "name": "Hudbay Minerals Inc.",
+    "ticker": "HBM",
+    "score": 65,
+    "sector": "광업",
     "basis": [
-     "신고가",
-     "뉴스재료"
+     "실적",
+     "추세지속"
     ],
-    "reason": "구글 및 앤트로픽 보안 사고 이후 사이버보안 섹터 전반의 랠리와 함께 투자자 유입이 집중되고 있다. 신고가 경신 흐름 속에서 단기 모멘텀이 유지될 가능성이 높다.",
-    "catalyst": "사이버보안 섹터 랠리 및 인프라 보안 수요 증가",
-    "risk": "과거 동 섹터 승률 저조 및 변동성 확대 주의",
+    "reason": "지속적인 상승 추세 속에서도 저평가 매력이 부각되고 있습니다. 구리 관세 이슈가 단기 모멘텀으로 작용하며 추가 상승 여력이 충분합니다.",
+    "catalyst": "구리 관세 및 저평가 매력",
+    "risk": "구리 가격 급락 시 변동성 확대",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 4.83,
-     "stopPct": 7.25,
-     "targetPct": 14.49,
-     "rr": 2,
-     "maxHoldDays": 5,
-     "riskPct": 0.5,
-     "maxWeightPct": 10,
-     "weightPct": 6.58,
-     "qty": 2,
-     "notional": 329,
-     "decision": {
-      "version": "S2.0",
-      "action": "conditional",
-      "strategy": "swing",
-      "reasons": [
-       "추세 중심의 짧은 스윙"
-      ],
-      "plannedHoldDays": 5,
-      "reviewAfterDays": 3,
-      "maxHoldDays": 5,
-      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
-      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
-      "allowAutoOrder": false
-     }
-    }
-   },
-   {
-    "name": "Elastic N.V.",
-    "ticker": "ESTC",
-    "score": 60,
-    "sector": "소프트웨어",
-    "basis": [
-     "낙폭과대",
-     "실적"
-    ],
-    "reason": "미래 현금흐름 잠재력 대비 저평가 분석과 함께 밸류에이션 매력이 부각되고 있다. 기술주 전반의 조정 국면에서 실적 기반의 반등 여력이 존재한다.",
-    "catalyst": "현금흐름 기반 저평가 분석 및 실적 기대감",
-    "risk": "기술주 센티먼트 악화 시 동반 하락 위험",
-    "plan": {
-     "engine": "R2.0",
-     "strategy": "swing",
-     "atrPct": 4.11,
-     "stopPct": 6.17,
-     "targetPct": 12.33,
+     "atrPct": 3.68,
+     "stopPct": 5.52,
+     "targetPct": 11.04,
      "rr": 2,
      "maxHoldDays": 10,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 6.63,
-     "qty": 4,
-     "notional": 331,
+     "weightPct": 8.99,
+     "qty": 22,
+     "notional": 450,
      "decision": {
       "version": "S2.0",
       "action": "conditional",
@@ -87,36 +46,75 @@
     }
    },
    {
-    "name": "IonQ, Inc.",
-    "ticker": "IONQ",
-    "score": 58,
-    "sector": "양자컴퓨팅",
+    "name": "HUTCHMED (China) Limited",
+    "ticker": "HCM",
+    "score": 60,
+    "sector": "바이오",
     "basis": [
-     "뉴스재료",
-     "거래량급증"
+     "실적"
     ],
-    "reason": "양자 지수 편입 이슈와 함께 거래량이 유입되며 주가가 급등세를 기록하고 있다. 기술 성장주 내에서 독자적인 모멘텀을 형성 중이다.",
-    "catalyst": "양자 인덱스 편입 및 거래량 급증",
-    "risk": "높은 변동성과 실적 가시성 부족",
+    "reason": "경영진 교체를 통한 기업 가치 재평가 기대감이 유효합니다. 바이오 섹터 내에서 상대적으로 낙폭이 과대했거나 저평가된 Narrative를 보유하고 있습니다.",
+    "catalyst": "경영진 교체 및 저평가 탈피",
+    "risk": "중국 ADR 시장의 거시경제 불확실성",
     "plan": {
      "engine": "R2.0",
      "strategy": "swing",
-     "atrPct": 8.12,
+     "atrPct": 2.13,
+     "stopPct": 4,
+     "targetPct": 8,
+     "rr": 2,
+     "maxHoldDays": 15,
+     "riskPct": 0.5,
+     "maxWeightPct": 10,
+     "weightPct": 9.83,
+     "qty": 34,
+     "notional": 491,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "swing",
+      "reasons": [
+       "지속 재료와 중기 추세가 함께 확인됨"
+      ],
+      "plannedHoldDays": 15,
+      "reviewAfterDays": 3,
+      "maxHoldDays": 15,
+      "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "SELLAS Life Sciences Group, Inc",
+    "ticker": "SLS",
+    "score": 55,
+    "sector": "바이오",
+    "basis": [
+     "낙폭과대"
+    ],
+    "reason": "1개월 내 최저가 수준에서 FDA 임상 계획이 가시화되고 있습니다. 과매도 구간에서의 기술적 반등 및 데이터 발표 기대감이 스윙의 핵심입니다.",
+    "catalyst": "FDA 임상 계획 및 저평가",
+    "risk": "임상 데이터 발표 지연에 따른 투심 악화",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "swing",
+     "atrPct": 10.15,
      "stopPct": 9,
      "targetPct": 18,
      "rr": 2,
      "maxHoldDays": 5,
      "riskPct": 0.5,
      "maxWeightPct": 10,
-     "weightPct": 5.43,
-     "qty": 8,
-     "notional": 271,
+     "weightPct": 5.53,
+     "qty": 27,
+     "notional": 276,
      "decision": {
       "version": "S2.0",
-      "action": "conditional",
-      "strategy": "swing",
+      "action": "watch",
+      "strategy": "watch",
       "reasons": [
-       "추세 중심의 짧은 스윙"
+       "지속 재료·추세 확인 전 관찰"
       ],
       "plannedHoldDays": 5,
       "reviewAfterDays": 3,
@@ -130,188 +128,180 @@
   ],
   "day_cands": [
    {
-    "name": "AvePoint, Inc.",
-    "ticker": "AVPT",
-    "score": 55,
-    "target_pct": 4,
-    "sector": "소프트웨어",
+    "name": "Trekor Metals Limited",
+    "ticker": "TGB",
+    "score": 70,
+    "target_pct": 6,
+    "sector": "광업",
     "basis": [
-     "신고가",
-     "추세지속"
+     "정책테마"
     ],
-    "reason": "역사적 신고가 경신을 앞두고 강한 상승 모멘텀을 이어가고 있다. 단기 추세 지속성을 활용한 트레이딩이 유효하다.",
-    "risk": "단기 과열 진입에 따른 차익실현 매물 주의"
+    "reason": "트럼프 구리 관세 수혜주로 강력한 거래량이 동반되었습니다. 당일 변동성이 극대화될 구간으로 단기 트레이딩에 적합합니다.",
+    "risk": "급등 후 차익실현 매물 출회"
    },
    {
-    "name": "BlackBerry Limited",
-    "ticker": "BB",
-    "score": 54,
-    "target_pct": 3,
-    "sector": "소프트웨어",
+    "name": "Freeport-McMoRan, Inc.",
+    "ticker": "FCX",
+    "score": 65,
+    "target_pct": 4,
+    "sector": "광업",
     "basis": [
-     "뉴스재료",
+     "정책테마"
+    ],
+    "reason": "섹터 대장주로서 관세 이슈에 가장 민감하게 반응하고 있습니다. 시장 하락 국면에서도 강한 상대적 강도를 유지할 가능성이 높습니다.",
+    "risk": "시장 전체 하락 영향권"
+   },
+   {
+    "name": "GigaCloud Technology Inc",
+    "ticker": "GCT",
+    "score": 50,
+    "target_pct": 5,
+    "sector": "유통",
+    "basis": [
      "거래량급증"
     ],
-    "reason": "연이은 상승세와 구글 지미니 코드 도실 관련 사이버 섹터 온기로 개인 매수세가 유입되고 있다. CEO 등의 지분 매각 보도에도 불구하고 리테일 매수세가 강하다.",
-    "risk": "내부자 매도 물량 및 변동성 주의"
+    "reason": "최근 시장에서 다시 주목받고 있는 종목으로, 변동성 확대를 이용한 단기 수익 기회를 노립니다.",
+    "risk": "기술적 저항선 돌파 여부 불투명"
    },
    {
-    "name": "Netskope, 인크.",
-    "ticker": "NTSK",
-    "score": 52,
-    "target_pct": 3,
-    "sector": "사이버보안",
+    "name": "Ionic Digital Inc.",
+    "ticker": "IOND",
+    "score": 45,
+    "target_pct": 5,
+    "sector": "기술",
     "basis": [
-     "뉴스재료",
-     "신고가"
+     "낙폭과대"
     ],
-    "reason": "월가의 대규모 매수 베팅과 함께 보안주 강세 흐름에 동참하고 있다. 인내심을 보상받는 런닝 구간이 전개 중이다.",
-    "risk": "섹터 전반의 피로감 누적 가능성"
+    "reason": "AI 테마와 엔비디아 연계성으로 인한 낙폭 과대 후 기술적 반등이 기대됩니다.",
+    "risk": "반도체/AI 섹터 전반의 약세 기류"
    },
    {
-    "name": "Radware Ltd.",
-    "ticker": "RDWR",
-    "score": 50,
-    "target_pct": 3,
-    "sector": "사이버보안",
+    "name": "Ero Copper Corp.",
+    "ticker": "ERO",
+    "score": 40,
+    "target_pct": 4,
+    "sector": "광업",
     "basis": [
-     "실적",
-     "뉴스재료"
+     "정책테마"
     ],
-    "reason": "미래 현금흐름 대비 합리적인 밸류에이션과 AI 지출 증가에 따른 수혜 기대감이 유입되고 있다. 펀더멘털 기반의 안정적 접근이 가능하다.",
-    "risk": "거래대금 감소 시 주가 정체 가능성"
-   },
-   {
-    "name": "Fastly, Inc.",
-    "ticker": "FSLY",
-    "score": 48,
-    "target_pct": 2,
-    "sector": "소프트웨어",
-    "basis": [
-     "낙폭과대",
-     "뉴스재료"
-    ],
-    "reason": "클라우드 및 테크 섹터 내 상대적 저가 매력과 2027년 뷰 비교가 부각되고 있다. 기술적 반등 시도를 노릴 수 있다.",
-    "risk": "상승 모멘텀이 상대적으로 약할 수 있음"
+    "reason": "구리 가격 상승에 따른 동반 강세 흐름을 활용한 단기 대응이 유효합니다.",
+    "risk": "채굴 재개 승인 관련 불확실성"
    }
   ],
   "cands": [
    {
-    "ticker": "RGC",
+    "ticker": "TGB",
     "rank": 1,
-    "verdict": "제외",
-    "why": "북밸류 대비 고평가 논란 및 과도한 변동성"
+    "verdict": "선택",
+    "why": "관세 이슈 최고 수혜"
    },
    {
-    "ticker": "AVPT",
+    "ticker": "FCX",
     "rank": 2,
     "verdict": "선택",
-    "why": "신고가 경신 및 강한 상승 추세 지속"
+    "why": "섹터 대장주 모멘텀"
    },
    {
-    "ticker": "BB",
+    "ticker": "HBM",
     "rank": 3,
     "verdict": "선택",
-    "why": "리테일 매수세 집중과 사이버 섹터 온기"
+    "why": "저평가 추세 지속"
    },
    {
-    "ticker": "RBRK",
+    "ticker": "GCT",
     "rank": 4,
     "verdict": "선택",
-    "why": "보안 사고 반사이익과 강력한 기관 유입"
+    "why": "신규 거래 유입"
    },
    {
-    "ticker": "NTSK",
+    "ticker": "IOND",
     "rank": 5,
-    "verdict": "관찰",
-    "why": "월가 베팅 속 추가 모멘텀 확인 필요"
+    "verdict": "선택",
+    "why": "AI 기술적 반등"
    },
    {
-    "ticker": "S",
+    "ticker": "ERO",
     "rank": 6,
     "verdict": "관찰",
-    "why": "사이버보안 섹터 연동 흐름 모니터링"
+    "why": "구리 섹터 동반 흐름"
    },
    {
-    "ticker": "FSLY",
+    "ticker": "HCM",
     "rank": 7,
     "verdict": "관찰",
-    "why": "저가 매수세 유입 여부 확인 필요"
+    "why": "개별 모멘텀 유효"
    },
    {
-    "ticker": "IONQ",
+    "ticker": "SLS",
     "rank": 8,
-    "verdict": "선택",
-    "why": "양자 지수 편입 모멘텀과 거래량 집중"
+    "verdict": "관찰",
+    "why": "낙폭과대 반등 가능성"
    },
    {
-    "ticker": "SNAP",
+    "ticker": "PSLV",
     "rank": 9,
-    "verdict": "제외",
-    "why": "소송 합의금 이슈 및 약세 흐름"
+    "verdict": "관찰",
+    "why": "귀금속 안전자산 수요"
    },
    {
-    "ticker": "RDWR",
+    "ticker": "SCCO",
     "rank": 10,
     "verdict": "관찰",
-    "why": "현금흐름 우수하나 모멘텀 강도 체크 필요"
+    "why": "구리주 동반 상승"
    },
    {
-    "ticker": "CVLT",
+    "ticker": "TECK",
     "rank": 11,
     "verdict": "관찰",
-    "why": "인프라 보안 리스크 관련 수혜 모니터링"
+    "why": "관세 방어력 존재"
    },
    {
-    "ticker": "NET",
+    "ticker": "KC",
     "rank": 12,
     "verdict": "관찰",
-    "why": "보안주 랠리 동조화 여부 확인"
+    "why": "ADR 약세 감안"
    },
    {
-    "ticker": "ESTC",
+    "ticker": "AGLT",
     "rank": 13,
-    "verdict": "선택",
-    "why": "저평가 매력 및 현금흐름 잠재력 부각"
+    "verdict": "제외",
+    "why": "기업 경영 악재"
    },
    {
-    "ticker": "OKTA",
+    "ticker": "JSM",
     "rank": 14,
-    "verdict": "관찰",
-    "why": "보안 섹터 반등 탄력 주시"
+    "verdict": "제외",
+    "why": "뉴스 부재"
    },
    {
     "ticker": "NVDA",
     "rank": 15,
     "verdict": "제외",
-    "why": "최근 지수 하락 압력 및 반도체 섹터 회피"
+    "why": "반도체 섹터 약세 회피"
+   },
+   {
+    "ticker": "SNDK",
+    "rank": 16,
+    "verdict": "제외",
+    "why": "반도체 섹터 약세 회피"
+   },
+   {
+    "ticker": "INTC",
+    "rank": 17,
+    "verdict": "제외",
+    "why": "반도체 섹터 약세 회피"
    },
    {
     "ticker": "ANT",
-    "rank": 16,
-    "verdict": "제외",
-    "why": "뚜렷한 개별 재료 부재"
-   },
-   {
-    "ticker": "SPCX",
-    "rank": 17,
-    "verdict": "제외",
-    "why": "우주 항공 섹터 약세 및 하방 압력"
-   },
-   {
-    "ticker": "GRAB",
     "rank": 18,
     "verdict": "제외",
-    "why": "12개월 신저가 기록 및 거래량 실린 하락"
+    "why": "기술적 추세 하향"
    }
   ],
   "mkt": {
-   "dir": "하락",
-   "conf": 65,
-   "why": "전일 S&P500 하락 및 VIX 급등에 따른 위험 회피 심리 우세"
-  },
-  "day_picks": [],
-  "day_at": "23:34",
-  "day_brief": "혼조장 속에서 개장 후 양방향 흐름이 엇갈렸으나, 시가갭과 개장 후 움직임이 원칙에 위배되거나 확률 우위가 부족하여 보류합니다."
+   "dir": "횡보",
+   "conf": 40,
+   "why": "시장 하락세 속 구리 관련주 강세가 지수 하방을 방어하는 혼조 국면 예상"
+  }
  }
 }
