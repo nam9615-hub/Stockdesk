@@ -18412,21 +18412,21 @@
      "rank": 12,
      "verdict": "관찰",
      "why": "보안주 랠리 동조화 여부 확인",
-     "r1": null
+     "r1": -2.1
     },
     {
      "ticker": "ESTC",
      "rank": 13,
      "verdict": "선택",
      "why": "저평가 매력 및 현금흐름 잠재력 부각",
-     "r1": null
+     "r1": -2.8
     },
     {
      "ticker": "OKTA",
      "rank": 14,
      "verdict": "관찰",
      "why": "보안 섹터 반등 탄력 주시",
-     "r1": null
+     "r1": -1.8
     },
     {
      "ticker": "NVDA",
@@ -18440,7 +18440,7 @@
      "rank": 16,
      "verdict": "제외",
      "why": "뚜렷한 개별 재료 부재",
-     "r1": null
+     "r1": -5.4
     },
     {
      "ticker": "SPCX",
@@ -18764,7 +18764,374 @@
     "brief": "혼조장 속에서 개장 후 양방향 흐름이 엇갈렸으나, 시가갭과 개장 후 움직임이 원칙에 위배되거나 확률 우위가 부족하여 보류합니다.",
     "n": 0
    },
-   "dayHold": 1
+   "dayHold": 1,
+   "cstat": {
+    "n": 18,
+    "med": -1.1,
+    "ex": null,
+    "exD": null,
+    "rg": null,
+    "rej": -0.6,
+    "blr": {
+     "rand": -0.2,
+     "mom": 0.2
+    }
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "market": "US",
+   "regime": "혼조",
+   "rules": [
+    "단타 목표5~6% 적중14%(14)·목표~4% 적중20%(10)",
+    "단타 실패 분해: 시장충격6·목표과다2·선정12 → 선정 강화",
+    "강도80+ 실측 25%(8) — 확신도 과장, 보수화",
+    "근거'추세지속' 성공34%(29) → 단독추천 지양",
+    "국면별 단타: 하락장6%(16)·혼조장38%(8)"
+   ],
+   "cands": [
+    {
+     "ticker": "TGB",
+     "rank": 1,
+     "verdict": "선택",
+     "why": "관세 이슈 최고 수혜",
+     "r1": null
+    },
+    {
+     "ticker": "FCX",
+     "rank": 2,
+     "verdict": "선택",
+     "why": "섹터 대장주 모멘텀",
+     "r1": null
+    },
+    {
+     "ticker": "HBM",
+     "rank": 3,
+     "verdict": "선택",
+     "why": "저평가 추세 지속",
+     "r1": null
+    },
+    {
+     "ticker": "GCT",
+     "rank": 4,
+     "verdict": "선택",
+     "why": "신규 거래 유입",
+     "r1": null
+    },
+    {
+     "ticker": "IOND",
+     "rank": 5,
+     "verdict": "선택",
+     "why": "AI 기술적 반등",
+     "r1": null
+    },
+    {
+     "ticker": "ERO",
+     "rank": 6,
+     "verdict": "관찰",
+     "why": "구리 섹터 동반 흐름",
+     "r1": null
+    },
+    {
+     "ticker": "HCM",
+     "rank": 7,
+     "verdict": "관찰",
+     "why": "개별 모멘텀 유효",
+     "r1": null
+    },
+    {
+     "ticker": "SLS",
+     "rank": 8,
+     "verdict": "관찰",
+     "why": "낙폭과대 반등 가능성",
+     "r1": null
+    },
+    {
+     "ticker": "PSLV",
+     "rank": 9,
+     "verdict": "관찰",
+     "why": "귀금속 안전자산 수요",
+     "r1": null
+    },
+    {
+     "ticker": "SCCO",
+     "rank": 10,
+     "verdict": "관찰",
+     "why": "구리주 동반 상승",
+     "r1": null
+    },
+    {
+     "ticker": "TECK",
+     "rank": 11,
+     "verdict": "관찰",
+     "why": "관세 방어력 존재",
+     "r1": null
+    },
+    {
+     "ticker": "KC",
+     "rank": 12,
+     "verdict": "관찰",
+     "why": "ADR 약세 감안",
+     "r1": null
+    },
+    {
+     "ticker": "AGLT",
+     "rank": 13,
+     "verdict": "제외",
+     "why": "기업 경영 악재",
+     "r1": null
+    },
+    {
+     "ticker": "JSM",
+     "rank": 14,
+     "verdict": "제외",
+     "why": "뉴스 부재",
+     "r1": null
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 15,
+     "verdict": "제외",
+     "why": "반도체 섹터 약세 회피",
+     "r1": null
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 16,
+     "verdict": "제외",
+     "why": "반도체 섹터 약세 회피",
+     "r1": null
+    },
+    {
+     "ticker": "INTC",
+     "rank": 17,
+     "verdict": "제외",
+     "why": "반도체 섹터 약세 회피",
+     "r1": null
+    },
+    {
+     "ticker": "ANT",
+     "rank": 18,
+     "verdict": "제외",
+     "why": "기술적 추세 하향",
+     "r1": null
+    }
+   ],
+   "bl": {
+    "rand": [
+     "SLS",
+     "SCCO",
+     "TGB"
+    ],
+    "mom": [
+     "TGB",
+     "HBM",
+     "FCX"
+    ]
+   },
+   "dayCands": [
+    {
+     "name": "Trekor Metals Limited",
+     "ticker": "TGB",
+     "score": 70,
+     "target_pct": 6,
+     "sector": "광업",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "트럼프 구리 관세 수혜주로 강력한 거래량이 동반되었습니다. 당일 변동성이 극대화될 구간으로 단기 트레이딩에 적합합니다.",
+     "risk": "급등 후 차익실현 매물 출회"
+    },
+    {
+     "name": "Freeport-McMoRan, Inc.",
+     "ticker": "FCX",
+     "score": 65,
+     "target_pct": 4,
+     "sector": "광업",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "섹터 대장주로서 관세 이슈에 가장 민감하게 반응하고 있습니다. 시장 하락 국면에서도 강한 상대적 강도를 유지할 가능성이 높습니다.",
+     "risk": "시장 전체 하락 영향권"
+    },
+    {
+     "name": "GigaCloud Technology Inc",
+     "ticker": "GCT",
+     "score": 50,
+     "target_pct": 5,
+     "sector": "유통",
+     "basis": [
+      "거래량급증"
+     ],
+     "reason": "최근 시장에서 다시 주목받고 있는 종목으로, 변동성 확대를 이용한 단기 수익 기회를 노립니다.",
+     "risk": "기술적 저항선 돌파 여부 불투명"
+    },
+    {
+     "name": "Ionic Digital Inc.",
+     "ticker": "IOND",
+     "score": 45,
+     "target_pct": 5,
+     "sector": "기술",
+     "basis": [
+      "낙폭과대"
+     ],
+     "reason": "AI 테마와 엔비디아 연계성으로 인한 낙폭 과대 후 기술적 반등이 기대됩니다.",
+     "risk": "반도체/AI 섹터 전반의 약세 기류"
+    },
+    {
+     "name": "Ero Copper Corp.",
+     "ticker": "ERO",
+     "score": 40,
+     "target_pct": 4,
+     "sector": "광업",
+     "basis": [
+      "정책테마"
+     ],
+     "reason": "구리 가격 상승에 따른 동반 강세 흐름을 활용한 단기 대응이 유효합니다.",
+     "risk": "채굴 재개 승인 관련 불확실성"
+    }
+   ],
+   "hold": 0,
+   "v": {
+    "m": "gemini-3.1-flash-lite",
+    "pv": "J1.0-S2.0",
+    "policy": "S2.0"
+   },
+   "mktF": {
+    "dir": "횡보",
+    "conf": 40,
+    "why": "시장 하락세 속 구리 관련주 강세가 지수 하방을 방어하는 혼조 국면 예상",
+    "ok": null
+   },
+   "picks": [
+    {
+     "kind": "swing",
+     "name": "Hudbay Minerals Inc.",
+     "ticker": "HBM",
+     "score": 65,
+     "sector": "광업",
+     "basis": [
+      "실적",
+      "추세지속"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 3.68,
+      "stopPct": 5.52,
+      "targetPct": 11.04,
+      "rr": 2,
+      "maxHoldDays": 10,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 8.99,
+      "qty": 22,
+      "notional": 450,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "재료 지속성 확인, 짧은 주기로 추세 재평가"
+       ],
+       "plannedHoldDays": 10,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 10,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 20.44,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "HUTCHMED (China) Limited",
+     "ticker": "HCM",
+     "score": 60,
+     "sector": "바이오",
+     "basis": [
+      "실적"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 2.13,
+      "stopPct": 4,
+      "targetPct": 8,
+      "rr": 2,
+      "maxHoldDays": 15,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 9.83,
+      "qty": 34,
+      "notional": 491,
+      "decision": {
+       "version": "S2.0",
+       "action": "conditional",
+       "strategy": "swing",
+       "reasons": [
+        "지속 재료와 중기 추세가 함께 확인됨"
+       ],
+       "plannedHoldDays": 15,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 15,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 14.45,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    },
+    {
+     "kind": "swing",
+     "name": "SELLAS Life Sciences Group, Inc",
+     "ticker": "SLS",
+     "score": 55,
+     "sector": "바이오",
+     "basis": [
+      "낙폭과대"
+     ],
+     "plan": {
+      "engine": "R2.0",
+      "strategy": "swing",
+      "atrPct": 10.15,
+      "stopPct": 9,
+      "targetPct": 18,
+      "rr": 2,
+      "maxHoldDays": 5,
+      "riskPct": 0.5,
+      "maxWeightPct": 10,
+      "weightPct": 5.53,
+      "qty": 27,
+      "notional": 276,
+      "decision": {
+       "version": "S2.0",
+       "action": "watch",
+       "strategy": "watch",
+       "reasons": [
+        "지속 재료·추세 확인 전 관찰"
+       ],
+       "plannedHoldDays": 5,
+       "reviewAfterDays": 3,
+       "maxHoldDays": 5,
+       "entryRule": "개장 후 지지·추세 확인 · 추천시점 가격에서 급등하면 추격 금지",
+       "exitRule": "손절·목표 중 먼저 도달한 조건 또는 보유 기한 · 추세 훼손 시 재검토",
+       "allowAutoOrder": false
+      }
+     },
+     "p0": 10.24,
+     "r1": null,
+     "r5": null,
+     "r20": null
+    }
+   ]
   }
  ]
 }
