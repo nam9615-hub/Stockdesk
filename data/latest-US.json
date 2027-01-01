@@ -302,6 +302,92 @@
    "dir": "횡보",
    "conf": 40,
    "why": "시장 하락세 속 구리 관련주 강세가 지수 하방을 방어하는 혼조 국면 예상"
-  }
+  },
+  "day_picks": [
+   {
+    "name": "Trekor Metals Limited",
+    "ticker": "TGB",
+    "score": 68,
+    "target_pct": 5,
+    "sector": "소재",
+    "basis": [
+     "관세수혜",
+     "거래량동반"
+    ],
+    "reason": "시가갭 18.5% 및 개장 후 +4.8% 상승하며 강한 모멘텀을 유지 중이나, 높은 갭 상승으로 보수적 목표가 설정.",
+    "risk": "급등 후 변동성 확대에 따른 빠른 익절/손절 대응 필요",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 4.48,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.91,
+     "qty": 55,
+     "notional": 395,
+     "decision": {
+      "version": "S2.0",
+      "action": "watch",
+      "strategy": "day",
+      "reasons": [
+       "갭 과열: 추격 진입 금지"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   },
+   {
+    "name": "GigaCloud Technology Inc",
+    "ticker": "GCT",
+    "score": 55,
+    "target_pct": 5,
+    "sector": "이커머스",
+    "basis": [
+     "변동성확대",
+     "기술적반등"
+    ],
+    "reason": "보합권 시가 출발 후 개장 후 +5.5% 상승하며 매수세 유입 확인.",
+    "risk": "역사적 변동성이 큰 종목으로 장중 추세 이탈 시 즉시 대응",
+    "plan": {
+     "engine": "R2.0",
+     "strategy": "day",
+     "atrPct": 5.73,
+     "stopPct": 4,
+     "targetPct": 5.4,
+     "rr": 1.35,
+     "maxHoldDays": 0,
+     "riskPct": 0.5,
+     "maxWeightPct": 8,
+     "weightPct": 7.76,
+     "qty": 6,
+     "notional": 388,
+     "decision": {
+      "version": "S2.0",
+      "action": "conditional",
+      "strategy": "day",
+      "reasons": [
+       "개장 후 가격·수급 확인이 필요한 당일 전략"
+      ],
+      "plannedHoldDays": 0,
+      "reviewAfterDays": 0,
+      "maxHoldDays": 0,
+      "entryRule": "확정 시점 이후 가격만 사용 · 갭 과열·시가 붕괴 시 보류",
+      "exitRule": "손절·목표 중 먼저 도달한 조건 또는 당일 종가",
+      "allowAutoOrder": false
+     }
+    }
+   }
+  ],
+  "day_at": "23:34",
+  "day_brief": "트럼프 관세 수혜와 거래량이 동반되며 개장 후 추가 상승을 보인 TGB와 변동성 확대를 보인 GCT를 선별함."
  }
 }
